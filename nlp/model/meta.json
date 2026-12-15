@@ -1,0 +1,67 @@
+{
+  "classes": [
+    "calendar_add",
+    "calendar_delete",
+    "calendar_move",
+    "calendar_query",
+    "device_status",
+    "help_query",
+    "mood_color",
+    "presence_query",
+    "status_query",
+    "turn_off",
+    "turn_on",
+    "unknown",
+    "weather_query"
+  ],
+  "devices": {
+    "room light": [
+      "room light",
+      "light",
+      "lights",
+      "lamp",
+      "bulb",
+      "ceiling light"
+    ],
+    "room fan": [
+      "room fan",
+      "fan",
+      "ceiling fan",
+      "cooling fan"
+    ],
+    "room tv": [
+      "room tv",
+      "tv",
+      "screen",
+      "display",
+      "oled"
+    ],
+    "room chime": [
+      "room chime",
+      "chime",
+      "buzzer",
+      "bell",
+      "doorbell"
+    ],
+    "mood light": [
+      "mood light",
+      "moodlight",
+      "mood",
+      "rgb",
+      "ambient light",
+      "ambient"
+    ]
+  },
+  "colors": [
+    "red",
+    "green",
+    "blue",
+    "warm",
+    "white",
+    "orange",
+    "pink"
+  ],
+  "trained_on": 3930,
+  "version": 1,
+  "threshold": 0.45
+}

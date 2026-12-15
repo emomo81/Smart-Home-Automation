@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Home NLP Test Bench — web version (Orange Pi 4 Pro)</title>
+<style>
+:root{--bg:#f1f5f9;--card:#ffffff;--line:#e2e8f0;--ink:#0f172a;--mut:#64748b;--acc:#0d9488;--acc2:#7c3aed;--warn:#dc2626;--ok:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding:18px}
+.wrap{max-width:1060px;margin:0 auto}
+h1{font-size:21px;margin-bottom:2px}
+.sub{color:var(--mut);font-size:13px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.card h2{font-size:15px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.pill{font-size:10.5px;font-weight:800;letter-spacing:.4px;padding:3px 9px;border-radius:999px;background:#ccfbf1;color:#115e59}
+.pill.cloud{background:#ede9fe;color:#5b21b6}
+#house{width:100%;height:auto;display:block;border-radius:10px}
+.dev{cursor:pointer}
+.dev:hover{opacity:.85}
+/* fan spin */
+#fanBlades{transform-box:fill-box;transform-origin:center}
+.fanOn #fanBlades{animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* chime ring */
+.chimeOn{animation:ring .5s ease-in-out 3;transform-box:fill-box;transform-origin:top center}
+@keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(14deg)}75%{transform:rotate(-14deg)}}
+/* mic button */
+.microw{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 0 2px}
+.micbtn{width:84px;height:84px;border-radius:50%;border:none;background:linear-gradient(160deg,#0d9488,#0f766e);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(13,148,136,.35);transition:transform .15s}
+.micbtn:hover{transform:scale(1.05)}
+.micbtn.listening{background:linear-gradient(160deg,#dc2626,#b91c1c);animation:pulse 1.2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(220,38,38,.45)}100%{box-shadow:0 0 0 22px rgba(220,38,38,0)}}
+.miclab{font-size:12px;color:var(--mut)}
+.typerow{display:flex;gap:8px;width:100%;max-width:640px}
+input[type=text]{flex:1;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14.5px;outline:none}
+input[type=text]:focus{border-color:var(--acc)}
+button.go{border:none;background:var(--acc);color:#fff;font-weight:700;border-radius:10px;padding:0 20px;font-size:14px;cursor:pointer}
+.exrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.ex{font-size:12px;background:#f1f5f9;border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;color:#334155}
+.ex:hover{border-color:var(--acc);color:var(--acc)}
+/* pipeline log */
+.log{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.75}
+.log .st{display:inline-block;min-width:52px;text-align:center;font-weight:800;font-size:10px;border-radius:5px;padding:1.5px 6px;margin-right:8px;color:#fff}
+.st.stt{background:#0284c7}.st.nlp{background:#7c3aed}.st.dev{background:#d97706}.st.act{background:#16a34a}.st.tts{background:#db2777}.st.err{background:#dc2626}
+.log .m{color:#334155}
+.log .kw{color:var(--acc2);font-weight:700}
+/* agent chat */
+.bubble{background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:10px 14px;font-size:14.5px;max-width:640px}
+.bubble b{color:var(--acc)}
+/* controls */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.ctl{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px}
+.ctl label{font-weight:700;font-size:12px;color:#334155;display:flex;justify-content:space-between}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.switch{position:relative;width:44px;height:24px;display:inline-block}
+.switch input{opacity:0;width:0;height:0}
+.sl{position:absolute;inset:0;background:#cbd5e1;border-radius:999px;transition:.2s;cursor:pointer}
+.sl:before{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.2s}
+.switch input:checked+.sl{background:var(--acc)}
+.switch input:checked+.sl:before{transform:translateX(20px)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font-size:12px;font-weight:700;border-radius:8px;padding:5px 10px;border:1px solid var(--line);background:#fff;color:var(--mut)}
+.chip.on{background:#dcfce7;border-color:#86efac;color:#166534}
+pre{background:#0f172a;color:#e2e8f0;border-radius:10px;padding:12px 14px;font-size:11.8px;line-height:1.65;overflow-x:auto;font-family:ui-monospace,Menlo,Consolas,monospace}
+pre .c{color:#64748b}
+pre .g{color:#4ade80}
+.note{font-size:12.5px;color:var(--mut);margin-top:8px}
+</style></head>
+<body><div class="wrap">
+
+<div class="card" style="background:#0f172a;border:none">
+<h1 style="color:#f8fafc">🏠 Smart Home NLP Test Bench <span class="pill" style="background:#134e4a;color:#5eead4">WEB VERSION — test before wiring</span></h1>
+<p class="sub" style="color:#94a3b8">Same devices, same names, same NLP pipeline as the Orange Pi build (guide sections ⑥/⑥b/⑥d) — stage 7 “act” is simulated instead of GPIO. When the real board is wired, only that one stage changes.</p>
+</div>
+
+<div class="card">
+<h2>The house <span class="pill">SVG SIMULATION</span><span style="flex:1"></span><span id="tvMirror" style="font-size:11.5px;color:var(--mut)">room tv mirrors every action</span></h2>
+<svg id="house" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Room simulation">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bae6fd"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fde68a" stop-opacity=".85"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="#eef2f7"/>
+  <!-- mood tint (above walls, below objects) -->
+  <rect id="moodTint" width="800" height="330" fill="#fbbf24" opacity="0"/>
+  <!-- floor -->
+  <rect y="330" width="800" height="70" fill="#e7d3b1"/>
+  <line y1="330" x2="800" y2="330" stroke="#c9b28a" stroke-width="3"/>
+  <!-- window -->
+  <rect x="640" y="60" width="120" height="110" rx="6" fill="url(#sky)" stroke="#94a3b8" stroke-width="4"/>
+  <line x1="700" y1="60" x2="700" y2="170" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="640" y1="115" x2="760" y2="115" stroke="#94a3b8" stroke-width="3"/>
+  <!-- door + chime -->
+  <rect x="30" y="150" width="90" height="180" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="108" cy="245" r="4" fill="#475569"/>
+  <g id="chimeDev" class="dev" data-name="room chime">
+    <g id="chimeBell">
+      <path d="M96 118 q16 -26 32 0 l4 10 h-40 z" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+      <circle cx="112" cy="132" r="4" fill="#b45309"/>
+    </g>
+    <text x="112" y="104" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">room chime · pin 15</text>
+  </g>
+  <!-- ceiling light -->
+  <g id="lightDev" class="dev" data-name="room light">
+    <line x1="250" y1="0" x2="250" y2="52" stroke="#475569" stroke-width="4"/>
+    <circle id="bulbGlow" cx="250" cy="92" r="52" fill="url(#glow)" opacity="0"/>
+    <circle id="bulb" cx="250" cy="92" r="20" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/>
+    <g id="bulbRays" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" opacity="0">
+      <line x1="250" y1="60" x2="250" y2="48"/><line x1="222" y1="70" x2="213" y2="62"/><line x1="278" y1="70" x2="287" y2="62"/>
+    </g>
+    <text x="250" y="140" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">room light · pin 11 (active-low)</text>
+  </g>
+  <!-- fan -->
+  <g id="fanDev" class="dev" data-name="room fan">
+    <line x1="430" y1="0" x2="430" y2="58" stroke="#475569" stroke-width="4"/>
+    <g id="fanBlades" fill="#64748b">
+      <rect x="426" y="20" width="8" height="52" rx="4"/>
+      <rect x="426" y="20" width="8" height="52" rx="4" transform="rotate(120 430 46)"/>
+      <rect x="426" y="20" width="8" height="52" rx="4" transform="rotate(240 430 46)"/>
+    </g>
+    <circle cx="430" cy="46" r="10" fill="#334155"/>
+    <text x="430" y="92" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">room fan · pin 29 (L9110 IN+)</text>
+  </g>
+  <!-- room tv -->
+  <g id="tvDev" class="dev" data-name="room tv">
+    <rect x="120" y="185" width="150" height="94" rx="8" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+    <rect x="128" y="193" width="134" height="78" rx="4" fill="#1e293b"/>
+    <text id="tvL1" x="195" y="220" font-size="12" font-weight="800" fill="#f8fafc" text-anchor="middle">SMART HOME</text>
+    <text id="tvL2" x="195" y="240" font-size="10.5" fill="#5eead4" text-anchor="middle">room tv ready</text>
+    <text id="tvL3" x="195" y="258" font-size="10.5" fill="#94a3b8" text-anchor="middle">I2C 0x3C</text>
+    <text x="195" y="300" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">room tv · pins 3/5 (I2C0)</text>
+  </g>
+  <!-- person + radar annotation -->
+  <g id="person" opacity="0">
+    <circle cx="520" cy="252" r="16" fill="#7c3aed"/>
+    <path d="M520 268 q-20 6 -20 34 v28 h40 v-28 q0 -28 -20 -34" fill="#7c3aed"/>
+    <text id="distTag" x="520" y="222" font-size="11" font-weight="800" fill="#7c3aed" text-anchor="middle">≈ 2.1 m · LD2410</text>
+  </g>
+  <g id="presDev" class="dev" data-name="presence">
+    <rect x="470" y="345" width="100" height="26" rx="13" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text x="520" y="362" font-size="10.5" font-weight="800" fill="#5b21b6" text-anchor="middle">presence sensor</text>
+  </g>
+  <!-- weather panel -->
+  <g id="weatherDev" class="dev" data-name="weather">
+    <rect x="470" y="60" width="130" height="56" rx="8" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+    <text id="tempText" x="535" y="84" font-size="14" font-weight="800" fill="#0f172a" text-anchor="middle">23.4 °C · 48 %</text>
+    <text x="535" y="104" font-size="10.5" fill="#64748b" text-anchor="middle">DHT11 · pin 7</text>
+  </g>
+  <!-- mood strip -->
+  <g id="moodDev" class="dev" data-name="mood light">
+    <rect x="120" y="315" width="150" height="10" rx="5" fill="#cbd5e1"/>
+    <text x="195" y="352" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">mood light · pins 12/13/18</text>
+  </g>
+</svg>
+</div>
+
+<div class="card">
+<h2>🎙️ Talk to the assistant <span class="pill">STAGES 1–8 RUN LIVE BELOW</span></h2>
+<div class="microw">
+  <button id="mic" class="micbtn" title="click to speak">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="11" rx="3" fill="#fff"/><path d="M5 11a7 7 0 0 0 14 0" stroke="#fff" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="18" x2="12" y2="21" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <div class="typerow">
+    <input id="txt" type="text" placeholder="…or type a command: “turn on the room light”" autocomplete="off">
+    <button id="send" class="go">Send</button>
+  </div>
+  <div class="typerow">
+    <input id="modelUrl" type="text" placeholder="Optional trained-model server — e.g. http://192.168.8.42:8000  (nlp/nlu_server.py on the Pi)">
+    <button id="modelConnect" class="go" style="background:#7c3aed">Connect</button>
+  </div>
+  <div class="miclab" id="modelState">no model server — using the built-in rule engine</div>
+  <div class="exrow">
+    <span class="ex">turn on the room light</span><span class="ex">turn off the room light</span><span class="ex">is anyone in the room?</span>
+    <span class="ex">what's the temperature?</span><span class="ex">turn on the room fan</span><span class="ex">make the mood light blue</span>
+    <span class="ex">ring the chime</span><span class="ex">turn off everything</span><span class="ex">status</span>
+  </div>
+  <div class="miclab" id="micHint">Click the mic in Chrome/Edge for real speech recognition — in the sandboxed preview, just type.</div>
+</div>
+</div>
+
+<div class="card">
+<h2>🧠 NLP pipeline — live <span class="pill">EVERY STAGE LOGGED</span></h2>
+<div class="log" id="log"><div><span class="st nlp">NLP</span><span class="m">waiting for a command…</span></div></div>
+</div>
+
+<div class="card">
+<h2>💬 Assistant says</h2>
+<div class="bubble" id="say"><b>Assistant:</b> Hi! I know 7 things in this house — try the buttons above, or just talk to me.</div>
+<div id="fb" style="display:none;margin-top:8px;font-size:12.5px;color:var(--mut);display:none;align-items:center;gap:6px;flex-wrap:wrap">
+  <span>Was that right?</span>
+  <button class="ex" id="fbYes">👍 correct</button>
+  <button class="ex" id="fbNo">👎 teach me</button>
+  <span id="fbTeach" style="display:none;gap:6px;align-items:center">
+    <input id="fbText" type="text" placeholder="what should it have done? e.g. turn on the room fan" style="padding:6px 10px;font-size:12.5px;width:330px">
+    <button class="ex" id="fbSend">send lesson</button>
+  </span>
+  <button class="ex" id="fbDl" style="display:none">⬇ download corrections.csv</button>
+</div>
+</div>
+
+<div class="card">
+<h2>🎚️ Simulated sensors + device states <span class="pill">STAGE 7 — SIMULATED GPIO</span></h2>
+<div class="grid">
+  <div class="ctl"><label>Temperature <span id="tempVal">23.4 °C</span></label><input id="tempSlider" type="range" min="10" max="40" step="0.2" value="23.4"></div>
+  <div class="ctl"><label>Humidity <span id="humVal">48 %</span></label><input id="humSlider" type="range" min="20" max="90" step="1" value="48"></div>
+  <div class="ctl"><label>Someone in the room? <span class="switch"><input id="presChk" type="checkbox"><span class="sl"></span></span></label>
+    <div class="note" id="presNote">LD2410 radar: room empty</div></div>
+</div>
+<div class="chips" id="chips"></div>
+</div>
+
+<div class="card">
+<h2>🔌 Moving this to the board <span class="pill cloud">IOT LATER — ONLY STAGE 7 CHANGES</span></h2>
+<p class="note" style="margin-top:2px">Stages 1–6 and 8 are identical. On the Pi, stage 7 swaps the JS <span class="kw" style="color:var(--acc2)">act()</span> for real GPIO — the same <b>devices.json</b> you see in this file (constant <span class="kw" style="color:var(--acc2)">DEVICES</span>) drives the pins from guide ⑥d. Sensors arrive from the LD2410 (UART7) and DHT11 (pin 7) instead of sliders.</p>
+<pre><span class="c"># agent.py — stage 7 on the Orange Pi (periphery.GPIO; wPi numbers from `gpio readall`)</span>
+<span class="g">import periphery</span>
+PINS = {"room light": (5, True), "room fan": (19, False), "room chime": (8, False)}  <span class="c"># wPi, active_low</span>
+gpio_lines = {n: periphery.GPIO(f"/dev/gpiochip{0 if w&lt;24 else 1}", 0) for n, (w, _) in PINS.items()}  <span class="c"># find chip+line per pin with `gpioinfo` first</span>
+
+<span class="g">def act(name, on):</span>
+    w, active_low = PINS[name]
+    gpio_lines[name].set_value((0 if active_low else 1) if on else (1 if active_low else 0))
+
+<span class="c"># sensors replace the sliders:</span>
+<span class="c">#   presence → read LD2410 frames on /dev/ttyS7 (UART7, pins 10/8)</span>
+<span class="c">#   weather  → bit-banged DHT11 on pin 7 (wPi 2)</span>
+<span class="c"># everything else (intents, slots, responses, the room tv) is copied from THIS file.</span></pre>
+<p class="note">Cloud milestone (unchanged): the same intent envelope <code>{"intent":"turn_on","slot":"room light"}</code> can later POST to <code>/api/v1/nlp-intent</code> on EC2/FastAPI or Vercel — the local engine and the cloud engine are interchangeable because both speak that JSON.</p>
+</div>
+
+</div>
+<script>
+"use strict";
+/* =====================================================================
+   THE 8-STAGE NLP PIPELINE — every stage below is labelled.
+   Web now: stages run in the browser. Pi later: only stage 7 changes.
+   ===================================================================== */
+
+/* ---- STAGE 0 · devices.json — the single source of truth (guide ⑥d) ---- */
+const DEVICES = {
+  "room light": { kind:"relay",      wPi:5,           activeLow:true,  aliases:["light","lights","lamp","bulb","ceiling light"] },
+  "room fan":   { kind:"transistor", wPi:19,          activeLow:false, aliases:["fan","ceiling fan","cooling fan"] },
+  "room tv":    { kind:"display",    addr:"0x3C",                      aliases:["tv","screen","display","oled"] },
+  "room chime": { kind:"buzzer",     wPi:8,           activeLow:false, aliases:["chime","buzzer","bell","doorbell"] },
+  "mood light": { kind:"rgb",        wPi:[6,7,10],                     aliases:["mood light","moodlight","mood","rgb","ambient"] },
+  "weather":    { kind:"dht11",      pin:7,  virtual:true,             aliases:["weather","temperature","temp","humidity","heat","cold"] },
+  "presence":   { kind:"ld2410",     port:"/dev/ttyS7", virtual:true,   aliases:["presence","anyone","anybody","someone","somebody","occupied","person","people"] }
+};
+const SENSORS = { temp:23.4, hum:48, present:false, dist:2.1 };
+const STATE   = { "room light":false, "room fan":false, "room tv":true, "room chime":false, "mood light":false, "mood color":"warm" };
+const MOODS   = { red:"#ef4444", blue:"#3b82f6", green:"#22c55e", warm:"#fbbf24", white:"#f8fafc", orange:"#f97316", pink:"#ec4899" };
+const ACTUATORS = ["room light","room fan","room tv","room chime","mood light"];
+
+/* ---- STAGE 3 · normalize — lowercase, strip punctuation/filler words ---- */
+function normalize(s){
+  return s.toLowerCase().replace(/[?!.,]/g," ").replace(/\b(please|the|my|a|an|can you|could you|hey|hi|ok|okay|assistant)\b/g," ")
+          .replace(/\s+/g," ").trim();
+}
+
+/* ---- STAGE 4 · intent classification — rule-based keyword engine ---- */
+function detectIntent(t){
+  if (/\b(turn|switch)\s+(on|up)\b|\bring\b|\bopen\b|\bstart\b|\blight up\b/.test(t)) return "turn_on";
+  if (/\b(turn|switch|shut|shutting|power)\b.*\b(off|down)\b|\bstop\b|\bkill\b/.test(t)) return "turn_off";
+  if (/\b(anyone|anybody|someone|somebody|occupied|is there.*person|present)\b/.test(t)) return "presence";
+  if (/\b(temp(erature)?|humid|weather|hot|cold|degrees?|warm is it)\b/.test(t)) return "weather";
+  if (/\b(status|state|what('s| is| are)\s*(on|off|everything|running)|overview)\b/.test(t)) return "status";
+  if (/\b(help|what can you|who are you)\b/.test(t)) return "help";
+  if (/\b(make|set|paint|change|color|colour)\b/.test(t)) return "mood_color";
+  return "query";
+}
+
+/* ---- STAGE 5 · slot filling — match the device NAME (never a pin number) ---- */
+function findDevice(t){
+  if (/\b(everything|all|whole|house)\b/.test(t)) return { name:"__ALL__", dev:null };
+  let best = null;
+  for (const name of Object.keys(DEVICES)){
+    if (t.includes(name)) { best = { name, dev:DEVICES[name] }; break; }
+    for (const a of DEVICES[name].aliases) if (t.includes(a) && (!best || a.length > (best.hit||"").length)) best = { name, dev:DEVICES[name], hit:a };
+  }
+  return best;
+}
+
+/* ---- STAGE 6 · policy — decide what to do (lookup / sensor read / error) ---- */
+
+/* ---- STAGE 7 · act — WEB: flip simulation state · PI: real GPIO write ---- */
+function act(name, on){
+  if (name === "__ALL__"){ ACTUATORS.forEach(n => act(n, on)); return; }
+  const dev = DEVICES[name]; if (!dev || dev.virtual) return;
+  STATE[name] = !!on;
+  if (name === "room chime" && on){   // momentary ring, then auto-off like a real active buzzer blip
+    renderHouse(); setTimeout(()=>{ STATE["room chime"]=false; renderHouse(); }, 1400);
+  }
+  const gpio = dev.wPi !== undefined ? (dev.kind==="rgb" ? "wPi "+dev.wPi.join("/") : "wPi "+dev.wPi) : "I2C "+dev.addr;
+  const mode = dev.activeLow ? (on?"← 0 (active-low)":"← 1 (active-low)") : (on?"← 1":"← 0");
+  log("ACT", dev.kind+" "+gpio+" "+(dev.addr? "on" : mode));
+  renderChips();
+}
+
+/* ---- STAGE 8 · respond — chat bubble + TTS (browser voice now · piper+PAM8403 later) ---- */
+function respond(text){
+  document.getElementById("say").innerHTML = "<b>Assistant:</b> " + text;
+  showFb();
+  log("TTS", text);
+  try {
+    const u = new SpeechSynthesisUtterance(text); u.rate = 1; u.lang = "en-US";
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  } catch(e) { /* sandboxed preview may block audio — the bubble + tv still show it */ }
+}
+
+/* ---- the pipeline runner: one command goes through all 8 stages ---- */
+function modelUrl(){ return (localStorage.getItem("modelUrl") || "").trim().replace(/\/+$/, ""); }
+
+async function handleCommand(raw){
+  if (!raw || !raw.trim()) return;
+  window.lastCmd = raw.trim();
+  log("STT", '"' + window.lastCmd + '"');                                 // stage 1–2: capture + STT result
+  const t = normalize(raw);
+  log("NLP", 'normalized → <span class="kw">"' + t + '"</span>');           // stage 3
+  let intent = null, slotName = null, mColor = null;
+  const url = modelUrl();
+  if (url){                                                               // STAGE 4–5: TRAINED MODEL first
+    try{
+      const j = await fetch(url + "/api/v1/nlp-intent", {method:"POST",
+        headers:{"Content-Type":"application/json"}, body: JSON.stringify({text: window.lastCmd})}).then(r => r.json());
+      intent = j.intent; slotName = j.slot || null; mColor = j.color || null;
+      log("NLP", "model → intent <span class=\"kw\">" + intent + "</span>, slot <span class=\"kw\">" + (slotName || "-") + "</span>, confidence <span class=\"kw\">" + j.confidence + "</span>" + (j.source === "threshold" ? " · <b>refused — below threshold</b>" : ""));
+    } catch(e){
+      log("ERR", "model server unreachable — falling back to the built-in rule engine");
+    }
+  }
+  if (!intent){                                                           // STAGE 4–5: RULE fallback
+    intent = detectIntent(t);
+    log("NLP", "intent → <span class=\"kw\">" + intent + "</span> (rule engine)");
+    const slot = findDevice(t);
+    slotName = slot ? slot.name : null;
+    log("NLP", "slot → <span class=\"kw\">" + (slotName || "null") + "</span> (rule engine)");
+  }
+  policy(intent, slotName, t, mColor);
+}
+
+function policy(intent, slotName, t, mColor){                             // STAGE 6–8 (same for both engines)
+  const virtualDev = n => n && DEVICES[n] && DEVICES[n].virtual;
+
+  if (intent === "turn_on" || intent === "turn_off" || intent === "mood_color"){
+    const on = intent === "turn_on";
+    if (intent === "mood_color"){
+      const c = mColor || Object.keys(MOODS).find(c => t.includes(c)) || (t.includes("off") ? null : "warm");
+      if (!slotName || !["mood light","__ALL__"].includes(slotName)){
+        respond("That colour is for the mood light — say “make the mood light " + (c||"warm") + "”.");
+      } else if (c){ STATE["mood light"] = true; STATE["mood color"] = c; act("mood light", true);
+        respond("Mood light set to " + c + "."); }
+      else { act("mood light", false); respond("Mood light off."); }
+    }
+    else if (!slotName){
+      if (intent === "turn_off"){ act("__ALL__", false); respond("Everything is off. Good night!"); }
+      else respond("I didn't catch which thing — I know: " + Object.keys(DEVICES).slice(0,5).join(", ") + ", weather, presence.");
+    }
+    else if (virtualDev(slotName) && slotName !== "__ALL__"){
+      respond("The " + slotName + " is a sensor — try asking: “is anyone in the room?” or “what's the temperature?”");
+    }
+    else if (slotName === "__ALL__"){
+      act("__ALL__", on); respond(on ? "Turning everything on." : "Everything is off. Good night!");
+    }
+    else { act(slotName, on); respond(slotName + " is " + (on ? "on" : "off") + "."); }
+  }
+  else if (intent === "presence"){
+    log("DEV", "ld2410 read /dev/ttyS7 (UART7)");
+    respond(SENSORS.present
+      ? "Yes — one person about " + SENSORS.dist.toFixed(1) + " metres away."
+      : "No — the room is empty.");
+  }
+  else if (intent === "weather"){
+    log("DEV", "dht11 read pin 7 (wPi 2)");
+    let s = "It's " + SENSORS.temp.toFixed(1) + " degrees with " + Math.round(SENSORS.hum) + " percent humidity.";
+    if (SENSORS.temp > 30 && !STATE["room fan"]) s += " Quite hot — say “turn on the room fan”.";
+    respond(s);
+  }
+  else if (intent === "status"){
+    const bits = ACTUATORS.filter(n => n !== "room chime").map(n => n + " " + (STATE[n] ? "on" : "off"));
+    respond("Current state — " + bits.join(", ") + ". " + (SENSORS.present ? "Someone is in the room." : "The room is empty."));
+  }
+  else if (intent === "help"){
+    respond("I can switch the room light, room fan, room tv, room chime and mood light; I can answer “is anyone in the room?” from the radar, and “what's the temperature?” from the DHT11.");
+  }
+  else { // generic query about a device
+    if (slotName && !virtualDev(slotName)){
+      respond("The " + slotName + " is currently " + (STATE[slotName] ? "on" : "off") + ".");
+    } else {
+      respond("I'm not sure what you're asking. Say “help” to hear what I can do.");
+    }
+  }
+  renderHouse();
+}
+
+/* ---- UI: log, chips, house render, mic, sliders ---- */
+const logEl = document.getElementById("log");
+function log(stage, msg){
+  const d = document.createElement("div");
+  d.innerHTML = '<span class="st ' + stage.toLowerCase() + '">' + stage + '</span><span class="m">' + msg + "</span>";
+  logEl.appendChild(d);
+  while (logEl.children.length > 9) logEl.removeChild(logEl.firstChild);
+  logEl.scrollTop = 99999;
+}
+function renderChips(){
+  const el = document.getElementById("chips"); el.innerHTML = "";
+  ACTUATORS.forEach(n => {
+    const c = document.createElement("span");
+    c.className = "chip" + (STATE[n] ? " on" : "");
+    c.textContent = n + " · " + (STATE[n] ? "ON" : "OFF") + (n === "mood light" && STATE[n] ? " (" + STATE["mood color"] + ")" : "");
+    el.appendChild(c);
+  });
+}
+function renderHouse(){
+  const on = n => STATE[n];
+  document.getElementById("bulb").setAttribute("fill", on("room light") ? "#f59e0b" : "#cbd5e1");
+  document.getElementById("bulbGlow").setAttribute("opacity", on("room light") ? 1 : 0);
+  document.getElementById("bulbRays").setAttribute("opacity", on("room light") ? 1 : 0);
+  document.getElementById("house").classList.toggle("fanOn", on("room fan"));
+  const tint = document.getElementById("moodTint");
+  tint.setAttribute("fill", MOODS[STATE["mood color"]] || "#fbbf24");
+  tint.setAttribute("opacity", on("mood light") ? 0.14 : 0);
+  document.getElementById("moodDev").querySelector("rect").setAttribute("fill", on("mood light") ? MOODS[STATE["mood color"]] : "#cbd5e1");
+  const bell = document.getElementById("chimeBell");
+  bell.classList.toggle("chimeOn", on("room chime"));
+  document.getElementById("person").setAttribute("opacity", SENSORS.present ? 1 : 0);
+  document.getElementById("distTag").textContent = "≈ " + SENSORS.dist.toFixed(1) + " m · LD2410";
+  document.getElementById("tempText").textContent = SENSORS.temp.toFixed(1) + " °C · " + Math.round(SENSORS.hum) + " %";
+  document.getElementById("tvL2").textContent = on("room light") ? "room light: ON" : "room light: OFF";
+  document.getElementById("tvL3").textContent = SENSORS.present ? "someone here (" + SENSORS.dist.toFixed(1) + " m)" : "room empty";
+}
+/* click a device in the house → show its devices.json entry (stage 0 preview) */
+document.querySelectorAll(".dev").forEach(g => g.addEventListener("click", () => {
+  const n = g.dataset.name, d = DEVICES[n];
+  log("DEV", "devices.json → " + n + ': { kind:"' + d.kind + '"' + (d.wPi!==undefined ? ", wPi:" + JSON.stringify(d.wPi) : "") + (d.addr ? ', addr:"'+d.addr+'"' : "") + " }");
+}));
+
+/* mic — real STT in Chrome/Edge; graceful fallback in sandboxed preview */
+let rec = null, listening = false;
+const micBtn = document.getElementById("mic"), micHint = document.getElementById("micHint");
+function setListen(v){ listening = v; micBtn.classList.toggle("listening", v); micHint.textContent = v ? "Listening… speak now." : "Click the mic in Chrome/Edge for real speech recognition — in the sandboxed preview, just type."; }
+micBtn.addEventListener("click", () => {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR){ log("ERR", "speech recognition unavailable here — type the command instead"); micHint.textContent = "This preview blocks the mic — type below, or download the file and open it in Chrome for full voice."; return; }
+  if (listening && rec){ rec.stop(); return; }
+  rec = new SR(); rec.lang = "en-US"; rec.interimResults = false; rec.maxAlternatives = 1;
+  rec.onstart = () => setListen(true);
+  rec.onend   = () => setListen(false);
+  rec.onerror = e => { setListen(false); log("ERR", "STT: " + e.error + " — type the command instead"); };
+  rec.onresult = e => { setListen(false); handleCommand(e.results[0][0].transcript); };
+  try { rec.start(); } catch(err){ log("ERR", "mic blocked — type instead"); }
+});
+
+/* typing path */
+const txt = document.getElementById("txt");
+document.getElementById("send").addEventListener("click", () => { handleCommand(txt.value); txt.value = ""; });
+txt.addEventListener("keydown", e => { if (e.key === "Enter"){ handleCommand(txt.value); txt.value = ""; } });
+document.querySelectorAll(".ex").forEach(b => b.addEventListener("click", () => handleCommand(b.textContent)));
+
+/* sensor sliders + presence toggle (these stand in for the LD2410 + DHT11) */
+document.getElementById("tempSlider").addEventListener("input", e => { SENSORS.temp = +e.target.value; document.getElementById("tempVal").textContent = SENSORS.temp.toFixed(1)+" °C"; renderHouse(); });
+document.getElementById("humSlider").addEventListener("input", e => { SENSORS.hum = +e.target.value; document.getElementById("humVal").textContent = Math.round(SENSORS.hum)+" %"; renderHouse(); });
+document.getElementById("presChk").addEventListener("change", e => {
+  SENSORS.present = e.target.checked;
+  SENSORS.dist = 1.2 + Math.random()*2.6;
+  document.getElementById("presNote").textContent = SENSORS.present ? "LD2410: target at ≈ " + SENSORS.dist.toFixed(1) + " m" : "LD2410 radar: room empty";
+  renderHouse();
+});
+
+/* ---- model server connection (nlu_server.py on the Pi / your PC) ---- */
+const mUrl = document.getElementById("modelUrl"), mState = document.getElementById("modelState");
+function paintModelState(){
+  const u = modelUrl(); mUrl.value = u;
+  mState.textContent = u ? "trained model: " + u + " — commands go through your model (rules stay as fallback)" : "no model server — using the built-in rule engine";
+}
+function connectModel(){
+  const u = mUrl.value.trim().replace(/\/+$/, "");
+  if (!u){ localStorage.removeItem("modelUrl"); paintModelState(); log("NLP", "model server cleared — rule engine active"); return; }
+  fetch(u + "/health").then(r => r.json()).then(j => {
+    localStorage.setItem("modelUrl", u); paintModelState();
+    log("NLP", "connected — model v" + j.version + ", " + j.classes.length + " classes, refusal threshold " + j.threshold);
+  }).catch(() => log("ERR", "could not reach " + u + "/health — is nlu_server.py running?"));
+}
+mUrl.addEventListener("keydown", e => { if (e.key === "Enter") connectModel(); });
+document.getElementById("modelConnect").addEventListener("click", connectModel);
+paintModelState();
+
+/* ---- the teach loop: 👎 → POST /teach → corrections.csv → retrain ---- */
+function showFb(){ const f = document.getElementById("fb"); f.style.display = "flex"; }
+document.getElementById("fbYes").addEventListener("click", () => { log("DEV", "👍 confirmed — no change"); });
+document.getElementById("fbNo").addEventListener("click", () => {
+  document.getElementById("fbTeach").style.display = "inline-flex";
+  document.getElementById("fbText").focus();
+});
+document.getElementById("fbSend").addEventListener("click", () => {
+  const corr = document.getElementById("fbText").value.trim(); if (!corr) return;
+  const u = modelUrl();
+  if (u){
+    (async () => {
+      try{
+        const lab = await fetch(u + "/api/v1/nlp-intent", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({text: corr})}).then(r => r.json());
+        const r2 = await fetch(u + "/teach", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({text: window.lastCmd, intent: lab.intent, slot: lab.slot || ""})}).then(r => r.json());
+        log("DEV", "🧠 taught: '" + window.lastCmd + "' → " + lab.intent + "/" + (lab.slot || "-") + " (corrections.csv: " + r2.rows_in_corrections + " rows) — retrain with train_intent.py to make it permanent");
+        document.getElementById("fbTeach").style.display = "none";
+        document.getElementById("fbText").value = "";
+      } catch(e){ log("ERR", "could not reach server — keeping the correction locally"); keepLocal(corr); }
+    })();
+  } else keepLocal(corr);
+});
+function keepLocal(corr){
+  const arr = JSON.parse(localStorage.getItem("corrections") || "[]");
+  arr.push([window.lastCmd, corr]);
+  localStorage.setItem("corrections", JSON.stringify(arr));
+  document.getElementById("fbDl").style.display = "inline-block";
+  log("DEV", "🧠 saved " + arr.length + " local correction(s) — download and merge into nlp/data/corrections.csv");
+  document.getElementById("fbTeach").style.display = "none";
+  document.getElementById("fbText").value = "";
+}
+document.getElementById("fbDl").addEventListener("click", () => {
+  const arr = JSON.parse(localStorage.getItem("corrections") || "[]");
+  if (!arr.length) return;
+  const csv = "text,intent,slot\n" + arr.map(a => '"' + a[0].replace(/"/g, '""') + '",,').join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"}));
+  a.download = "corrections.csv"; a.click();
+});
+
+renderChips(); renderHouse();
+</script>
+</body></html>

@@ -1,0 +1,17 @@
+# secrets
+pi/telegram_token.txt
+*.token
+.env
+
+# large downloaded models (get them with hf_hub_download, see PROJECT_GUIDE.md §9)
+pi/models/
+*.gguf
+
+# Python / runtime clutter
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints/
+
+# personal runtime data
+pi/missed_commands.csv

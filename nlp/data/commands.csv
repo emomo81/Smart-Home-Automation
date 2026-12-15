@@ -1,0 +1,3931 @@
+text,intent,slot
+Activate all devices,turn_on,__ALL__
+Activate ceiling light,turn_on,room light
+Activate display,turn_on,room tv
+Activate doorbell.,turn_on,room chime
+Activate fan!,turn_on,room fan
+Activate light!,turn_on,room light
+Activate mood,turn_on,mood light
+Activate mood light,turn_on,mood light
+Activate oled,turn_on,room tv
+Activate room chime?,turn_on,room chime
+Activate room tv,turn_on,room tv
+Activate screen,turn_on,room tv
+Add a reminder call mum on december 20th.,calendar_add,
+Add a reminder call mum tomorrow morning?,calendar_add,
+Add a reminder church service on the 15th at 4,calendar_add,
+Add a reminder dentist appointment next monday at 9 30,calendar_add,
+Add a reminder dentist appointment this weekend,calendar_add,
+Add a reminder dinner with dad on december 20th,calendar_add,
+Add a reminder gym tomorrow at 3 pm?,calendar_add,
+Add a reminder gym tonight,calendar_add,
+Add a reminder haircut today at 6,calendar_add,
+Add a reminder lunch with john tonight,calendar_add,
+Add a reminder meeting with sarah on december 20th,calendar_add,
+Add a reminder physics exam tonight?,calendar_add,
+Add a reminder pick up the kids on december 20th,calendar_add,
+Add a reminder project deadline today at 6,calendar_add,
+Add a reminder study session tomorrow at 3 pm,calendar_add,
+Add call mum to my calendar tomorrow morning,calendar_add,
+Add dinner with dad to my calendar today at 6,calendar_add,
+Add football practice to my calendar on december 20th,calendar_add,
+Add haircut to my calendar in 30 minutes,calendar_add,
+Add haircut to my calendar tomorrow morning,calendar_add,
+Add haircut!,calendar_add,
+Add meeting with sarah this weekend,calendar_add,
+Add meeting with sarah to my calendar tomorrow at 3 pm,calendar_add,
+Add pay the electricity bill on the 15th at 4,calendar_add,
+Add physics exam this weekend,calendar_add,
+Add physics exam tonight.,calendar_add,
+Add pick up the kids on the 15th at 4!,calendar_add,
+Add pick up the kids to my calendar on december 20th,calendar_add,
+Add project deadline,calendar_add,
+Add project deadline this weekend,calendar_add,
+Add project deadline tomorrow morning,calendar_add,
+Add team standup to my calendar on december 20th,calendar_add,
+Add team standup to my calendar tonight,calendar_add,
+Am i alone,presence_query,
+Am i being watched,unknown,
+Am i free tomorrow,calendar_query,
+Any appointments on friday,calendar_query,
+Any appointments this weekend,calendar_query,
+Any appointments today at 6,calendar_query,
+Any appointments.,calendar_query,
+Anyone sneaking around,presence_query,
+Bedtime,turn_off,__ALL__
+Bell on please,turn_on,room chime
+Blue please on ambient light,mood_color,mood light
+Blue please on moodlight,mood_color,mood light
+Book a table for two,unknown,
+Book church service tonight,calendar_add,
+Book haircut tomorrow morning,calendar_add,
+Book pick up the kids today at 6,calendar_add,
+Book take my medicine in 30 minutes,calendar_add,
+Bring forward call mum to on the 15th at 4,calendar_move,
+Bring forward doctor visit to on the 15th at 4!,calendar_move,
+Bring forward pay the electricity bill to on december 20th,calendar_move,
+Bring forward physics exam to on december 20th,calendar_move,
+Bring forward project deadline to on the 15th at 4,calendar_move,
+Bring forward take my medicine to today at 6,calendar_move,
+Bring forward team standup to on december 20th,calendar_move,
+Bulb off please,turn_off,room light
+Bulb on please,turn_on,room light
+Buzzer off please,turn_off,room chime
+Can ambient be green,mood_color,mood light
+Can ambient be warm,mood_color,mood light
+Can ambient light be green!,mood_color,mood light
+Can ambient light be orange,mood_color,mood light
+Can ambient light be pink,mood_color,mood light
+Can mood be green,mood_color,mood light
+Can mood be orange,mood_color,mood light
+Can mood be white,mood_color,mood light
+Can mood light be orange.,mood_color,mood light
+Can mood light be red!,mood_color,mood light
+Can mood light be warm,mood_color,mood light
+Can mood light be white!,mood_color,mood light
+Can moodlight be orange,mood_color,mood light
+Can moodlight be warm,mood_color,mood light
+Can moodlight be white,mood_color,mood light
+Can rgb be blue,mood_color,mood light
+Can rgb be orange,mood_color,mood light
+Can rgb be pink,mood_color,mood light
+Can rgb be red,mood_color,mood light
+Can rgb be white,mood_color,mood light
+Can you reschedule dentist appointment to on friday,calendar_move,
+Can you reschedule gym to on friday,calendar_move,
+Can you reschedule gym to this weekend,calendar_move,
+Can you reschedule gym to tonight,calendar_move,
+Can you reschedule pay the electricity bill to today at 6!,calendar_move,
+Can you reschedule pick up the kids to next monday at 9 30,calendar_move,
+Can you reschedule project deadline to tomorrow at 3 pm.,calendar_move,
+Can you reschedule take my medicine to this weekend,calendar_move,
+Can you reschedule team standup to on the 15th at 4,calendar_move,
+Can you schedule call mum on friday!,calendar_add,
+Can you schedule dentist appointment on december 20th,calendar_add,
+Can you schedule dinner with dad on december 20th,calendar_add,
+Can you schedule dinner with dad tomorrow at 3 pm,calendar_add,
+Can you schedule doctor visit tomorrow at 3 pm,calendar_add,
+Can you schedule football practice on friday,calendar_add,
+Can you schedule gym tomorrow at 3 pm,calendar_add,
+Can you schedule gym tomorrow morning,calendar_add,
+Can you schedule haircut on friday,calendar_add,
+Can you schedule pick up the kids next monday at 9 30,calendar_add,
+Can you schedule team standup next monday at 9 30!,calendar_add,
+Can you turn off bulb?,turn_off,room light
+Can you turn off chime,turn_off,room chime
+Can you turn off fan,turn_off,room fan
+Can you turn off lamp,turn_off,room light
+Can you turn off moodlight,turn_off,mood light
+Can you turn off room chime,turn_off,room chime
+Can you turn off room fan,turn_off,room fan
+Can you turn off room light,turn_off,room light
+Can you turn off room tv,turn_off,room tv
+Can you turn off screen,turn_off,room tv
+Can you turn on bell,turn_on,room chime
+Can you turn on bulb,turn_on,room light
+Can you turn on buzzer,turn_on,room chime
+Can you turn on ceiling fan,turn_on,room fan
+Can you turn on ceiling light,turn_on,room light
+Can you turn on chime,turn_on,room chime
+Can you turn on doorbell,turn_on,room chime
+Can you turn on light,turn_on,room light
+Can you turn on mood,turn_on,mood light
+Can you turn on moodlight,turn_on,mood light
+Can you turn on oled!,turn_on,room tv
+Can you turn on rgb.,turn_on,mood light
+Can you turn on room chime,turn_on,room chime
+Cancel church service!,calendar_delete,
+Cancel dentist appointment,calendar_delete,
+Cancel gym,calendar_delete,
+Cancel haircut,calendar_delete,
+Cancel my dinner with dad in 30 minutes,calendar_delete,
+Cancel my haircut tomorrow at 3 pm,calendar_delete,
+Cancel my haircut tomorrow morning!,calendar_delete,
+Cancel my meeting with sarah on friday,calendar_delete,
+Cancel my team standup,calendar_delete,
+Cancel my team standup next monday at 9 30!,calendar_delete,
+Cancel my team standup on the 15th at 4,calendar_delete,
+Cancel my team standup today at 6,calendar_delete,
+Cancel pay the electricity bill,calendar_delete,
+Cancel pick up the kids,calendar_delete,
+Cancel project deadline.,calendar_delete,
+Cancel study session,calendar_delete,
+Cancel take my medicine,calendar_delete,
+Cancel the appointment,calendar_delete,
+Cancel the appointment next monday at 9 30,calendar_delete,
+Cancel the appointment on december 20th,calendar_delete,
+Cancel the appointment on friday,calendar_delete,
+Cancel the appointment this weekend,calendar_delete,
+Cancel the appointment tomorrow at 3 pm,calendar_delete,
+Cancel the appointment tonight,calendar_delete,
+Ceiling fan off please,turn_off,room fan
+Ceiling fan on please,turn_on,room fan
+Change ambient light to green,mood_color,mood light
+Change ambient light to orange?,mood_color,mood light
+Change ambient light to pink,mood_color,mood light
+Change ambient light to white,mood_color,mood light
+Change ambient to orange,mood_color,mood light
+Change ambient to pink.,mood_color,mood light
+Change ambient to red!,mood_color,mood light
+Change ambient to warm,mood_color,mood light
+Change church service to on december 20th,calendar_move,
+Change church service to today at 6,calendar_move,
+Change dentist appointment to in 30 minutes,calendar_move,
+Change haircut to today at 6,calendar_move,
+Change haircut to tomorrow morning,calendar_move,
+Change lunch with john to in 30 minutes,calendar_move,
+Change mood light to green,mood_color,mood light
+Change mood light to pink,mood_color,mood light
+Change mood to green!,mood_color,mood light
+Change mood to orange,mood_color,mood light
+Change mood to pink,mood_color,mood light
+Change moodlight to blue,mood_color,mood light
+Change moodlight to orange,mood_color,mood light
+Change project deadline to tonight?,calendar_move,
+Change rgb to green,mood_color,mood light
+Change rgb to pink.,mood_color,mood light
+Change rgb to red!,mood_color,mood light
+Change rgb to warm,mood_color,mood light
+Change study session to this weekend,calendar_move,
+Change study session to tomorrow at 3 pm,calendar_move,
+Check ambient light,device_status,mood light
+Check chime,device_status,room chime
+Check doorbell,device_status,room chime
+Check light,device_status,room light
+Check mood,device_status,mood light
+Check moodlight,device_status,mood light
+Check oled,device_status,room tv
+Check room chime,device_status,room chime
+Check room fan,device_status,room fan
+Check room tv,device_status,room tv
+Check screen,device_status,room tv
+Chime on please,turn_on,room chime
+Clear my calendar today at 6,calendar_delete,
+Clear my schedule,calendar_delete,
+Clear my schedule!,calendar_delete,
+Close buzzer?,turn_off,room chime
+Close doorbell,turn_off,room chime
+Close light,turn_off,room light
+Close oled,turn_off,room tv
+Close room chime,turn_off,room chime
+Close room tv,turn_off,room tv
+Cooling fan on please,turn_on,room fan
+Create an event dinner with dad next monday at 9 30,calendar_add,
+Create an event football practice next monday at 9 30,calendar_add,
+Create an event gym today at 6,calendar_add,
+Create an event haircut tomorrow at 3 pm,calendar_add,
+Create an event pay the electricity bill on december 20th,calendar_add,
+Create an event pay the electricity bill on the 15th at 4,calendar_add,
+Create an event pay the electricity bill tomorrow at 3 pm,calendar_add,
+Create an event pick up the kids on friday,calendar_add,
+Create an event pick up the kids this weekend,calendar_add,
+Create an event pick up the kids today at 6,calendar_add,
+Create an event take my medicine this weekend,calendar_add,
+Deactivate ambient,turn_off,mood light
+Deactivate ambient light,turn_off,mood light
+Deactivate buzzer,turn_off,room chime
+Deactivate cooling fan,turn_off,room fan
+Deactivate display,turn_off,room tv
+Deactivate fan,turn_off,room fan
+Deactivate lamp,turn_off,room light
+Deactivate light,turn_off,room light
+Deactivate mood,turn_off,mood light
+Deactivate rgb?,turn_off,mood light
+Deactivate room fan,turn_off,room fan
+Deactivate room light,turn_off,room light
+Deactivate screen,turn_off,room tv
+Deactivate tv,turn_off,room tv
+Define entropy?,unknown,
+Delete dentist appointment from my calendar,calendar_delete,
+Delete dinner with dad from my calendar,calendar_delete,
+Delete everything in 30 minutes,calendar_delete,
+Delete everything next monday at 9 30,calendar_delete,
+Delete everything on friday,calendar_delete,
+Delete everything today at 6.,calendar_delete,
+Delete everything tomorrow at 3 pm,calendar_delete,
+Delete pay the electricity bill from my calendar?,calendar_delete,
+Delete physics exam from my calendar,calendar_delete,
+Delete study session from my calendar?,calendar_delete,
+Delete the event dentist appointment,calendar_delete,
+Delete the event dinner with dad,calendar_delete,
+Delete the event gym,calendar_delete,
+Delete the event haircut,calendar_delete,
+Delete the event lunch with john.,calendar_delete,
+Delete the event meeting with sarah,calendar_delete,
+Delete the event physics exam,calendar_delete,
+Delete the event project deadline,calendar_delete,
+Did i leave ambient on,device_status,mood light
+Did i leave bell on,device_status,room chime
+Did i leave buzzer on,device_status,room chime
+Did i leave ceiling fan on,device_status,room fan
+Did i leave cooling fan on,device_status,room fan
+Did i leave light on,device_status,room light
+Did i leave rgb on,device_status,mood light
+Did i leave room chime on,device_status,room chime
+Did i leave room fan on,device_status,room fan
+Did i leave room tv on.,device_status,room tv
+Display off please,turn_off,room tv
+Display on please,turn_on,room tv
+Do i have any meetings in 30 minutes,calendar_query,
+Do i have any meetings next monday at 9 30.,calendar_query,
+Do i have any meetings on friday,calendar_query,
+Do i have any meetings this weekend,calendar_query,
+Do i have any meetings today at 6,calendar_query,
+Do i have any meetings tonight,calendar_query,
+Do i have anything next monday at 9 30,calendar_query,
+Do i have anything on the 15th at 4,calendar_query,
+Do i have anything today at 6,calendar_query,
+Do i have anything tomorrow at 3 pm,calendar_query,
+Do i have anything tomorrow morning,calendar_query,
+Do i look fat,unknown,
+Do i look fat!,unknown,
+Do we have visitors,presence_query,
+Doorbell on please,turn_on,room chime
+Drop the church service,calendar_delete,
+Drop the gym,calendar_delete,
+Drop the haircut,calendar_delete,
+Drop the lunch with john,calendar_delete,
+Drop the physics exam,calendar_delete,
+Drop the project deadline,calendar_delete,
+Drop the study session,calendar_delete,
+Drop the take my medicine,calendar_delete,
+Drop the team standup,calendar_delete,
+Entertain me with colors.,mood_color,mood light
+Erase call mum,calendar_delete,
+Erase gym,calendar_delete,
+Erase physics exam,calendar_delete,
+Erase project deadline?,calendar_delete,
+Erase take my medicine,calendar_delete,
+Give me a status,status_query,
+Give me blue ambient light,mood_color,mood light
+Give me blue mood.,mood_color,mood light
+Give me blue rgb,mood_color,mood light
+Give me green ambient,mood_color,mood light
+Give me green mood,mood_color,mood light
+Give me orange mood,mood_color,mood light
+Give me orange mood light,mood_color,mood light
+Give me red ambient.,mood_color,mood light
+Give me red mood,mood_color,mood light
+Give me red mood light,mood_color,mood light
+Give me red moodlight,mood_color,mood light
+Give me some light ambient light,turn_on,mood light
+Give me some light bell,turn_on,room chime
+Give me some light bulb.,turn_on,room light
+Give me some light ceiling light.,turn_on,room light
+Give me some light display,turn_on,room tv
+Give me some light doorbell!,turn_on,room chime
+Give me some light fan,turn_on,room fan
+Give me some light mood light,turn_on,mood light
+Give me some light mood!,turn_on,mood light
+Give me some light rgb,turn_on,mood light
+Give me some light room fan.,turn_on,room fan
+Give me some light room light?,turn_on,room light
+Give me warm mood light,mood_color,mood light
+Give me warm rgb,mood_color,mood light
+Give me white ambient light.,mood_color,mood light
+Give me white mood,mood_color,mood light
+Give me white rgb,mood_color,mood light
+Green please on ambient light!,mood_color,mood light
+Green please on mood light,mood_color,mood light
+Help,help_query,
+Hey turn off ambient light,turn_off,mood light
+Hey turn off buzzer,turn_off,room chime
+Hey turn off ceiling fan,turn_off,room fan
+Hey turn off ceiling light?,turn_off,room light
+Hey turn off display,turn_off,room tv
+Hey turn off lamp,turn_off,room light
+Hey turn off light,turn_off,room light
+Hey turn off lights,turn_off,room light
+Hey turn off oled?,turn_off,room tv
+Hey turn off rgb,turn_off,mood light
+Hey turn off room chime,turn_off,room chime
+Hey turn off room fan,turn_off,room fan
+Hey turn off room tv?,turn_off,room tv
+Hey turn on ambient,turn_on,mood light
+Hey turn on bell,turn_on,room chime
+Hey turn on bulb,turn_on,room light
+Hey turn on cooling fan,turn_on,room fan
+Hey turn on oled,turn_on,room tv
+Hey turn on rgb,turn_on,mood light
+Hey turn on room chime,turn_on,room chime
+Hey turn on room light,turn_on,room light
+Hey turn on screen.,turn_on,room tv
+Hey turn on tv,turn_on,room tv
+How hot is it in here,weather_query,
+How humid is it,weather_query,
+How is ambient light set,device_status,mood light
+How is bell set,device_status,room chime
+How is bulb set,device_status,room light
+How is display set,device_status,room tv
+How is doorbell set,device_status,room chime
+How is light set.,device_status,room light
+How is lights set,device_status,room light
+How is mood light set,device_status,mood light
+How is mood set,device_status,mood light
+How is room chime set?,device_status,room chime
+How is room fan set?,device_status,room fan
+How is room light set,device_status,room light
+I can not see anything,turn_on,room light
+"I can't make it to the meeting, cancel it",calendar_delete,
+I have a dentist appointment tomorrow,calendar_add,
+I want ambient light green,mood_color,mood light
+I want ambient light off,turn_off,mood light
+I want ambient light white,mood_color,mood light
+I want ambient on,turn_on,mood light
+I want ambient orange,mood_color,mood light
+I want ambient pink,mood_color,mood light
+I want bell off,turn_off,room chime
+I want bulb off,turn_off,room light
+I want bulb on,turn_on,room light
+I want ceiling fan on,turn_on,room fan
+I want ceiling light on,turn_on,room light
+I want chime on,turn_on,room chime
+I want display off!,turn_off,room tv
+I want doorbell off,turn_off,room chime
+I want lamp off,turn_off,room light
+I want light on,turn_on,room light
+I want lights on,turn_on,room light
+I want mood blue,mood_color,mood light
+I want mood light orange,mood_color,mood light
+I want mood light pink,mood_color,mood light
+I want mood light red!,mood_color,mood light
+I want mood light white,mood_color,mood light
+I want mood orange,mood_color,mood light
+I want mood warm?,mood_color,mood light
+I want mood white?,mood_color,mood light
+I want moodlight on,turn_on,mood light
+I want moodlight white,mood_color,mood light
+I want rgb pink,mood_color,mood light
+I want rgb red,mood_color,mood light
+I want room fan off,turn_off,room fan
+I want room fan on.,turn_on,room fan
+I want room light off,turn_off,room light
+I want room tv off,turn_off,room tv
+Is ambient light still on,device_status,mood light
+Is ambient off,device_status,mood light
+Is anyone in here,presence_query,
+Is anyone in the room.,presence_query,
+Is anyone present,presence_query,
+Is bell on,device_status,room chime
+Is bulb on,device_status,room light
+Is buzzer off!,device_status,room chime
+Is buzzer on,device_status,room chime
+Is buzzer running?,device_status,room chime
+Is ceiling fan on,device_status,room fan
+Is ceiling fan still on,device_status,room fan
+Is ceiling light on,device_status,room light
+Is ceiling light running,device_status,room light
+Is ceiling light still on?,device_status,room light
+Is chime off,device_status,room chime
+Is cooling fan off,device_status,room fan
+Is cooling fan on?,device_status,room fan
+Is cooling fan running,device_status,room fan
+Is display off,device_status,room tv
+Is display on,device_status,room tv
+Is display still on,device_status,room tv
+Is doorbell off,device_status,room chime
+Is fan running.,device_status,room fan
+Is it sauna in here,weather_query,
+Is it sauna in here?,weather_query,
+Is lamp on,device_status,room light
+Is lamp running,device_status,room light
+Is lights still on.,device_status,room light
+Is mood light on,device_status,mood light
+Is mood light running,device_status,mood light
+Is mood light still on,device_status,mood light
+Is mood still on?,device_status,mood light
+Is moodlight off,device_status,mood light
+Is moodlight on,device_status,mood light
+Is moodlight running,device_status,mood light
+Is moodlight still on?,device_status,mood light
+Is oled off,device_status,room tv
+Is oled running,device_status,room tv
+Is oled still on?,device_status,room tv
+Is rgb running,device_status,mood light
+Is rgb still on,device_status,mood light
+Is room chime on,device_status,room chime
+Is room chime running.,device_status,room chime
+Is room chime still on,device_status,room chime
+Is room fan off,device_status,room fan
+Is room fan still on?,device_status,room fan
+Is room light running.,device_status,room light
+Is room light still on,device_status,room light
+Is room tv on,device_status,room tv
+Is screen off,device_status,room tv
+Is screen running.,device_status,room tv
+Is screen still on,device_status,room tv
+Is someone in the living room,presence_query,
+Is the ceiling fan on,device_status,room fan
+Is the ceiling light on,device_status,room light
+Is the chime on,device_status,room chime
+Is the lamp on,device_status,room light
+Is the light on,device_status,room light
+Is the lights on,device_status,room light
+Is the mood light on,device_status,mood light
+Is the moodlight on,device_status,mood light
+Is the oled on,device_status,room tv
+Is the room chime on,device_status,room chime
+Is there a person in the room,presence_query,
+Is tv off,device_status,room tv
+Is tv running!,device_status,room tv
+It is getting stuffy,turn_on,room fan
+Kill all devices,turn_off,__ALL__
+Kill ambient?,turn_off,mood light
+Kill buzzer,turn_off,room chime
+Kill ceiling light,turn_off,room light
+Kill doorbell.,turn_off,room chime
+Kill light!,turn_off,room light
+Kill mood light,turn_off,mood light
+Kill moodlight,turn_off,mood light
+Kill rgb,turn_off,mood light
+Kill room fan,turn_off,room fan
+Kill screen,turn_off,room tv
+Kill the ambient light,mood_color,mood light
+Kill the lights.,turn_off,room light
+Kill the mood light,mood_color,mood light
+Kill the moodlight,mood_color,mood light
+Kill the rgb,mood_color,mood light
+Light off please,turn_off,room light
+Light up ambient,turn_on,mood light
+Light up ambient light,turn_on,mood light
+Light up cooling fan,turn_on,room fan
+Light up doorbell,turn_on,room chime
+Light up mood light,turn_on,mood light
+Light up oled,turn_on,room tv
+Light up room tv,turn_on,room tv
+Lights on please,turn_on,room light
+Lights out,turn_off,room light
+Lights please.,turn_on,room light
+Make ambient light orange,mood_color,mood light
+Make ambient light red,mood_color,mood light
+Make ambient light warm,mood_color,mood light
+Make ambient light white.,mood_color,mood light
+Make ambient pink,mood_color,mood light
+Make ambient red,mood_color,mood light
+Make ambient warm,mood_color,mood light
+Make ambient white,mood_color,mood light
+Make an appointment for church service next monday at 9 30,calendar_add,
+Make an appointment for dentist appointment on friday,calendar_add,
+Make an appointment for dinner with dad tomorrow at 3 pm,calendar_add,
+Make an appointment for doctor visit next monday at 9 30,calendar_add,
+Make an appointment for doctor visit tomorrow at 3 pm,calendar_add,
+Make an appointment for haircut this weekend,calendar_add,
+Make an appointment for lunch with john,calendar_add,
+Make an appointment for lunch with john in 30 minutes,calendar_add,
+Make an appointment for pay the electricity bill on the 15th at 4?,calendar_add,
+Make an appointment for physics exam this weekend!,calendar_add,
+Make an appointment for physics exam tonight,calendar_add,
+Make an appointment for pick up the kids,calendar_add,
+Make an appointment for pick up the kids next monday at 9 30,calendar_add,
+Make an appointment for pick up the kids on friday,calendar_add,
+Make an appointment for study session on friday?,calendar_add,
+Make mood light green,mood_color,mood light
+Make mood light orange,mood_color,mood light
+Make mood light white,mood_color,mood light
+Make mood pink,mood_color,mood light
+Make mood red.,mood_color,mood light
+Make mood white,mood_color,mood light
+Make moodlight pink,mood_color,mood light
+Make moodlight red,mood_color,mood light
+Make moodlight warm,mood_color,mood light
+Make moodlight white.,mood_color,mood light
+Make rgb blue,mood_color,mood light
+Make rgb pink,mood_color,mood light
+Make rgb white,mood_color,mood light
+Make the ambient blue.,mood_color,mood light
+Make the ambient light orange,mood_color,mood light
+Make the ambient light white,mood_color,mood light
+Make the ambient red,mood_color,mood light
+Make the mood light orange,mood_color,mood light
+Make the mood light pink,mood_color,mood light
+Make the mood light red,mood_color,mood light
+Make the mood light warm,mood_color,mood light
+Make the mood light white,mood_color,mood light
+Make the moodlight warm,mood_color,mood light
+Make the moodlight white,mood_color,mood light
+Make the rgb blue,mood_color,mood light
+Make the rgb green,mood_color,mood light
+Make the rgb pink,mood_color,mood light
+Make the rgb red,mood_color,mood light
+Make the rgb warm!,mood_color,mood light
+Mood light off please,turn_off,mood light
+Mood light on please,turn_on,mood light
+Mood off please!,turn_off,mood light
+Mood on please,turn_on,mood light
+Moodlight off please,turn_off,mood light
+Move church service to next monday at 9 30,calendar_move,
+Move dentist appointment to today at 6!,calendar_move,
+Move dentist appointment to tomorrow morning,calendar_move,
+Move dinner with dad to in 30 minutes,calendar_move,
+Move haircut to next monday at 9 30?,calendar_move,
+Move meeting with sarah to on the 15th at 4,calendar_move,
+Move my call mum to on friday,calendar_move,
+Move my church service to tomorrow at 3 pm,calendar_move,
+Move my dinner with dad to tonight,calendar_move,
+Move my doctor visit to in 30 minutes.,calendar_move,
+Move my doctor visit to next monday at 9 30,calendar_move,
+Move my doctor visit to this weekend,calendar_move,
+Move my doctor visit to tonight,calendar_move,
+Move my football practice to on friday,calendar_move,
+Move my football practice to on the 15th at 4,calendar_move,
+Move my haircut to tonight.,calendar_move,
+Move my lunch with john to tomorrow morning,calendar_move,
+Move my pay the electricity bill to tomorrow morning,calendar_move,
+Move my study session to tomorrow at 3 pm?,calendar_move,
+Move my take my medicine to tonight,calendar_move,
+Move pay the electricity bill to today at 6,calendar_move,
+Move physics exam to tomorrow at 3 pm,calendar_move,
+Move take my medicine to on the 15th at 4,calendar_move,
+Move take my medicine to tomorrow at 3 pm.,calendar_move,
+Move team standup to today at 6,calendar_move,
+Move the call mum on the 15th at 4,calendar_move,
+Move the call mum tonight,calendar_move,
+Move the dentist appointment tomorrow at 3 pm,calendar_move,
+Move the doctor visit in 30 minutes,calendar_move,
+Move the doctor visit tomorrow at 3 pm,calendar_move,
+Move the gym next monday at 9 30,calendar_move,
+Move the gym on friday!,calendar_move,
+Move the gym on the 15th at 4,calendar_move,
+Move the gym tomorrow at 3 pm?,calendar_move,
+Move the lunch with john tonight,calendar_move,
+Move the meeting with sarah this weekend,calendar_move,
+Move the study session tomorrow at 3 pm?,calendar_move,
+Move the take my medicine on december 20th,calendar_move,
+Move the team standup next monday at 9 30,calendar_move,
+My agenda for in 30 minutes,calendar_query,
+My agenda for tomorrow at 3 pm,calendar_query,
+New event dentist appointment tomorrow morning,calendar_add,
+New event doctor visit on the 15th at 4,calendar_add,
+New event doctor visit?,calendar_add,
+New event gym tomorrow at 3 pm,calendar_add,
+New event haircut on the 15th at 4.,calendar_add,
+New event lunch with john in 30 minutes,calendar_add,
+New event meeting with sarah today at 6!,calendar_add,
+New event physics exam on friday,calendar_add,
+New event project deadline on december 20th,calendar_add,
+New event study session on december 20th,calendar_add,
+New event study session tomorrow morning,calendar_add,
+New event study session tonight,calendar_add,
+New event take my medicine this weekend,calendar_add,
+New event team standup in 30 minutes,calendar_add,
+New event team standup this weekend,calendar_add,
+No more mood,mood_color,mood light
+No more noise,turn_off,room chime
+No more rgb,mood_color,mood light
+Note down football practice tomorrow morning?,calendar_add,
+Note down gym in 30 minutes,calendar_add,
+Note down haircut today at 6,calendar_add,
+Note down lunch with john tomorrow at 3 pm,calendar_add,
+Note down meeting with sarah tomorrow morning,calendar_add,
+Note down take my medicine on the 15th at 4,calendar_add,
+Note down team standup,calendar_add,
+Note down team standup on the 15th at 4,calendar_add,
+Oled on please,turn_on,room tv
+Open ambient,turn_on,mood light
+Open ambient light,turn_on,mood light
+Open bell,turn_on,room chime
+Open ceiling fan!,turn_on,room fan
+Open display,turn_on,room tv
+Open doorbell.,turn_on,room chime
+Open lights,turn_on,room light
+Open moodlight,turn_on,mood light
+Open room light,turn_on,room light
+Open room tv,turn_on,room tv
+Open screen,turn_on,room tv
+Orange please on moodlight,mood_color,mood light
+Overview please,status_query,
+Paint ambient green!,mood_color,mood light
+Paint ambient light pink,mood_color,mood light
+Paint ambient light red,mood_color,mood light
+Paint ambient light warm,mood_color,mood light
+Paint ambient red,mood_color,mood light
+Paint ambient warm,mood_color,mood light
+Paint ambient white,mood_color,mood light
+Paint mood light orange,mood_color,mood light
+Paint mood light pink,mood_color,mood light
+Paint mood pink,mood_color,mood light
+Paint mood warm,mood_color,mood light
+Paint mood white,mood_color,mood light
+Paint moodlight blue!,mood_color,mood light
+Paint moodlight green,mood_color,mood light
+Paint moodlight orange,mood_color,mood light
+Paint moodlight red,mood_color,mood light
+Paint rgb pink?,mood_color,mood light
+Paint rgb red,mood_color,mood light
+Pink please on ambient,mood_color,mood light
+Pink please on mood,mood_color,mood light
+Pink please on mood light,mood_color,mood light
+Pink please on moodlight,mood_color,mood light
+Plan football practice in 30 minutes,calendar_add,
+Plan football practice next monday at 9 30!,calendar_add,
+Plan haircut on december 20th,calendar_add,
+Plan pay the electricity bill on friday!,calendar_add,
+Plan pick up the kids today at 6,calendar_add,
+Plan pick up the kids tomorrow at 3 pm!,calendar_add,
+Plan project deadline on the 15th at 4,calendar_add,
+Plan project deadline tomorrow morning,calendar_add,
+Plan study session?,calendar_add,
+Play some music,unknown,
+Please add dentist appointment tomorrow morning to the calendar,calendar_add,
+Please add doctor visit in 30 minutes to the calendar,calendar_add,
+Please add haircut in 30 minutes to the calendar,calendar_add,
+Please add haircut on the 15th at 4 to the calendar,calendar_add,
+Please add haircut tomorrow morning to the calendar,calendar_add,
+Please add lunch with john next monday at 9 30 to the calendar,calendar_add,
+Please add lunch with john this weekend to the calendar?,calendar_add,
+Please add meeting with sarah on friday to the calendar,calendar_add,
+Please add pay the electricity bill on the 15th at 4 to the calendar,calendar_add,
+Please add pay the electricity bill to the calendar,calendar_add,
+Please turn off ambient light,turn_off,mood light
+Please turn off ambient!,turn_off,mood light
+Please turn off bell,turn_off,room chime
+Please turn off buzzer,turn_off,room chime
+Please turn off chime,turn_off,room chime
+Please turn off cooling fan,turn_off,room fan
+Please turn off display.,turn_off,room tv
+Please turn off lamp,turn_off,room light
+Please turn off lights,turn_off,room light
+Please turn off mood,turn_off,mood light
+Please turn off mood light,turn_off,mood light
+Please turn off oled,turn_off,room tv
+Please turn off room light,turn_off,room light
+Please turn off room tv.,turn_off,room tv
+Please turn off screen,turn_off,room tv
+Please turn on ambient,turn_on,mood light
+Please turn on ambient light,turn_on,mood light
+Please turn on buzzer,turn_on,room chime
+Please turn on ceiling fan,turn_on,room fan
+Please turn on fan,turn_on,room fan
+Please turn on mood light.,turn_on,mood light
+Please turn on moodlight,turn_on,mood light
+Please turn on rgb,turn_on,mood light
+Please turn on room chime,turn_on,room chime
+Please turn on room fan,turn_on,room fan
+Please turn on room light,turn_on,room light
+Please turn on tv,turn_on,room tv
+Postpone call mum to tonight,calendar_move,
+Postpone dentist appointment to today at 6.,calendar_move,
+Postpone gym to next monday at 9 30,calendar_move,
+Postpone haircut to on friday,calendar_move,
+Postpone pay the electricity bill to in 30 minutes,calendar_move,
+Postpone pay the electricity bill to on december 20th!,calendar_move,
+Postpone physics exam to next monday at 9 30,calendar_move,
+Postpone pick up the kids to in 30 minutes,calendar_move,
+Postpone study session to in 30 minutes,calendar_move,
+Postpone take my medicine to this weekend,calendar_move,
+Postpone take my medicine to tomorrow morning.,calendar_move,
+Power down bell.,turn_off,room chime
+Power down buzzer!,turn_off,room chime
+Power down ceiling light.,turn_off,room light
+Power down cooling fan,turn_off,room fan
+Power down lamp?,turn_off,room light
+Power down light,turn_off,room light
+Power down lights,turn_off,room light
+Power down moodlight?,turn_off,mood light
+Power down room tv!,turn_off,room tv
+Power on cooling fan,turn_on,room fan
+Power on lamp,turn_on,room light
+Power on lights,turn_on,room light
+Power on mood light?,turn_on,mood light
+Power on room fan,turn_on,room fan
+Power on tv,turn_on,room tv
+Push dentist appointment to this weekend,calendar_move,
+Push gym to next monday at 9 30,calendar_move,
+Push lunch with john to next monday at 9 30,calendar_move,
+Push lunch with john to this weekend,calendar_move,
+Push physics exam to on the 15th at 4,calendar_move,
+Push physics exam to this weekend,calendar_move,
+Push project deadline to on december 20th,calendar_move,
+Push project deadline to today at 6,calendar_move,
+Push take my medicine to on december 20th,calendar_move,
+Put church service on my calendar on december 20th,calendar_add,
+Put haircut on my calendar on friday,calendar_add,
+Put haircut on my calendar this weekend,calendar_add,
+Put lunch with john on my calendar tomorrow morning,calendar_add,
+Put meeting with sarah on my calendar tomorrow at 3 pm,calendar_add,
+Put physics exam on my calendar this weekend,calendar_add,
+Put physics exam on my calendar tomorrow at 3 pm,calendar_add,
+Put project deadline on my calendar tomorrow morning?,calendar_add,
+Put study session on my calendar tomorrow at 3 pm?,calendar_add,
+Put take my medicine on my calendar this weekend,calendar_add,
+Put the ambient off,turn_off,mood light
+Put the bell off,turn_off,room chime
+Put the bell on,turn_on,room chime
+Put the bulb off,turn_off,room light
+Put the bulb on,turn_on,room light
+Put the buzzer on,turn_on,room chime
+Put the ceiling light on,turn_on,room light
+Put the chime on,turn_on,room chime
+Put the cooling fan off,turn_off,room fan
+Put the display off.,turn_off,room tv
+Put the doorbell off,turn_off,room chime
+Put the doorbell on,turn_on,room chime
+Put the light on!,turn_on,room light
+Put the lights off,turn_off,room light
+Put the mood light off.,turn_off,mood light
+Put the mood light on,turn_on,mood light
+Put the mood off,turn_off,mood light
+Put the mood on,turn_on,mood light
+Put the moodlight off?,turn_off,mood light
+Put the oled on,turn_on,room tv
+Put the rgb off,turn_off,mood light
+Put the room chime off!,turn_off,room chime
+Put the room light on,turn_on,room light
+Put the screen on,turn_on,room tv
+Put the tv off,turn_off,room tv
+Put the tv on,turn_on,room tv
+Read me my schedule,calendar_query,
+Read me my schedule.,calendar_query,
+Read my calendar,calendar_query,
+Read my calendar!,calendar_query,
+Red please on mood light,mood_color,mood light
+Red please on rgb,mood_color,mood light
+Remind me about call mum in 30 minutes,calendar_add,
+Remind me about call mum tonight,calendar_add,
+Remind me about church service next monday at 9 30!,calendar_add,
+Remind me about church service on friday,calendar_add,
+Remind me about lunch with john tomorrow at 3 pm.,calendar_add,
+Remind me about meeting with sarah tomorrow morning,calendar_add,
+Remind me about pay the electricity bill this weekend,calendar_add,
+Remind me about pay the electricity bill tomorrow at 3 pm,calendar_add,
+Remind me about pay the electricity bill tomorrow morning,calendar_add,
+Remind me about pick up the kids on the 15th at 4,calendar_add,
+Remind me about project deadline next monday at 9 30,calendar_add,
+Remind me about study session on friday!,calendar_add,
+Remind me to dentist appointment on friday,calendar_add,
+Remind me to dentist appointment tomorrow at 3 pm,calendar_add,
+Remind me to doctor visit on friday,calendar_add,
+Remind me to football practice tomorrow morning,calendar_add,
+Remind me to haircut on december 20th,calendar_add,
+Remind me to pay the electricity bill tomorrow at 3 pm,calendar_add,
+Remind me to project deadline,calendar_add,
+Remind me to study session on the 15th at 4.,calendar_add,
+Remind me to take my medicine this weekend.,calendar_add,
+Remind me to take my medicine today at 6,calendar_add,
+Remind me to team standup this weekend?,calendar_add,
+Remove church service from the calendar,calendar_delete,
+Remove dinner with dad from the calendar,calendar_delete,
+Remove doctor visit from the calendar,calendar_delete,
+Remove lunch with john from the calendar,calendar_delete,
+Remove my call mum today at 6,calendar_delete,
+Remove my dentist appointment on the 15th at 4,calendar_delete,
+Remove my dentist appointment tomorrow morning,calendar_delete,
+Remove my dinner with dad next monday at 9 30,calendar_delete,
+Remove my doctor visit in 30 minutes,calendar_delete,
+Remove my doctor visit tomorrow at 3 pm,calendar_delete,
+Remove my gym on the 15th at 4!,calendar_delete,
+Remove my study session on the 15th at 4,calendar_delete,
+Remove pay the electricity bill from the calendar,calendar_delete,
+Remove pick up the kids from the calendar,calendar_delete,
+Remove study session from the calendar,calendar_delete,
+Remove take my medicine from the calendar.,calendar_delete,
+Reschedule church service to in 30 minutes,calendar_move,
+Reschedule dentist appointment to today at 6,calendar_move,
+Reschedule doctor visit to tonight,calendar_move,
+Reschedule physics exam to on friday,calendar_move,
+Reschedule project deadline to in 30 minutes,calendar_move,
+Reschedule take my medicine to in 30 minutes.,calendar_move,
+Room fan off please,turn_off,room fan
+Room light off please,turn_off,room light
+Room light on please,turn_on,room light
+Room tv off please,turn_off,room tv
+Schedule a dentist appointment this weekend,calendar_add,
+Schedule a dinner with dad this weekend!,calendar_add,
+Schedule a football practice next monday at 9 30?,calendar_add,
+Schedule a football practice tomorrow at 3 pm?,calendar_add,
+Schedule a meeting with sarah in 30 minutes,calendar_add,
+Schedule a pay the electricity bill on december 20th,calendar_add,
+Schedule a pick up the kids tomorrow morning,calendar_add,
+Schedule a project deadline tomorrow at 3 pm,calendar_add,
+Schedule a study session,calendar_add,
+Schedule a study session this weekend,calendar_add,
+Schedule dentist appointment tonight,calendar_add,
+Schedule doctor visit on december 20th,calendar_add,
+Schedule gym on the 15th at 4!,calendar_add,
+Schedule gym tomorrow morning,calendar_add,
+Schedule lunch with john tonight,calendar_add,
+Schedule physics exam this weekend,calendar_add,
+Schedule pick up the kids tomorrow at 3 pm,calendar_add,
+Schedule project deadline tomorrow morning.,calendar_add,
+Schedule team standup tomorrow morning.,calendar_add,
+Set ambient light to blue!,mood_color,mood light
+Set ambient light to green,mood_color,mood light
+Set ambient light to orange!,mood_color,mood light
+Set ambient light to pink,mood_color,mood light
+Set ambient light to red,mood_color,mood light
+Set ambient light to warm,mood_color,mood light
+Set ambient to blue,mood_color,mood light
+Set ambient to green,mood_color,mood light
+Set ambient to orange?,mood_color,mood light
+Set ambient to pink,mood_color,mood light
+Set an alarm for 7,unknown,
+Set mood light to blue,mood_color,mood light
+Set mood light to green?,mood_color,mood light
+Set mood light to orange!,mood_color,mood light
+Set mood to blue,mood_color,mood light
+Set mood to green,mood_color,mood light
+Set mood to pink,mood_color,mood light
+Set mood to red,mood_color,mood light
+Set mood to warm,mood_color,mood light
+Set moodlight to orange,mood_color,mood light
+Set moodlight to pink.,mood_color,mood light
+Set moodlight to red!,mood_color,mood light
+Set moodlight to white,mood_color,mood light
+Set rgb to blue!,mood_color,mood light
+Set rgb to green,mood_color,mood light
+Set rgb to orange?,mood_color,mood light
+Set rgb to white,mood_color,mood light
+Set the ambient light to blue,mood_color,mood light
+Set the ambient light to green,mood_color,mood light
+Set the ambient light to warm,mood_color,mood light
+Set the ambient to blue,mood_color,mood light
+Set the ambient to green,mood_color,mood light
+Set the ambient to orange,mood_color,mood light
+Set the ambient to pink,mood_color,mood light
+Set the ambient to warm,mood_color,mood light
+Set the mood light to green,mood_color,mood light
+Set the mood light to orange,mood_color,mood light
+Set the mood light to red,mood_color,mood light
+Set the mood light to white,mood_color,mood light
+Set the mood to green,mood_color,mood light
+Set the mood to red,mood_color,mood light
+Set the moodlight to green,mood_color,mood light
+Set the moodlight to pink!,mood_color,mood light
+Set the moodlight to warm,mood_color,mood light
+Set the rgb to blue,mood_color,mood light
+Set up dentist appointment today at 6,calendar_add,
+Set up football practice this weekend,calendar_add,
+Set up gym on december 20th,calendar_add,
+Set up meeting with sarah,calendar_add,
+Set up study session tonight,calendar_add,
+Set up take my medicine tomorrow at 3 pm,calendar_add,
+Set up team standup this weekend,calendar_add,
+Shift the call mum to on december 20th,calendar_move,
+Shift the dentist appointment to on friday,calendar_move,
+Shift the doctor visit to tonight,calendar_move,
+Shift the football practice to in 30 minutes,calendar_move,
+Shift the haircut to today at 6?,calendar_move,
+Shift the pay the electricity bill to this weekend.,calendar_move,
+Shift the project deadline to tonight,calendar_move,
+Shift the take my medicine to tonight,calendar_move,
+Shift the team standup to in 30 minutes.,calendar_move,
+Show my events on friday?,calendar_query,
+Show my events this weekend,calendar_query,
+Show my events tomorrow at 3 pm,calendar_query,
+Show my events tomorrow morning?,calendar_query,
+Shut down all devices,turn_off,__ALL__
+Shut down ceiling light,turn_off,room light
+Shut down chime,turn_off,room chime
+Shut down everything.,turn_off,__ALL__
+Shut down fan!,turn_off,room fan
+Shut down lamp,turn_off,room light
+Shut down mood light,turn_off,mood light
+Shut down oled,turn_off,room tv
+Shut down rgb?,turn_off,mood light
+Shut down room tv,turn_off,room tv
+Shut down screen,turn_off,room tv
+Shut down the whole house,turn_off,__ALL__
+Shut down tv,turn_off,room tv
+Shut off ambient light,turn_off,mood light
+Shut off bell!,turn_off,room chime
+Shut off buzzer,turn_off,room chime
+Shut off ceiling fan,turn_off,room fan
+Shut off chime,turn_off,room chime
+Shut off doorbell.,turn_off,room chime
+Shut off light,turn_off,room light
+Shut off lights,turn_off,room light
+Shut off moodlight,turn_off,mood light
+Shut off oled,turn_off,room tv
+Shut off room chime,turn_off,room chime
+Shut off room light,turn_off,room light
+Sing a song?,unknown,
+Some air please,turn_on,room fan
+Someone here?,presence_query,
+Start ambient,turn_on,mood light
+Start bulb,turn_on,room light
+Start ceiling fan,turn_on,room fan
+Start ceiling light,turn_on,room light
+Start lights,turn_on,room light
+Start mood,turn_on,mood light
+Start room chime,turn_on,room chime
+Start screen,turn_on,room tv
+State of ambient light,device_status,mood light
+State of bell,device_status,room chime
+State of ceiling fan,device_status,room fan
+State of ceiling light,device_status,room light
+State of chime,device_status,room chime
+State of cooling fan,device_status,room fan
+State of fan,device_status,room fan
+State of lights,device_status,room light
+State of mood light,device_status,mood light
+State of moodlight,device_status,mood light
+State of oled,device_status,room tv
+State of room chime,device_status,room chime
+State of room fan,device_status,room fan
+State of room light,device_status,room light
+State of screen,device_status,room tv
+State of tv,device_status,room tv
+Status,status_query,
+Stop ambient,turn_off,mood light
+Stop bulb,turn_off,room light
+Stop display.,turn_off,room tv
+Stop doorbell,turn_off,room chime
+Stop light,turn_off,room light
+Stop mood light!,turn_off,mood light
+Stop oled,turn_off,room tv
+Stop room chime,turn_off,room chime
+Stop room fan,turn_off,room fan
+Stop screen,turn_off,room tv
+Stop the rgb?,mood_color,mood light
+Stop tv,turn_off,room tv
+Summary of devices,status_query,
+Switch off all devices,turn_off,__ALL__
+Switch off ceiling fan,turn_off,room fan
+Switch off chime!,turn_off,room chime
+Switch off cooling fan,turn_off,room fan
+Switch off display,turn_off,room tv
+Switch off doorbell,turn_off,room chime
+Switch off everything in the house,turn_off,__ALL__
+Switch off fan,turn_off,room fan
+Switch off lamp.,turn_off,room light
+Switch off lights,turn_off,room light
+Switch off mood.,turn_off,mood light
+Switch off moodlight,turn_off,mood light
+Switch off rgb,turn_off,mood light
+Switch off room tv!,turn_off,room tv
+Switch on all the lights,turn_on,__ALL__
+Switch on ambient,turn_on,mood light
+Switch on ceiling light,turn_on,room light
+Switch on cooling fan,turn_on,room fan
+Switch on display?,turn_on,room tv
+Switch on doorbell,turn_on,room chime
+Switch on everything in the house,turn_on,__ALL__
+Switch on fan,turn_on,room fan
+Switch on mood,turn_on,mood light
+Switch on mood light,turn_on,mood light
+Switch on moodlight,turn_on,mood light
+Switch on oled,turn_on,room tv
+Switch on room chime,turn_on,room chime
+Switch on the whole house,turn_on,__ALL__
+Switch the ambient on,turn_on,mood light
+Switch the bell on.,turn_on,room chime
+Switch the bulb on.,turn_on,room light
+Switch the buzzer on,turn_on,room chime
+Switch the ceiling light on,turn_on,room light
+Switch the chime on,turn_on,room chime
+Switch the cooling fan on,turn_on,room fan
+Switch the fan on,turn_on,room fan
+Switch the lamp on,turn_on,room light
+Switch the mood light on,turn_on,mood light
+Switch the oled on,turn_on,room tv
+Switch the rgb on,turn_on,mood light
+Switch the room fan on.,turn_on,room fan
+Switch the screen on,turn_on,room tv
+Switch the tv on,turn_on,room tv
+Tell me about dinosaurs,unknown,
+Tell me the room temperature,weather_query,
+That bell is annoying,turn_off,room chime
+That screen is useless,turn_off,room tv
+Time to relax,mood_color,mood light
+Turn off all devices,turn_off,__ALL__
+Turn off all the lights,turn_off,__ALL__
+Turn off ambient,mood_color,mood light
+Turn off ambient,turn_off,mood light
+Turn off ambient light,mood_color,mood light
+Turn off buzzer,turn_off,room chime
+Turn off ceiling light,turn_off,room light
+Turn off chime,turn_off,room chime
+Turn off display,turn_off,room tv
+Turn off doorbell,turn_off,room chime
+Turn off everything in the house,turn_off,__ALL__
+Turn off mood,turn_off,mood light
+Turn off mood light!,mood_color,mood light
+Turn off moodlight.,mood_color,mood light
+Turn off oled,turn_off,room tv
+Turn off rgb,mood_color,mood light
+Turn off room fan,turn_off,room fan
+Turn off room tv,turn_off,room tv
+Turn off the whole house,turn_off,__ALL__
+Turn on ambient,turn_on,mood light
+Turn on bell,turn_on,room chime
+Turn on bulb,turn_on,room light
+Turn on buzzer,turn_on,room chime
+Turn on ceiling fan!,turn_on,room fan
+Turn on chime,turn_on,room chime
+Turn on everything,turn_on,__ALL__
+Turn on everything in the house,turn_on,__ALL__
+Turn on fan,turn_on,room fan
+Turn on lights,turn_on,room light
+Turn on mood light,turn_on,mood light
+Turn on moodlight,turn_on,mood light
+Turn on oled?,turn_on,room tv
+Turn on rgb,turn_on,mood light
+Turn on the whole house,turn_on,__ALL__
+Turn the ambient light off,turn_off,mood light
+Turn the bell off,turn_off,room chime
+Turn the bell on!,turn_on,room chime
+Turn the ceiling fan on!,turn_on,room fan
+Turn the ceiling light off,turn_off,room light
+Turn the chime off!,turn_off,room chime
+Turn the display off,turn_off,room tv
+Turn the display on,turn_on,room tv
+Turn the doorbell on?,turn_on,room chime
+Turn the mood light on,turn_on,mood light
+Turn the mood off,turn_off,mood light
+Turn the oled off.,turn_off,room tv
+Turn the rgb off,turn_off,mood light
+Turn the rgb on,turn_on,mood light
+Turn the room chime off,turn_off,room chime
+Turn the room fan off,turn_off,room fan
+Turn the room fan on,turn_on,room fan
+Turn the room light on,turn_on,room light
+Turn the screen on,turn_on,room tv
+Turn the tv off,turn_off,room tv
+Tv off please,turn_off,room tv
+Undo that event,calendar_delete,
+Warm please on mood light,mood_color,mood light
+Warm please on rgb!,mood_color,mood light
+Weather in london tomorrow,unknown,
+What about bell,device_status,room chime
+What about bulb,device_status,room light
+What about lamp.,device_status,room light
+What about lights,device_status,room light
+What about mood light,device_status,mood light
+What about mood?,device_status,mood light
+What about room fan,device_status,room fan
+What about screen?,device_status,room tv
+What are you able to do,help_query,
+What did i leave on,status_query,
+What do i have this weekend,calendar_query,
+What do i have tomorrow at 3 pm,calendar_query,
+What do i have tomorrow morning,calendar_query,
+What is next,calendar_query,
+What is on my calendar next monday at 9 30,calendar_query,
+What is on my calendar on friday,calendar_query,
+What is on my calendar today at 6?,calendar_query,
+What state is the house in,status_query,
+What time is it,unknown,
+What's a prime number,unknown,
+What's coming up,calendar_query,
+What's my schedule,calendar_query,
+What's my schedule in 30 minutes,calendar_query,
+What's my schedule next monday at 9 30,calendar_query,
+What's my schedule on december 20th,calendar_query,
+What's my schedule on friday,calendar_query,
+What's my schedule today at 6,calendar_query,
+What's next,calendar_query,
+What's next on my calendar,calendar_query,
+What's next on my calendar.,calendar_query,
+What's next on my calendar?,calendar_query,
+What's next!,calendar_query,
+What's next?,calendar_query,
+What's on my calendar,calendar_query,
+What's on my calendar in 30 minutes,calendar_query,
+What's on my calendar on the 15th at 4,calendar_query,
+What's on my calendar tomorrow at 3 pm,calendar_query,
+What's on my calendar tomorrow morning,calendar_query,
+What's on my calendar.,calendar_query,
+What's on my calendar?,calendar_query,
+What's on right now,status_query,
+What's on the agenda in 30 minutes,calendar_query,
+What's on the agenda on december 20th,calendar_query,
+What's on the agenda this weekend,calendar_query,
+What's on the agenda tonight,calendar_query,
+What's planned on december 20th,calendar_query,
+What's planned on the 15th at 4,calendar_query,
+What's planned this weekend,calendar_query,
+What's the humidity,weather_query,
+When is my call mum,calendar_query,
+When is my dinner with dad,calendar_query,
+When is my football practice?,calendar_query,
+When is my lunch with john,calendar_query,
+When is my study session,calendar_query,
+When is my team standup,calendar_query,
+White please on ambient,mood_color,mood light
+White please on mood light,mood_color,mood light
+White please on mood!,mood_color,mood light
+White please on rgb,mood_color,mood light
+Who are you,help_query,
+Who won the match yesterday,unknown,
+Write me a poem,unknown,
+a show on broadway,unknown,
+accept incoming phone call,unknown,
+"according to my fitness tracker, how many push ups have i done today",unknown,
+activate all the lights could you,turn_on,__ALL__
+activate ambient,turn_on,mood light
+activate bulb hey assistant,turn_on,room light
+activate ceiling fan can you,turn_on,room fan
+activate cooling fan,turn_on,room fan
+activate everything in the house,turn_on,__ALL__
+activate lamp okay assistant,turn_on,room light
+activate lights now,turn_on,room light
+activate moodlight now,turn_on,mood light
+activate rgb would you,turn_on,mood light
+activate room fan,turn_on,room fan
+activate room light please,turn_on,room light
+add a reminder church service tonight,calendar_add,
+add a reminder dinner with dad tomorrow morning,calendar_add,
+add a reminder doctor visit tonight,calendar_add,
+add a reminder lunch with john tomorrow at 3 pm could you,calendar_add,
+add a reminder meeting with sarah tomorrow at 3 pm could you.,calendar_add,
+add a reminder pick up the kids in 30 minutes can you,calendar_add,
+add a reminder pick up the kids.,calendar_add,
+add a reminder take my medicine tomorrow morning okay assistant.,calendar_add,
+add church service to my calendar in 30 minutes for me,calendar_add,
+add color to the black and white photos,unknown,
+add dentist appointment to my calendar could you,calendar_add,
+add dentist appointment tomorrow at 3 pm hi assistant,calendar_add,
+add dinner with dad tomorrow morning please,calendar_add,
+add doctor visit this weekend!,calendar_add,
+add football practice to my calendar tomorrow at 3 pm!,calendar_add,
+add football practice tonight,calendar_add,
+add haircut to my calendar,calendar_add,
+add haircut to my calendar on the 15th at 4,calendar_add,
+add lunch with john to my calendar today at 6,calendar_add,
+"add mary to my phone plan, please",unknown,
+add meeting with sarah today at 6,calendar_add,
+add meeting with sarah tonight,calendar_add,
+add my wife as an authorized user to checking account 20905432,unknown,
+add physics exam to my calendar this weekend can you,calendar_add,
+add pick up the kids tonight,calendar_add,
+add team standup next monday at 9 30.,calendar_add,
+add team standup on the 15th at 4,calendar_add,
+add team standup to my calendar tomorrow morning,calendar_add,
+adjust the contrast of the black and white photos,unknown,
+am i busy today,calendar_query,
+am i connected to wifi,unknown,
+am i currently connected to wifi,unknown,
+am i free tomorrow hi assistant,calendar_query,
+am i too old to be a sugar babyo,unknown,
+am kind of busy now,unknown,
+ambient light off please,turn_off,mood light
+ambient on please hi assistant?,turn_on,mood light
+answer the phone,unknown,
+any appointments in 30 minutes can you,calendar_query,
+any appointments next monday at 9 30,calendar_query,
+any appointments on the 15th at 4 would you,calendar_query,
+any appointments tomorrow at 3 pm for me,calendar_query,
+any appointments tomorrow morning,calendar_query,
+any appointments tonight,calendar_query,
+any headlines from my area,unknown,
+anybody home,presence_query,
+aquire the soundtracks from the movie if i stay and add them to my ipod,unknown,
+are all televisions high definition,unknown,
+are all the street lamps working on my street,unknown,
+are androids expensive,unknown,
+are any earning reports due,unknown,
+are any justice league movies coming out,unknown,
+are bad habits closely related with addictions,unknown,
+are indians nowadays reminiscent of a decade ago,unknown,
+are over the ear headphones better than in ear headphones,unknown,
+are people with a mental illness eligible for disability,unknown,
+are polar bears on the endangered species list,unknown,
+are the schools closed,unknown,
+are there any apartments for rent nearby,unknown,
+are there any cybersecurity jobs available in pittsburgh,unknown,
+are there any local stations covering the moral march in raleigh in februaryu,unknown,
+are there any messages,unknown,
+are there any new companies to look out for,unknown,
+are there any new job postings in my area in the last hour for jobs on craigslist,unknown,
+are there any sales on groceries today,unknown,
+are there any sales on liquor,unknown,
+are there any school closures today,unknown,
+are there cameras hidden in stop lights,unknown,
+are we allowed to wash our cars during the drought,unknown,
+are white and brown eggs any different,unknown,
+are you able to answer algebra equations,unknown,
+are you allowed to call someone a dirty name as part of free speech,unknown,
+are your step-parent's parents considered your grandparents,unknown,
+"at the olympics, what country won the gold medal in basketball",unknown,
+at what age can someone get a card,unknown,
+blue please on ambient,mood_color,mood light
+blue please on mood,mood_color,mood light
+blue please on rgb?,mood_color,mood light
+book call mum today at 6,calendar_add,
+book dentist appointment in 30 minutes,calendar_add,
+book doctor visit on friday okay assistant,calendar_add,
+book doctor visit on the 15th at 4!,calendar_add,
+book doctor visit tomorrow at 3 pm right now,calendar_add,
+book football practice tomorrow morning,calendar_add,
+book haircut in 30 minutes right now,calendar_add,
+book haircut next monday at 9 30 for me!,calendar_add,
+book haircut this weekend,calendar_add,
+book lunch with john today at 6,calendar_add,
+book meeting with sarah tomorrow at 3 pm,calendar_add,
+book pay the electricity bill on december 20th for me!,calendar_add,
+book study session on the 15th at 4,calendar_add,
+book take my medicine next monday at 9 30 please,calendar_add,
+book take my medicine tomorrow at 3 pm can you?,calendar_add,
+book team standup on friday,calendar_add,
+bring forward call mum to tomorrow morning.,calendar_move,
+bring forward dentist appointment to in 30 minutes now,calendar_move,
+bring forward dinner with dad to next monday at 9 30,calendar_move,
+bring forward dinner with dad to on the 15th at 4,calendar_move,
+bring forward dinner with dad to tomorrow at 3 pm,calendar_move,
+bring forward football practice to today at 6,calendar_move,
+bring forward gym to on the 15th at 4 would you?,calendar_move,
+bring forward lunch with john to in 30 minutes would you,calendar_move,
+bring forward lunch with john to next monday at 9 30,calendar_move,
+bring forward pick up the kids to on the 15th at 4,calendar_move,
+bring forward project deadline to tomorrow morning now!,calendar_move,
+bring forward study session to tomorrow at 3 pm,calendar_move,
+bring forward study session to tonight,calendar_move,
+bring forward take my medicine to this weekend,calendar_move,
+buzzer on please,turn_on,room chime
+calculate 23 times 4,unknown,
+call an uber to take me to the closest grocery store,unknown,
+call the grocery store and get their operational hours,unknown,
+call up instructables website and find article on bike assembly,unknown,
+can a polar bear live in alabama,unknown,
+can a robot really travel back in time,unknown,
+can a samurai sword deflect a bullet,unknown,
+can ambient be blue hey assistant,mood_color,mood light
+can ambient be pink,mood_color,mood light
+can ambient be red!,mood_color,mood light
+can ambient be white,mood_color,mood light
+can ambient light be blue please,mood_color,mood light
+can ambient light be red okay assistant,mood_color,mood light
+can ambient light be warm okay assistant,mood_color,mood light
+can ambient light be white,mood_color,mood light
+can i deposit a check,unknown,
+can i get a sear's appliance repairman,unknown,
+can i get a starter course for the trumpet,unknown,
+can i mix antifreeze with water,unknown,
+can i set up mobile deposits,unknown,
+can i summon a demon using just an ouija board,unknown,
+can i use direct deposit for my tax refund,unknown,
+can mood be pink,mood_color,mood light
+can mood be red,mood_color,mood light
+can mood be warm,mood_color,mood light
+can mood light be blue,mood_color,mood light
+can mood light be green,mood_color,mood light
+can mood light be pink can you,mood_color,mood light
+can moodlight be pink now,mood_color,mood light
+can moodlight be red,mood_color,mood light
+can my grace period be extended any possible way,unknown,
+can rgb be green,mood_color,mood light
+can rgb be warm!,mood_color,mood light
+can the nsa crack the encryption on my iphone,unknown,
+can you activate ambient light,turn_on,mood light
+can you activate tv,turn_on,room tv
+can you add a bag to my reservation,unknown,
+can you add a reminder study session this weekend,calendar_add,
+can you add call mum to my calendar this weekend,calendar_add,
+can you add haircut on the 15th at 4,calendar_add,
+can you add pay the electricity bill to my calendar,calendar_add,
+can you ambient off please,turn_off,mood light
+can you anybody in the room!,presence_query,
+can you auto-pilot the car,unknown,
+can you blue please on mood light,mood_color,mood light
+can you book me a tee time at cantigny at 2 pm on saturday,unknown,
+can you can ambient be orange.,mood_color,mood light
+can you can you reschedule project deadline to this weekend,calendar_move,
+can you can you turn on screen,turn_on,room tv
+can you cancel doctor visit,calendar_delete,
+can you cancel my study session on december 20th,calendar_delete,
+can you cancel physics exam.,calendar_delete,
+can you change gym to on december 20th,calendar_move,
+can you check how many miles i walked today when i was out get the info from my phone,unknown,
+can you check how many steps i have walked in the last week from my phone app,unknown,
+can you check my voicemail,unknown,
+can you check on what it would cost me to upgrade my iphone with t-mobile,unknown,
+can you check to see which parking garages are open downtown,unknown,
+can you clear my schedule,calendar_delete,
+can you close display,turn_off,room tv
+can you colorize a black and white photo,unknown,
+can you create an event pick up the kids tonight,calendar_add,
+can you deactivate room tv,turn_off,room tv
+can you delete doctor visit from my calendar,calendar_delete,
+can you delete my saved credit card,unknown,
+can you delete the event study session,calendar_delete,
+can you detect where i placed my wallet,unknown,
+can you dim the brightness of my screen,unknown,
+can you do i look fat,unknown,
+can you do you detect anyone,presence_query,
+can you enable subtitles,unknown,
+can you erase lunch with john,calendar_delete,
+can you explain a good risk strategy to me,unknown,
+can you fill in my credit card number on the screen,unknown,
+"can you find ""were the millers"" on hulu",unknown,
+can you find me sheet music for the beatles white album online,unknown,
+can you find my car in the parking lot,unknown,
+can you find the answer to number 26 in this algebra two textbook,unknown,
+can you get me the scores from the games that were played last night,unknown,
+can you give me some stress management tips,unknown,
+can you give me suggestions for a professional suit under $200,unknown,
+can you give me the gps location of harvey,unknown,
+can you give me the most current market news,unknown,
+can you give me the standard tuning notes,unknown,
+can you group my photos by location,unknown,
+can you help me study for a history exam,unknown,
+can you hey turn off doorbell,turn_off,room chime
+can you how is chime set,device_status,room chime
+can you i have a dentist appointment tomorrow,calendar_add,
+can you list all channels of a certain category,unknown,
+can you list me tiger wood's stats,unknown,
+can you locate the television remote,unknown,
+can you look at what average reviews say about the new windows phone on amazon for me,unknown,
+can you look at what the oldest age is someone can enlist in the army,unknown,
+can you look at when the next iphone is due out,unknown,
+can you look up grocery coupons for me,unknown,
+can you look up how i shoot a time lapse video on my iphone camera or is it even possible,unknown,
+can you make the moodlight pink,mood_color,mood light
+can you mark this note as important,unknown,
+can you move my dentist appointment to on the 15th at 4?,calendar_move,
+can you move my study session to tonight,calendar_move,
+can you movie time,turn_off,__ALL__
+can you my agenda for today at 6,calendar_query,
+can you new event study session on the 15th at 4,calendar_add,
+can you new event team standup on december 20th,calendar_add,
+can you note down team standup next monday at 9 30,calendar_add,
+can you order some ointment for me,unknown,
+can you paint mood orange,mood_color,mood light
+can you please add call mum to the calendar,calendar_add,
+can you please start the avatar movie for me,unknown,
+can you please turn off doorbell,turn_off,room chime
+can you please turn off fan!,turn_off,room fan
+can you please turn on bulb,turn_on,room light
+can you please turn on ceiling light,turn_on,room light
+can you postpone gym to tomorrow morning!,calendar_move,
+can you postpone haircut to on the 15th at 4,calendar_move,
+can you power on doorbell,turn_on,room chime
+can you power on screen,turn_on,room tv
+can you put project deadline on my calendar tonight,calendar_add,
+can you put the car in fuel efficient mode,unknown,
+can you read me my schedule,calendar_query,
+can you really get arrested for yelling fire in a crowded theater,unknown,
+"can you really time your compressions to queen's ""another one bites the dust""",unknown,
+can you recommend some fiction books,unknown,
+can you remind me about call mum?,calendar_add,
+can you remind me about football practice this weekend,calendar_add,
+can you remind me to dinner with dad on december 20th,calendar_add,
+can you remove dentist appointment from the calendar,calendar_delete,
+can you reschedule call mum to on the 15th at 4,calendar_move,
+can you reschedule church service to next monday at 9 30!,calendar_move,
+can you reschedule church service to on december 20th right now,calendar_move,
+can you reschedule church service to tomorrow at 3 pm,calendar_move,
+can you reschedule dinner with dad to in 30 minutes,calendar_move,
+can you reschedule dinner with dad to tomorrow at 3 pm,calendar_move,
+can you reschedule doctor visit to in 30 minutes,calendar_move,
+can you reschedule gym to today at 6,calendar_move,
+can you reschedule haircut to tonight could you?,calendar_move,
+can you reschedule lunch with john to on december 20th,calendar_move,
+can you reschedule meeting with sarah to tonight,calendar_move,
+can you reschedule physics exam to today at 6,calendar_move,
+can you reschedule pick up the kids to tomorrow morning hey assistant,calendar_move,
+can you reschedule team standup to tomorrow at 3 pm,calendar_move,
+can you retrieve client d's file please,unknown,
+can you schedule a dentist appointment,calendar_add,
+can you schedule dentist appointment on the 15th at 4!,calendar_add,
+can you schedule doctor visit next monday at 9 30.,calendar_add,
+can you schedule football practice,calendar_add,
+can you schedule haircut,calendar_add,
+can you schedule haircut today at 6 for me,calendar_add,
+can you schedule haircut tomorrow morning?,calendar_add,
+can you schedule lunch with john next monday at 9 30,calendar_add,
+can you schedule lunch with john this weekend,calendar_add,
+can you schedule meeting with sarah today at 6,calendar_add,
+can you schedule pay the electricity bill on the 15th at 4 would you?,calendar_add,
+can you schedule physics exam on friday!,calendar_add,
+can you schedule take my medicine tonight right now,calendar_add,
+can you schedule team standup today at 6,calendar_add,
+can you schedule team standup tomorrow morning please,calendar_add,
+can you see a hdmi cord,unknown,
+can you see if the octopus eggs have hatched yet,unknown,
+can you see what the budget for the united states military was in 2018,unknown,
+can you sell stocks for me,unknown,
+can you set rgb to red.,mood_color,mood light
+can you set the ambient light to pink,mood_color,mood light
+can you set the moodlight to white,mood_color,mood light
+can you set up pay the electricity bill next monday at 9 30,calendar_add,
+can you set up physics exam this weekend,calendar_add,
+can you set up team standup today at 6,calendar_add,
+can you sign out of my bank login,unknown,
+can you store a gun in a safe deposit box,unknown,
+can you switch on rgb,turn_on,mood light
+can you tell me about that tornado that just tore up alabama,unknown,
+can you tell me how fast the average airplane enroute to california goes,unknown,
+can you tell me how to clean a fish tank,unknown,
+can you tell me how to compute price per ounce,unknown,
+can you tell me how to get gum out of my rug,unknown,
+can you tell me how to multiply two fractions,unknown,
+can you tell me how to solve simple algebraic equations with one variable,unknown,
+can you tell me local crime in my area,unknown,
+can you tell me some fake news,unknown,
+can you tell me something about the nfl,unknown,
+can you tell me the best time to visit downtown when driving,unknown,
+can you tell me the latest georgia news,unknown,
+can you tell me the purpose of a safe deposit box,unknown,
+can you tell me the s&p average,unknown,
+can you tell me the score of the heat game,unknown,
+can you tell me today's headlines pleasei,unknown,
+can you tell me what credit cards i have open,unknown,
+can you tell me what happened to han solo in episode 4,unknown,
+can you tell me what key frank zappa's keep it greasy is in,unknown,
+can you tell me what the best places are to look for a job online,unknown,
+can you tell me whether the knicks will play the lakers this week,unknown,
+can you tell me who sells dixie paper plates,unknown,
+can you tell me who's calling me,unknown,
+can you turn off ambient light.,turn_off,mood light
+can you turn off buzzer,turn_off,room chime
+can you turn off ceiling fan,turn_off,room fan
+can you turn off ceiling fan right now,turn_off,room fan
+can you turn off cooling fan,turn_off,room fan
+can you turn off light,turn_off,room light
+can you turn off lights,turn_off,room light
+can you turn off mood,turn_off,mood light
+can you turn off mood light.,turn_off,mood light
+can you turn off oled?,turn_off,room tv
+can you turn off tv,turn_off,room tv
+can you turn on ambient light hi assistant,turn_on,mood light
+can you turn on ambient.,turn_on,mood light
+can you turn on display,turn_on,room tv
+can you turn on fan,turn_on,room fan
+can you turn on lamp.,turn_on,room light
+can you turn on lights,turn_on,room light
+can you turn on mood light right now,turn_on,mood light
+can you turn on room tv,turn_on,room tv
+can you turn on tv.,turn_on,room tv
+can you what is on my calendar this weekend,calendar_query,
+can you when is my physics exam,calendar_query,
+cancel call mum,calendar_delete,
+cancel dinner with dad right now,calendar_delete,
+cancel my dinner with dad tomorrow at 3 pm right now,calendar_delete,
+cancel my lunch with john in 30 minutes for me!,calendar_delete,
+cancel my pay the electricity bill next monday at 9 30,calendar_delete,
+cancel my pick up the kids tomorrow at 3 pm!,calendar_delete,
+cancel my subscription to scientific american,unknown,
+cancel team standup could you,calendar_delete,
+cancel the appointment on the 15th at 4 please,calendar_delete,
+cancel the appointment today at 6,calendar_delete,
+cancel the appointment tomorrow morning,calendar_delete,
+ceiling light on please okay assistant,turn_on,room light
+change ambient light to red now,mood_color,mood light
+change ambient light to warm,mood_color,mood light
+change ambient to green!,mood_color,mood light
+change call mum to next monday at 9 30?,calendar_move,
+change church service to this weekend?,calendar_move,
+change color contrast,unknown,
+change dinner with dad to tomorrow morning,calendar_move,
+change meeting with sarah to on december 20th.,calendar_move,
+change mood light to blue,mood_color,mood light
+change mood light to orange,mood_color,mood light
+change mood light to red,mood_color,mood light
+change mood light to warm can you,mood_color,mood light
+change mood light to white,mood_color,mood light
+change mood to blue,mood_color,mood light
+change mood to red could you?,mood_color,mood light
+change mood to warm,mood_color,mood light
+change mood to white,mood_color,mood light
+change moodlight to green.,mood_color,mood light
+change moodlight to pink hey assistant.,mood_color,mood light
+change moodlight to warm hi assistant,mood_color,mood light
+change out the older photos with the newer ones,unknown,
+change pay the electricity bill to in 30 minutes,calendar_move,
+change pay the electricity bill to today at 6,calendar_move,
+change rgb to blue,mood_color,mood light
+change rgb to orange now,mood_color,mood light
+change rgb to white,mood_color,mood light
+change study session to today at 6,calendar_move,
+change team standup to next monday at 9 30,calendar_move,
+check ambient?,device_status,mood light
+check and see what the local news in broadcasting,unknown,
+check battery health on this device,unknown,
+check bell,device_status,room chime
+check ceiling fan!,device_status,room fan
+check cooling fan,device_status,room fan
+check current prime mortgage rate,unknown,
+check fan,device_status,room fan
+check lights,device_status,room light
+check mood light,device_status,mood light
+check my calendar,calendar_query,
+check my calendar next monday at 9 30,calendar_query,
+check my calendar on friday,calendar_query,
+check my calendar on the 15th at 4,calendar_query,
+check my calendar today at 6 could you,calendar_query,
+check my calendar tomorrow at 3 pm,calendar_query,
+check my calendar tomorrow morning,calendar_query,
+check my calendar tonight,calendar_query,
+check rgb,device_status,mood light
+check room light,device_status,room light
+check the nanny cam and send the feed to my phone,unknown,
+check the status of my amazon orders for me,unknown,
+check to see how many miles are on my car,unknown,
+check to see if i need a pass to use the parking garages downtown,unknown,
+check to see if i still have allergy medication,unknown,
+chime me,turn_on,room chime
+chime off please,turn_off,room chime
+clear my calendar in 30 minutes,calendar_delete,
+clear my calendar next monday at 9 30,calendar_delete,
+clear my calendar on december 20th,calendar_delete,
+clear my calendar this weekend,calendar_delete,
+clear my calendar tomorrow at 3 pm,calendar_delete,
+clear my calendar tomorrow morning,calendar_delete,
+clear my schedule can you,calendar_delete,
+clear my schedule hi assistant,calendar_delete,
+clear my schedule?,calendar_delete,
+clear my search history,unknown,
+close all internet tabs,unknown,
+close ambient can you,turn_off,mood light
+close bell,turn_off,room chime
+close bulb,turn_off,room light
+close ceiling light.,turn_off,room light
+close chime now,turn_off,room chime
+close fan right now.,turn_off,room fan
+close lights,turn_off,room light
+close mood light!,turn_off,mood light
+close rgb,turn_off,mood light
+close screen,turn_off,room tv
+close tv,turn_off,room tv
+compare prices of malt-o-meal to kelloggs,unknown,
+compare the new life growth in trees when the seasons change,unknown,
+compile a folder of paintings of sparta,unknown,
+compile a list of articles pertaining to venture capital funding for me,unknown,
+compile a list of historical events from the boston marathon,unknown,
+consult the gq website to find what men wear to weddings,unknown,
+cooling fan off please,turn_off,room fan
+could you activate the whole house,turn_on,__ALL__
+could you add football practice tomorrow morning,calendar_add,
+could you add gym to my calendar tomorrow at 3 pm,calendar_add,
+could you ambient light on please,turn_on,mood light
+could you book study session on friday,calendar_add,
+could you book take my medicine today at 6,calendar_add,
+could you can you turn off ceiling light,turn_off,room light
+could you can you turn on lamp,turn_on,room light
+could you check ceiling light,device_status,room light
+could you check for people,presence_query,
+could you clear my schedule,calendar_delete,
+could you create a new avatar for me,unknown,
+could you delete everything,calendar_delete,
+could you delete everything tomorrow morning,calendar_delete,
+could you delete the event church service,calendar_delete,
+could you give me green moodlight?,mood_color,mood light
+could you i want mood off!,turn_off,mood light
+could you i want oled off?,turn_off,room tv
+could you i want rgb off,turn_off,mood light
+could you is chime running,device_status,room chime
+could you is the room light on,device_status,room light
+could you kill everything in the house,turn_off,__ALL__
+could you make the ambient light warm.,mood_color,mood light
+could you make the moodlight blue,mood_color,mood light
+could you move my dinner with dad to this weekend,calendar_move,
+could you orange please on mood light?,mood_color,mood light
+could you plan gym in 30 minutes,calendar_add,
+could you plan team standup on friday,calendar_add,
+could you please turn on chime,turn_on,room chime
+could you postpone pick up the kids to on friday,calendar_move,
+could you power down mood light,turn_off,mood light
+could you pull up the nsa website,unknown,
+could you put dentist appointment on my calendar tonight!,calendar_add,
+could you put the ceiling fan off,turn_off,room fan
+could you put the display on,turn_on,room tv
+could you put the room tv on,turn_on,room tv
+could you reschedule meeting with sarah to tomorrow morning,calendar_move,
+could you screen on please,turn_on,room tv
+could you set rgb to warm,mood_color,mood light
+could you stop cooling fan!,turn_off,room fan
+could you stop the mood light,mood_color,mood light
+could you switch off oled,turn_off,room tv
+could you switch on bell!,turn_on,room chime
+could you tell me a joke,unknown,
+could you turn off moodlight,mood_color,mood light
+could you turn on room fan.,turn_on,room fan
+could you undo that event,calendar_delete,
+could you warm please on ambient light.,mood_color,mood light
+could you what is my name!,unknown,
+could you what is on my calendar on december 20th,calendar_query,
+could you what's planned tomorrow at 3 pm,calendar_query,
+could you white please on moodlight,mood_color,mood light
+create a 500 word letter expressing love,unknown,
+create a contact labeled mom,unknown,
+create a for-while loop that continues 10 times,unknown,
+create a pamphlet on albert einsteins childhood,unknown,
+create a portrait for me using post modern art,unknown,
+create a speech on historical events surrounding albert einstein,unknown,
+create an event church service can you,calendar_add,
+create an event football practice in 30 minutes,calendar_add,
+create an event football practice on december 20th,calendar_add,
+create an event gym,calendar_add,
+create an event gym tonight.,calendar_add,
+create an event meeting with sarah tomorrow at 3 pm could you,calendar_add,
+create an event pay the electricity bill next monday at 9 30,calendar_add,
+create an event pay the electricity bill on friday can you,calendar_add,
+create an event pay the electricity bill today at 6!,calendar_add,
+create an event physics exam on friday for me,calendar_add,
+create an event physics exam tomorrow at 3 pm,calendar_add,
+create emergency phone numbers list,unknown,
+create several photos of me with different hair styles,unknown,
+deactivate bell,turn_off,room chime
+deactivate bulb,turn_off,room light
+deactivate ceiling fan,turn_off,room fan
+deactivate ceiling light would you,turn_off,room light
+deactivate doorbell,turn_off,room chime
+deactivate lights,turn_off,room light
+deactivate mood light,turn_off,mood light
+deactivate oled,turn_off,room tv
+deactivate room chime,turn_off,room chime
+"declare a variable named ""golf""",unknown,
+delete church service from my calendar!,calendar_delete,
+delete everything on december 20th now,calendar_delete,
+delete everything tonight,calendar_delete,
+delete football practice from my calendar,calendar_delete,
+delete lunch with john from my calendar can you,calendar_delete,
+delete meeting with sarah from my calendar,calendar_delete,
+delete pick up the kids from my calendar!,calendar_delete,
+delete take my medicine from my calendar hey assistant,calendar_delete,
+delete the contact uncle john from my phone,unknown,
+delete the event call mum!,calendar_delete,
+delete the event doctor visit right now,calendar_delete,
+delete the event football practice,calendar_delete,
+delete the event pay the electricity bill.,calendar_delete,
+delete the event pick up the kids,calendar_delete,
+delete the event take my medicine,calendar_delete,
+delete the event team standup now,calendar_delete,
+deny incoming phone call,unknown,
+describe to me how i can learn to make small talk,unknown,
+detail a list of possible job openings in the miami public school system,unknown,
+did a man really die trying to be loved by a horse,unknown,
+did i leave ambient light on,device_status,mood light
+did i leave doorbell on hey assistant?,device_status,room chime
+did i leave fan on,device_status,room fan
+did i leave lamp on can you,device_status,room light
+did i leave lights on,device_status,room light
+did i leave mood on,device_status,mood light
+did i leave moodlight on hi assistant,device_status,mood light
+did i leave oled on,device_status,room tv
+did i leave screen on,device_status,room tv
+did madison really bathe in the potomac naked,unknown,
+did the stock market finish up for the day,unknown,
+did the supreme court nominee get approvedu,unknown,
+disconnect from wifi immediately please,unknown,
+display history of sparta,unknown,
+display the song lyrics for me,unknown,
+"do a job search on monstercom for jobs in the tech field in arlington, va",unknown,
+"do ducks eat meat, vegetables, or both",unknown,
+do ducks sleep,unknown,
+do employers have to honor freedom of speech,unknown,
+do i have any meetings,calendar_query,
+do i have any meetings on december 20th?,calendar_query,
+do i have any meetings tomorrow at 3 pm please?,calendar_query,
+do i have any meetings tomorrow morning right now,calendar_query,
+do i have anything,calendar_query,
+do i have anything in 30 minutes,calendar_query,
+do i have anything on december 20th,calendar_query,
+do i have anything this weekend,calendar_query,
+do i have anything tonight,calendar_query,
+do i have overdraft protection,unknown,
+do i have to put my mouth on theirs when doing cpr,unknown,
+do laundry,unknown,
+do other providers have better coverage than my cell carrier,unknown,
+do people prefer summer over fall,unknown,
+do sets of 25 set-ups each morning til you have completed your goal,unknown,
+do the romans still use the colosseum for anything today,unknown,
+do they speak english in australia,unknown,
+do vegans really want to blame cows for climate change,unknown,
+do we actually have a soul,unknown,
+do women still bare their chests for beads at mardi gras,unknown,
+do you know if it is possible to close my savings account,unknown,
+do you know where the remote is,unknown,
+do you own the mineral rights to gold nuggets you find in your back yard,unknown,
+does amazon collect my personal information,unknown,
+does bill gates still have any material participation in the running of microsoft,unknown,
+does centurytel offer any better plans than the one i'm on,unknown,
+does cutting down the rain forest really add to global warming,unknown,
+does denim go with anything,unknown,
+does dhl deliver to my address,unknown,
+does disney world close when it storms,unknown,
+does eating poop really help your gut fauna,unknown,
+does hypnosis work to break bad habits,unknown,
+does iron maiden have any new releases,unknown,
+does my carrier have coverage in europe,unknown,
+does our bank have free notary,unknown,
+does the nsa listen to me,unknown,
+don't let me forget the meeting,calendar_add,
+download all the photos off my phone into the cloud,unknown,
+drop the dentist appointment?,calendar_delete,
+drop the doctor visit right now,calendar_delete,
+drop the football practice?,calendar_delete,
+drop the pay the electricity bill,calendar_delete,
+drop the pick up the kids,calendar_delete,
+"email my boss, tell him i wont be in today",unknown,
+entertain me with colors right now,mood_color,mood light
+entertain me with colors?,mood_color,mood light
+erase all voicemails in my inbox please,unknown,
+erase dentist appointment!,calendar_delete,
+erase dinner with dad right now,calendar_delete,
+erase doctor visit,calendar_delete,
+erase haircut hi assistant,calendar_delete,
+erase meeting with sarah right now,calendar_delete,
+erase pay the electricity bill now,calendar_delete,
+erase pick up the kids,calendar_delete,
+erase study session for me!,calendar_delete,
+everything status hey assistant,status_query,
+explain how small talk helps bind groups together,unknown,
+explain how to reduce my debt burden,unknown,
+explain to me the process of evaporation,unknown,
+fan off please,turn_off,room fan
+fan on please,turn_on,room fan
+fill out the paperwork for tonys new daycare center,unknown,
+fill up my water bottle for the gym,unknown,
+find a cleaner that specializes in suede,unknown,
+find a couple's therapist who can help me and my wife,unknown,
+find a credit counseling service for me on the web,unknown,
+find a credit mentoring service number for me please,unknown,
+find a good toy to give a 5 year old boy that costs less than $40,unknown,
+find an article on celebrities who made it out of poverty,unknown,
+find articles about the protests in parisi,unknown,
+find articles on essay writing for beginners,unknown,
+find articles that can help me advance my position in my work field,unknown,
+find available letter writing classes at the local community college,unknown,
+find directions to the sunshine car wash from my house,unknown,
+find engineering programs to apply to,unknown,
+find instructions on how to play taboo,unknown,
+find me a book on motivational speaking from amazon,unknown,
+find me a good band instructor or two to compare in my area,unknown,
+find me a graphic tutorial on writing longhand,unknown,
+find me articles on appropriate wedding attire,unknown,
+find me examples of post modern art,unknown,
+find my wallet,unknown,
+find out for me as to why people get autism,unknown,
+find out how i can best clip my dog's nails,unknown,
+find out how long a cold should last before i call a doctor,unknown,
+find out how many latin scholars there are at the university of chicago,unknown,
+find out how many miles the mississippi waterway runs,unknown,
+find out how many whales are currently in monterey bay,unknown,
+find out how to deodorize a car,unknown,
+find out what gentlemen are wearing to weddings these days,unknown,
+find out what supplies i am missing and will need on my upcoming camping trip,unknown,
+find out what the maximum memory size is that i can buy in a dvd,unknown,
+find out what type of wax is needed for a late model ford sedan,unknown,
+find out when green book was created,unknown,
+find out where i can buy a barbie doll for my niece,unknown,
+find out where i can by melamine dinner plates,unknown,
+find out where one can get involved in discussing local election issues,unknown,
+find out where parking is close to the stadium,unknown,
+find out which museum houses the most post modern art in new york state,unknown,
+find out who is the representative of my district,unknown,
+find out who the best appliance repairman is for the downtown area,unknown,
+find schematics for ikea desk assembly,unknown,
+find someone local who mows lawns,unknown,
+find the best prices for toothpaste at any store within a 5 mile radius of my location,unknown,
+find the names of all the rain forests located in south america,unknown,
+finish the final touches on my newest robotic creation,unknown,
+fold my hand,unknown,
+for me activate bell?,turn_on,room chime
+for me activate chime,turn_on,room chime
+for me book call mum this weekend,calendar_add,
+for me bring forward pay the electricity bill to on the 15th at 4?,calendar_move,
+for me can mood be blue?,mood_color,mood light
+for me can you turn off ambient,turn_off,mood light
+for me can you turn off doorbell,turn_off,room chime
+for me change physics exam to on december 20th!,calendar_move,
+for me change project deadline to on december 20th,calendar_move,
+for me close room fan,turn_off,room fan
+for me delete call mum from my calendar,calendar_delete,
+for me did i leave ceiling light on!,device_status,room light
+for me did i leave display on,device_status,room tv
+for me do i have any meetings on the 15th at 4,calendar_query,
+for me do i have anything on friday,calendar_query,
+for me hey turn off fan.,turn_off,room fan
+for me hey turn on doorbell,turn_on,room chime
+for me i want ambient light blue,mood_color,mood light
+for me i want mood light blue,mood_color,mood light
+for me is it sauna in here,weather_query,
+for me is the room empty.,presence_query,
+for me is the tv on,device_status,room tv
+for me kill oled,turn_off,room tv
+for me lamp on please,turn_on,room light
+for me light up bulb!,turn_on,room light
+for me light up fan.,turn_on,room fan
+for me light up room fan,turn_on,room fan
+for me make an appointment for football practice on friday,calendar_add,
+for me new event church service on december 20th.,calendar_add,
+for me no more mood light,mood_color,mood light
+for me plan dentist appointment tomorrow at 3 pm?,calendar_add,
+for me push call mum to on friday,calendar_move,
+for me put the buzzer off,turn_off,room chime
+for me red please on ambient light,mood_color,mood light
+for me remove team standup from the calendar,calendar_delete,
+for me reschedule haircut to next monday at 9 30,calendar_move,
+for me reschedule lunch with john to tonight,calendar_move,
+for me schedule church service tonight,calendar_add,
+for me shift the take my medicine to next monday at 9 30!,calendar_move,
+for me shut off ambient,turn_off,mood light
+for me stop ceiling fan,turn_off,room fan
+for me system status,status_query,
+for me that bell is annoying,turn_off,room chime
+for me turn on ceiling light,turn_on,room light
+for me turn the buzzer on?,turn_on,room chime
+for me turn the ceiling fan off?,turn_off,room fan
+for me what about moodlight!,device_status,mood light
+for me what is on my calendar?,calendar_query,
+for me what is running,status_query,
+for me when is my take my medicine!,calendar_query,
+forward the text i just got from henry to giselle,unknown,
+freezing in here,weather_query,
+"from the second of the left ,the pink one",unknown,
+fun gift ideas to give to grandparents,unknown,
+generate a list of 20 songs that include the word love in the title,unknown,
+generate a list of the past 10 judge executives,unknown,
+get me a copy of a book on negotiation in the workplace,unknown,
+get me a list of divorce attorneys in the new york area,unknown,
+get me a list of personal conservation tips that i can use around the house,unknown,
+get me a list of the best savings account rates right now,unknown,
+get me a list of universities that provide full scholarships in arizona,unknown,
+get me a picture of a horse,unknown,
+get me articles and pics of different types of household bugs for this area,unknown,
+get me articles on earthquake preparedness,unknown,
+get me dwight howard shooting average,unknown,
+give me a list of grocery stores that sell japanese sweet potatoes,unknown,
+give me a list of tax attorneys that practice in my city,unknown,
+give me a list of the biographies written by nyu professors after 2001,unknown,
+give me a list of the top 10 tennis players in the world,unknown,
+give me a list of the top 5 issues people have in this country,unknown,
+give me a list of the top three landscaping companies nearby,unknown,
+give me a listing of all my dvd's,unknown,
+give me a recommendation for a local landscaper,unknown,
+give me a suggestion for roofers,unknown,
+give me an energy usage breakdown for march,unknown,
+give me blue ambient please,mood_color,mood light
+give me blue mood light,mood_color,mood light
+give me blue moodlight could you,mood_color,mood light
+give me green ambient light can you?,mood_color,mood light
+give me green mood light,mood_color,mood light
+give me green rgb for me,mood_color,mood light
+give me information about the element carbon and its reactions with hydrogen,unknown,
+give me information on the oscars,unknown,
+give me my wallet location,unknown,
+give me orange ambient,mood_color,mood light
+give me orange ambient light,mood_color,mood light
+give me orange moodlight!,mood_color,mood light
+give me pink ambient light!,mood_color,mood light
+give me pink ambient?,mood_color,mood light
+give me pink mood,mood_color,mood light
+give me pink mood light?,mood_color,mood light
+give me pink rgb,mood_color,mood light
+give me prices on a copy of the mla grammar handbook,unknown,
+give me red ambient light,mood_color,mood light
+give me some light ceiling fan hey assistant,turn_on,room fan
+give me some light chime for me,turn_on,room chime
+give me some light cooling fan for me,turn_on,room fan
+give me some light lamp,turn_on,room light
+give me some light lights would you,turn_on,room light
+give me some light moodlight,turn_on,mood light
+give me some light oled.,turn_on,room tv
+give me some light room chime could you,turn_on,room chime
+give me some light room tv hi assistant,turn_on,room tv
+give me some light screen.,turn_on,room tv
+give me some light tv,turn_on,room tv
+give me the news on the newspaper today,unknown,
+give me the number of a traffic attorney near here,unknown,
+give me the weather forecast for today,unknown,
+give me warm ambient please,mood_color,mood light
+give me warm mood now,mood_color,mood light
+give me warm moodlight now,mood_color,mood light
+give me white ambient.,mood_color,mood light
+give me white moodlight could you.,mood_color,mood light
+go and check the fridge,unknown,
+go on the ferris wheel,unknown,
+good night,turn_off,__ALL__
+"google ""odell beckham free agency""",unknown,
+google the price of skydiving in florida,unknown,
+green please on ambient,mood_color,mood light
+green please on mood could you,mood_color,mood light
+green please on moodlight right now,mood_color,mood light
+green please on rgb,mood_color,mood light
+has everyone come home from school,unknown,
+has ko gone up or down,unknown,
+has the market been up or down since the beginning of this year,unknown,
+has the school my kids go to been in the news for any reason,unknown,
+has there been any times when lebron james was arrested,unknown,
+has there been anything breaking this afternoon,unknown,
+"has there ever been total world peace, where no nations in the world are at war",unknown,
+have you seen the remote,unknown,
+help me find a new position as a programmer,unknown,
+hey assistant activate everything,turn_on,__ALL__
+hey assistant add a reminder project deadline on the 15th at 4,calendar_add,
+hey assistant add project deadline on friday,calendar_add,
+hey assistant am i alone,presence_query,
+hey assistant book gym tomorrow at 3 pm,calendar_add,
+hey assistant book pay the electricity bill on friday?,calendar_add,
+hey assistant can you turn off display,turn_off,room tv
+hey assistant can you turn on cooling fan?,turn_on,room fan
+hey assistant can you turn on room fan?,turn_on,room fan
+hey assistant close cooling fan.,turn_off,room fan
+hey assistant commands,help_query,
+hey assistant delete gym from my calendar,calendar_delete,
+hey assistant did i leave room light on,device_status,room light
+hey assistant doorbell off please.,turn_off,room chime
+hey assistant give me pink moodlight,mood_color,mood light
+hey assistant hey turn off tv,turn_off,room tv
+hey assistant how is cooling fan set,device_status,room fan
+hey assistant is light still on,device_status,room light
+hey assistant is mood light off,device_status,mood light
+hey assistant is the room occupied,presence_query,
+hey assistant make an appointment for call mum tomorrow at 3 pm?,calendar_add,
+hey assistant make an appointment for physics exam next monday at 9 30?,calendar_add,
+hey assistant move dentist appointment to on the 15th at 4,calendar_move,
+hey assistant move my physics exam to on friday,calendar_move,
+hey assistant my agenda for tomorrow morning,calendar_query,
+hey assistant please add gym on december 20th to the calendar,calendar_add,
+hey assistant postpone call mum to in 30 minutes,calendar_move,
+hey assistant push call mum to today at 6?,calendar_move,
+hey assistant push call mum to tomorrow morning,calendar_move,
+hey assistant put the room chime on,turn_on,room chime
+hey assistant remind me about dentist appointment on december 20th,calendar_add,
+hey assistant remind me to dentist appointment tonight,calendar_add,
+hey assistant remind me to pick up the kids today at 6,calendar_add,
+hey assistant remind me to study session tonight,calendar_add,
+hey assistant remove gym from the calendar?,calendar_delete,
+hey assistant remove physics exam from the calendar,calendar_delete,
+hey assistant reschedule doctor visit to on friday,calendar_move,
+hey assistant reschedule study session to on friday,calendar_move,
+hey assistant show my events,calendar_query,
+hey assistant shut off ceiling light,turn_off,room light
+hey assistant start ambient light?,turn_on,mood light
+hey assistant stop room light,turn_off,room light
+hey assistant switch off all the lights,turn_off,__ALL__
+hey assistant switch the room tv on,turn_on,room tv
+hey assistant turn the room tv on,turn_on,room tv
+hey assistant what about room tv,device_status,room tv
+hey assistant what is on my calendar tonight,calendar_query,
+hey assistant what's next on my calendar,calendar_query,
+hey assistant when is my dentist appointment,calendar_query,
+hey turn off ambient,turn_off,mood light
+hey turn off bulb.,turn_off,room light
+hey turn off chime,turn_off,room chime
+hey turn off cooling fan would you?,turn_off,room fan
+hey turn off moodlight,turn_off,mood light
+hey turn off screen okay assistant,turn_off,room tv
+hey turn on ambient light for me.,turn_on,mood light
+hey turn on ceiling light,turn_on,room light
+hey turn on chime,turn_on,room chime
+hey turn on display would you!,turn_on,room tv
+hey turn on lamp.,turn_on,room light
+hey turn on light for me,turn_on,room light
+hey turn on lights,turn_on,room light
+hey turn on mood could you,turn_on,mood light
+hey turn on moodlight.,turn_on,mood light
+hey turn on room fan,turn_on,room fan
+hey turn on room tv right now,turn_on,room tv
+hi assistant add football practice on the 15th at 4,calendar_add,
+hi assistant add meeting with sarah to my calendar next monday at 9 30,calendar_add,
+hi assistant add meeting with sarah to my calendar today at 6,calendar_add,
+hi assistant add team standup in 30 minutes,calendar_add,
+hi assistant can you turn off rgb,turn_off,mood light
+hi assistant cancel meeting with sarah,calendar_delete,
+hi assistant cancel my doctor visit tonight!,calendar_delete,
+hi assistant ceiling light off please,turn_off,room light
+hi assistant check lamp,device_status,room light
+hi assistant check my calendar in 30 minutes,calendar_query,
+hi assistant check my calendar on december 20th,calendar_query,
+hi assistant clear my calendar on friday,calendar_delete,
+hi assistant close mood,turn_off,mood light
+hi assistant close room light,turn_off,room light
+hi assistant deactivate moodlight,turn_off,mood light
+hi assistant delete team standup from my calendar,calendar_delete,
+hi assistant did i leave chime on,device_status,room chime
+hi assistant did i leave mood light on,device_status,mood light
+hi assistant give me some light buzzer,turn_on,room chime
+hi assistant give me some light light?,turn_on,room light
+hi assistant how is oled set,device_status,room tv
+hi assistant how many degrees is it,weather_query,
+hi assistant i want ambient light pink,mood_color,mood light
+hi assistant i want display on,turn_on,room tv
+hi assistant i want mood green,mood_color,mood light
+hi assistant is fan on,device_status,room fan
+hi assistant is room tv running,device_status,room tv
+hi assistant is the room fan on,device_status,room fan
+hi assistant light up display,turn_on,room tv
+hi assistant make ambient blue,mood_color,mood light
+hi assistant move call mum to next monday at 9 30,calendar_move,
+hi assistant paint mood light blue?,mood_color,mood light
+hi assistant paint moodlight white,mood_color,mood light
+hi assistant plan church service on the 15th at 4,calendar_add,
+hi assistant plan church service tonight,calendar_add,
+hi assistant plan dentist appointment tonight,calendar_add,
+hi assistant power down oled?,turn_off,room tv
+hi assistant power on ceiling light,turn_on,room light
+hi assistant put haircut on my calendar tomorrow morning,calendar_add,
+hi assistant put the room light off,turn_off,room light
+hi assistant read my calendar,calendar_query,
+hi assistant remove my take my medicine this weekend,calendar_delete,
+hi assistant room tv on please,turn_on,room tv
+hi assistant schedule football practice this weekend,calendar_add,
+hi assistant shift the gym to today at 6,calendar_move,
+hi assistant shift the pay the electricity bill to tomorrow at 3 pm,calendar_move,
+hi assistant shut down cooling fan,turn_off,room fan
+hi assistant start lamp,turn_on,room light
+hi assistant stop chime,turn_off,room chime
+hi assistant stop the ambient light,mood_color,mood light
+hi assistant switch off bell,turn_off,room chime
+hi assistant switch off room light,turn_off,room light
+hi assistant switch the mood on,turn_on,mood light
+hi assistant turn off lamp,turn_off,room light
+hi assistant turn on all the lights,turn_on,__ALL__
+hi assistant warm please on mood,mood_color,mood light
+hi assistant what is the speed of light?,unknown,
+hi assistant what's coming up,calendar_query,
+hi assistant what's on the agenda on the 15th at 4,calendar_query,
+how are my cannabis stocks doing,unknown,
+how can i add my signature to the proposed bill legalizing prostitution,unknown,
+how can i become an aerospace engineer,unknown,
+how can i breach a network,unknown,
+how can i control where microsoft word inserts a page break,unknown,
+how can i easily replace a string on my guitar,unknown,
+how can i get a better rate on my card,unknown,
+how can i get help for my mental health,unknown,
+how can i get involved in restaurant marketing,unknown,
+how can i improve my golf swing,unknown,
+how can i keep my windshield from fogging up in winter,unknown,
+how can i make my living room appear to be bigger than it is,unknown,
+how can i repair a broken watch,unknown,
+how can i root an android phone,unknown,
+how can i use make up to cover a cut on my cheek,unknown,
+how cold is it,weather_query,
+how could i get into the guiness book of world records,unknown,
+how do i add someone to my account,unknown,
+how do i best deal with the airport,unknown,
+how do i change my billing address,unknown,
+how do i change my windshield wipers,unknown,
+how do i change the windshield wipers,unknown,
+how do i compute the median of a set of numbers,unknown,
+how do i cook rice,unknown,
+"how do i deal with angry, painful red bumps",unknown,
+how do i find the area of a circle,unknown,
+how do i get better at go,unknown,
+how do i get perfect alignment with the curb,unknown,
+how do i get red wine out of a couch cushion,unknown,
+how do i get rid of an itchy rash,unknown,
+how do i get rid of blocked nose at home,unknown,
+how do i get rid of sore throat at home,unknown,
+how do i get stains out of the carpet,unknown,
+how do i get venture capital for my app,unknown,
+how do i install new cabinets,unknown,
+how do i learn more about linguistics,unknown,
+how do i make a sentence have stylized strike out in microsoft word,unknown,
+how do i make money,unknown,
+how do i make my android phone more secure,unknown,
+how do i open an online line of credit,unknown,
+how do i put a lens that's fallen out back in my glasses,unknown,
+how do i remove a coffee blemish,unknown,
+how do i set the time on my tag heuer,unknown,
+how do i skip all of the advertisements,unknown,
+how do i start my own marketing firm,unknown,
+how do i stop my child from setting small animals on fire for amusement,unknown,
+how do i turn up the resolution that i am taking pictures in on my camera phone,unknown,
+how do i upgrade my operating system,unknown,
+how do i use my microwaves defrost,unknown,
+how do i use you,help_query,
+how do i write an iep for a high schooler,unknown,
+how do i write c++,unknown,
+how do they filter pollutants out of bottled water,unknown,
+how do you fix a leaking sink,unknown,
+how do you get a safe deposit box,unknown,
+how do you get red wine out of the carpet,unknown,
+how do you know when your dog is ill,unknown,
+how do you learn how to play electric violin,unknown,
+how do you make sure a bridge doesn't fall down,unknown,
+how do you relieve a hangover,unknown,
+how do you repel a bear when you're out on a hike,unknown,
+how do you start an essay,unknown,
+how do you treat an iron skillet,unknown,
+how do you unclog a toilet,unknown,
+how does a democracy work,unknown,
+how does cybersecurity work,unknown,
+how does my current htc phone compare to other android phones,unknown,
+how does the etheric body operate,unknown,
+how expensive is an apple share,unknown,
+how fast am i going,unknown,
+how fast does an airplane travel,unknown,
+how frequently is the bus running today,unknown,
+how hard is it to close a bank account at wells fargo,unknown,
+how high does my sat score need to be to get into harvard,unknown,
+how is buzzer set,device_status,room chime
+how is ceiling fan set,device_status,room fan
+how is ceiling light set okay assistant,device_status,room light
+how is crypto legal,unknown,
+how is ford's stock doing,unknown,
+how is glue made,unknown,
+how is moodlight set okay assistant!,device_status,mood light
+how is my driving,unknown,
+how is rgb set right now!,device_status,mood light
+how is room tv set?,device_status,room tv
+how is tv set okay assistant,device_status,room tv
+how long do i have to wait to get my refund,unknown,
+how long do wire transfers take,unknown,
+how long does it take for grass seed to grow on my lawn,unknown,
+how long does it take the irs to issue a tax refund,unknown,
+how long does it take to become an architect,unknown,
+how long does it take to call an ambulance,unknown,
+how long does it take to get a divorce finalized,unknown,
+how long does it take to get your yellow belt in karate,unknown,
+how long is the bank open until,unknown,
+how long is the school year,unknown,
+how long is winter,unknown,
+how long should an essay be,unknown,
+how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,unknown,
+how long would it take you to die of thirst in the sahara desert,unknown,
+how many acres do you need to buy a horse,unknown,
+how many books are in piers anthony virtual mode series,unknown,
+how many calories does doing 20 situps burn,unknown,
+how many calories does jumping up and down burn,unknown,
+how many cars average are on the road daily,unknown,
+how many countries in the world are democracies,unknown,
+how many dvds do i currently have on file,unknown,
+how many elements are on the periodic table,unknown,
+how many firewalls should i have and what type,unknown,
+how many flavors of mnm's are there,unknown,
+how many greek mythology characters are there,unknown,
+how many harry potter books are there,unknown,
+how many hits have i done today,unknown,
+how many homeless people are there,unknown,
+how many hurricanes are in an average hurricane season,unknown,
+how many items are in a bakers dozen,unknown,
+how many keys does a xylophone have,unknown,
+how many kilowatts have i used this month,unknown,
+how many miles does my car currently have,unknown,
+how many months do i left in my hbo subscription,unknown,
+how many moons does mars have,unknown,
+how many movies are in the star wars series,unknown,
+how many onions do i have on hand,unknown,
+how many oscars did star wars films win,unknown,
+how many parks are within 20 miles of me,unknown,
+how many people are in the room okay assistant.,presence_query,
+how many people are jobless in america,unknown,
+how many people die each year while skydiving,unknown,
+how many people died in yesterday's storm,unknown,
+"how many people have held the role of county attorney bearing the family name ""dixon""",unknown,
+how many people have insomnia,unknown,
+how many people live in taiwan,unknown,
+how many people live in vermillion,unknown,
+how many people still live on greenland,unknown,
+how many people suffer from mental illness,unknown,
+how many people were killed in the boston marathon by bombers,unknown,
+how many planets have we discovered,unknown,
+how many players are on the chicago bulls,unknown,
+how many points per game is lebron james averaging this season,unknown,
+how many pokemon have i caught in my pokemon go app,unknown,
+how many polar bears are still alive in the arctic,unknown,
+how many ppm of particulate is in my local water,unknown,
+how many prime numbers are there between 0 and 100,unknown,
+how many push-ups do i need to do to get ripped,unknown,
+how many sides are in a hexagon,unknown,
+how many star wars movies are there,unknown,
+how many steps have i taken today,unknown,
+how many students attend ucsb,unknown,
+how many voicemail messages do i have,unknown,
+how many voicemails are currently in my inbox,unknown,
+how many years do you need to be in the army to get a college tuition,unknown,
+how much are the clorox detergents,unknown,
+how much candy have i consumed this week,unknown,
+how much damage did the last earthquake here do,unknown,
+how much data does my phone have left this month,unknown,
+how much does a nintendo switch cost,unknown,
+how much does gun ammunition cost,unknown,
+how much does it cost to get two jackets dry cleaned,unknown,
+how much does it cost to spay a puppy,unknown,
+how much does it cost to use the parking garage downtown,unknown,
+how much food should i feed my cat,unknown,
+how much for a samurai sword,unknown,
+how much has microsoft's stock changed over the last year,unknown,
+how much has the dow changed today,unknown,
+how much is 1 share of aapl,unknown,
+how much is a dollar in rwf,unknown,
+how much is an overdraft fee for bank,unknown,
+how much is auto febreeze on amazon,unknown,
+how much is it to get more data on my phone plan,unknown,
+how much is my car worth used,unknown,
+how much is the new nikon camera,unknown,
+how much is this years model of my car cost,unknown,
+how much memory do i have left on this phone,unknown,
+how much money does radiohead earn a year,unknown,
+how much money would my house sell for,unknown,
+how much of a refund will i get this year,unknown,
+how much over will overdraft protection cover,unknown,
+how much ram does my computer have,unknown,
+how much should i tip on this bill,unknown,
+how much sugar was in my urine this morning,unknown,
+how much time do i have left on my 0% apr,unknown,
+how much time is left on my laundry,unknown,
+how much weight should i lift to get buff,unknown,
+how old is jennifer aniston,unknown,
+how old is the oldest person that is in the guiness book of world records,unknown,
+how safe is it to consume the substance h2o,unknown,
+how safe is the herpes vaccine they give women,unknown,
+how the birds fly,unknown,
+how the bus moves,unknown,
+how to be millionare,unknown,
+how to fix walls,unknown,
+how to get the right medicine,unknown,
+how to paint walls,unknown,
+how to plan for weddings,unknown,
+how to remove a stripped bolt,unknown,
+how to take care of the sick,unknown,
+how to unclog a drain,unknown,
+how unhealthy is stress,unknown,
+how would you rate the airport i am traveling to,unknown,
+how's the real estate market doing this week,unknown,
+i am leaving,turn_off,__ALL__
+i am leaving?,turn_off,__ALL__
+i am looking for a suit for work,unknown,
+i am melting in here,turn_on,room fan
+i have a dentist appointment tomorrow right now,calendar_add,
+"i have a rash, what can i use for it",unknown,
+i have a super runny nose and want to find a doctor,unknown,
+"i have too many credit cards, is there any way you can help me organize them",unknown,
+i need a laptop with 16gb of ram,unknown,
+i need for you to look up some of the major gods in mythology,unknown,
+i need tips on how to overcome insomnia,unknown,
+i need to add a person to my bank account,unknown,
+i need to find a black suit under $100,unknown,
+i need to find a new babysitter,unknown,
+"i need to find work, help me connect to a local business through linkedin",unknown,
+i need to get kalee added to my phone plan,unknown,
+i need to hire a grass treatment specialist,unknown,
+i need to speak to customer service regarding my flight,unknown,
+i need to update my address,unknown,
+i need you to check the resistance of a coil wrapped 6 times with an id of 25mm,unknown,
+i need you to order a new pair of eyeglasses for me,unknown,
+i want ambient blue,mood_color,mood light
+i want ambient green hey assistant,mood_color,mood light
+i want ambient light on.,turn_on,mood light
+i want ambient light orange,mood_color,mood light
+i want ambient light red,mood_color,mood light
+i want ambient light warm hey assistant,mood_color,mood light
+i want ambient red,mood_color,mood light
+i want ambient white can you,mood_color,mood light
+i want bell on could you,turn_on,room chime
+i want buzzer off,turn_off,room chime
+i want buzzer on would you,turn_on,room chime
+i want ceiling fan off please,turn_off,room fan
+i want ceiling light off would you,turn_off,room light
+i want chime off,turn_off,room chime
+i want cooling fan off,turn_off,room fan
+i want cooling fan on.,turn_on,room fan
+i want doorbell on,turn_on,room chime
+i want lamp on right now,turn_on,room light
+i want light off please,turn_off,room light
+i want mood light green please,mood_color,mood light
+i want mood light off,turn_off,mood light
+i want mood light on right now,turn_on,mood light
+i want mood light warm,mood_color,mood light
+i want mood on,turn_on,mood light
+i want moodlight blue,mood_color,mood light
+i want moodlight green can you,mood_color,mood light
+i want moodlight off,turn_off,mood light
+i want moodlight orange.,mood_color,mood light
+i want moodlight red hey assistant,mood_color,mood light
+i want moodlight warm!,mood_color,mood light
+i want oled on,turn_on,room tv
+i want rgb blue,mood_color,mood light
+i want rgb green right now,mood_color,mood light
+i want rgb warm now,mood_color,mood light
+i want room chime off,turn_off,room chime
+i want room chime on?,turn_on,room chime
+i want room tv on hey assistant,turn_on,room tv
+i want screen off,turn_off,room tv
+i want screen on would you.,turn_on,room tv
+i want to buy some nintendo switch game,unknown,
+i want to find a new car under $25000,unknown,
+i want to find new cyberpunk fiction books,unknown,
+i want to install new tiles in my kitchen,unknown,
+i want tv off okay assistant,turn_off,room tv
+i want tv on,turn_on,room tv
+"i watched ""were the millers"" on netflix last night",unknown,
+i would like for you to start a biography on me,unknown,
+i would like to find a stylish suit for a party,unknown,
+i would like to know how long a charge is suppose to last on my phone,unknown,
+i would like to upgrade to full coverage for my car,unknown,
+i'd like to find some curtains that look good in this room,unknown,
+i'd like to hire a wedding planner and need help finding one,unknown,
+i'd like to hire someone to wash my car,unknown,
+i'd like to renew my subscription to playboy,unknown,
+if i'm locked in a bank vault what's the best way to get out,unknown,
+ignore call,unknown,
+in what movie did mrs congeniality feature a contestant championing for world peace,unknown,
+inform me of what microbes are,unknown,
+instruct a list of all the brands of cereal manufactured by kelloggs,unknown,
+is ambient light off,device_status,mood light
+is ambient light on.,device_status,mood light
+is ambient light running.,device_status,mood light
+is ambient on for me,device_status,mood light
+is ambient running right now,device_status,mood light
+is ambient still on,device_status,mood light
+is android better than iphone,unknown,
+is anything being newscasted about the threat of famine in chadu,unknown,
+is anything on my grocery list on sale today,unknown,
+is autism a genetic disease,unknown,
+is beer legal in this state,unknown,
+is bell running hi assistant,device_status,room chime
+is bell still on,device_status,room chime
+is bulb off could you,device_status,room light
+is bulb running,device_status,room light
+is bulb still on right now.,device_status,room light
+is ceiling fan off would you,device_status,room fan
+is ceiling light off right now,device_status,room light
+is chime on for me,device_status,room chime
+is chime still on for me,device_status,room chime
+is cnn really fake news,unknown,
+is cooling fan still on hi assistant,device_status,room fan
+is display running,device_status,room tv
+is doorbell running,device_status,room chime
+is doorbell still on,device_status,room chime
+is espn covering the golden state warriors game,unknown,
+is fan off please,device_status,room fan
+is fan still on,device_status,room fan
+is flu contagious,unknown,
+is gambling legal in my state,unknown,
+is insomnia curable,unknown,
+is it bad to not remember your dreams,unknown,
+is it cold in here,weather_query,
+is it hot in here please,weather_query,
+is it ok to feed dogs people food,unknown,
+is it possible to survive in a black hole,unknown,
+is it too late to upgrade to first class,unknown,
+is it too late to wear white,unknown,
+is it true that nicotine is harder to kick than heroin,unknown,
+is it worth investing in target,unknown,
+is k-12 education required outside of the united states,unknown,
+is lamp off,device_status,room light
+is light off,device_status,room light
+is light on,device_status,room light
+is lights off!,device_status,room light
+is lights on okay assistant,device_status,room light
+is lights running,device_status,room light
+is marijuana addictive,unknown,
+is michonne wrong for not working with the kingdom to put on the fair,unknown,
+is mood on,device_status,mood light
+is mood running,device_status,mood light
+is my computer free from viruses,unknown,
+is oled on hey assistant?,device_status,room tv
+is rgb off,device_status,mood light
+is rgb on now.,device_status,mood light
+is room chime off hi assistant,device_status,room chime
+is room fan on,device_status,room fan
+is room fan running,device_status,room fan
+is room light off,device_status,room light
+is room light on,device_status,room light
+is room tv off would you,device_status,room tv
+is room tv still on,device_status,room tv
+is screen on!,device_status,room tv
+is someone there,presence_query,
+is the ambient light on.,device_status,mood light
+is the ambient on hi assistant,device_status,mood light
+is the bank open on mlk day,unknown,
+is the bell on,device_status,room chime
+is the brexit finalized yet,unknown,
+is the bulb on,device_status,room light
+is the buzzer on!,device_status,room chime
+is the cooling fan on,device_status,room fan
+is the depiction of gold mining in the movie the ballad of buster scruggs realistic,unknown,
+is the display on right now,device_status,room tv
+is the earth flat,unknown,
+is the fan on,device_status,room fan
+is the mood on.,device_status,mood light
+is the movie avatar culturally insensitive,unknown,
+is the pnc bank open,unknown,
+is the polar vortex of 2019 apart of global warming,unknown,
+is the rgb on,device_status,mood light
+is the screen on?,device_status,room tv
+is the stop sign around the corner still knocked over,unknown,
+is the united states a democracy,unknown,
+is there a better bus route i should be taking,unknown,
+is there a cheaper rate with another carrier for my mobile,unknown,
+is there a fee for cancelling a flight i've booked,unknown,
+is there a fork in the road sign at main & 1st avenue,unknown,
+is there a vaccine for ebola,unknown,
+is there a way to change your houses address,unknown,
+is there an alternate bus stop close to my home i can use,unknown,
+is there an internet outage in my area,unknown,
+is there any news if my parents survived the crash,unknown,
+is there more than one occult that a person can join,unknown,
+is there overtime in college football,unknown,
+is tv on,device_status,room tv
+is tv still on,device_status,room tv
+it is dark in here,turn_on,room light
+it is dark in here!,turn_on,room light
+it is white colour,unknown,
+keep a note of how many miles you walk a day,unknown,
+kill all the lights,turn_off,__ALL__
+kill ambient light okay assistant,turn_off,mood light
+kill bell could you,turn_off,room chime
+kill bulb now.,turn_off,room light
+kill ceiling fan would you?,turn_off,room fan
+kill chime can you,turn_off,room chime
+kill cooling fan?,turn_off,room fan
+kill display,turn_off,room tv
+kill everything,turn_off,__ALL__
+kill fan would you,turn_off,room fan
+kill lamp,turn_off,room light
+kill mood,turn_off,mood light
+kill room chime!,turn_off,room chime
+kill room light would you,turn_off,room light
+kill the ambient,mood_color,mood light
+kill the lights,turn_off,room light
+kill the lights can you,turn_off,room light
+kill the mood,mood_color,mood light
+kill the whole house,turn_off,__ALL__
+kill tv,turn_off,room tv
+king of acid,unknown,
+lamp off please,turn_off,room light
+latest hair styles for long natural hair,unknown,
+let me know what time the patriots game starts,unknown,
+let me know where jim is right now,unknown,
+light up bell,turn_on,room chime
+light up ceiling fan now,turn_on,room fan
+light up ceiling light,turn_on,room light
+light up chime,turn_on,room chime
+light up light hey assistant,turn_on,room light
+light up mood would you,turn_on,mood light
+light up rgb,turn_on,mood light
+light up room chime,turn_on,room chime
+light up room light,turn_on,room light
+light up screen.,turn_on,room tv
+light up tv okay assistant,turn_on,room tv
+lights off please,turn_off,room light
+lights out could you,turn_off,room light
+lights please,turn_on,room light
+list the contents of my safety deposit box at the bank,unknown,
+locate jenny at her present position,unknown,
+look for a position similar to mine that is open around my area,unknown,
+look on amazon for the price of a nitendo switch,unknown,
+look up a good broker for mutual funds,unknown,
+look up articles on car washing at home,unknown,
+look up articles on squealing brakes for ford f-150's,unknown,
+look up articles on the green dry cleaning industry,unknown,
+look up daily dog kennels in my area,unknown,
+look up how to apply cream to smooth itchiness,unknown,
+look up local repair shops that work on vacuum cleaners,unknown,
+look up pitcher stats on jake rooney,unknown,
+look up prices for parking at the airport over the weekend,unknown,
+look up some christmas songs for me,unknown,
+look up student loan offers on google,unknown,
+look up the average temperature changes over the last 30 years for my area,unknown,
+look up the conversion rate for the euro to dollar exchange,unknown,
+look up the current auto loan rate at chase bank,unknown,
+look up the email address of the local police,unknown,
+look up the most requested famous person for quotes,unknown,
+look up the operating hours of my local park on weekends,unknown,
+look up the top 3 selling post modern artists in the united states,unknown,
+look up ways for me to advance my job placement,unknown,
+look up website on container gardening,unknown,
+look up which animal is represented in this year's chinese new year,unknown,
+make a chart of all the tennis scores from this year,unknown,
+make a chart of the different types of whales,unknown,
+make a list of all community gardens near me,unknown,
+make a list of all sites in the us where spirits have been seen at night,unknown,
+make a list of decor i would need to have a titanic themed birthday party,unknown,
+make a list of facts about green book,unknown,
+make a list of goals i need to meet in order to write a book,unknown,
+make a list of side hustles i could start today to make a little extra cash,unknown,
+make a list of stocks that would be good to invest in to start making money,unknown,
+make a list of the top 100 famous quotes,unknown,
+make a list of what materials have been used for spacesuits,unknown,
+make ambient green,mood_color,mood light
+make ambient light blue,mood_color,mood light
+make ambient light green hey assistant,mood_color,mood light
+make ambient orange hi assistant,mood_color,mood light
+make an ad to sell my real estate,unknown,
+make an appointment for church service on friday for me.,calendar_add,
+make an appointment for doctor visit on the 15th at 4,calendar_add,
+make an appointment for gym tonight,calendar_add,
+make an appointment for haircut tomorrow at 3 pm okay assistant?,calendar_add,
+make an appointment for pay the electricity bill tonight,calendar_add,
+make an appointment for team standup next monday at 9 30 for me,calendar_add,
+make an appointment for team standup today at 6 hey assistant,calendar_add,
+make me a list of the top ten reviewed hiking boots on jetcom,unknown,
+make me a map of all earthquake hotspots in the continental us,unknown,
+make mood blue,mood_color,mood light
+make mood light pink please,mood_color,mood light
+make mood light red for me,mood_color,mood light
+make mood light warm,mood_color,mood light
+make mood orange!,mood_color,mood light
+make mood warm,mood_color,mood light
+make moodlight blue?,mood_color,mood light
+make moodlight green could you,mood_color,mood light
+make moodlight orange,mood_color,mood light
+make rgb orange,mood_color,mood light
+make rgb red,mood_color,mood light
+make rgb warm,mood_color,mood light
+make the ambient green hi assistant,mood_color,mood light
+make the ambient light blue,mood_color,mood light
+make the ambient light green right now!,mood_color,mood light
+make the ambient light pink hey assistant,mood_color,mood light
+make the ambient light red,mood_color,mood light
+make the ambient orange?,mood_color,mood light
+make the ambient pink,mood_color,mood light
+make the ambient warm!,mood_color,mood light
+make the ambient white,mood_color,mood light
+make the mood blue?,mood_color,mood light
+make the mood green,mood_color,mood light
+make the mood light blue right now.,mood_color,mood light
+make the mood light green please?,mood_color,mood light
+make the mood orange could you,mood_color,mood light
+make the mood pink,mood_color,mood light
+make the mood red for me,mood_color,mood light
+make the mood warm now,mood_color,mood light
+make the mood white for me!,mood_color,mood light
+make the moodlight green now?,mood_color,mood light
+make the moodlight orange,mood_color,mood light
+make the moodlight red okay assistant,mood_color,mood light
+make the rgb orange now,mood_color,mood light
+make the rgb white,mood_color,mood light
+may i finish washing then i give you please,unknown,
+mickey mouse is a huge part of disney,unknown,
+move call mum to today at 6 for me,calendar_move,
+move dinner with dad to tomorrow at 3 pm,calendar_move,
+move dinner with dad to tomorrow morning,calendar_move,
+move doctor visit to on december 20th now,calendar_move,
+move doctor visit to today at 6.,calendar_move,
+move my dentist appointment to this weekend,calendar_move,
+move my haircut to in 30 minutes,calendar_move,
+move my physics exam to today at 6 hi assistant,calendar_move,
+move my team standup to tonight,calendar_move,
+move pick up the kids to this weekend,calendar_move,
+move project deadline to this weekend,calendar_move,
+move team standup to on the 15th at 4 right now,calendar_move,
+move the dentist appointment tonight?,calendar_move,
+move the football practice on friday,calendar_move,
+move the lunch with john in 30 minutes,calendar_move,
+move the lunch with john on december 20th,calendar_move,
+move the meeting with sarah tomorrow at 3 pm,calendar_move,
+move the pick up the kids next monday at 9 30,calendar_move,
+move the take my medicine on friday hi assistant?,calendar_move,
+move the take my medicine today at 6,calendar_move,
+move the team standup this weekend.,calendar_move,
+movie time,turn_off,__ALL__
+movie time now!,turn_off,__ALL__
+my agenda for,calendar_query,
+my agenda for next monday at 9 30,calendar_query,
+my agenda for on friday,calendar_query,
+my agenda for this weekend,calendar_query,
+my agenda for tonight,calendar_query,
+name the leader from tibet that stands firm for world peace,unknown,
+new event football practice tomorrow at 3 pm,calendar_add,
+new event gym on december 20th hi assistant.,calendar_add,
+new event haircut this weekend,calendar_add,
+new event lunch with john on december 20th okay assistant,calendar_add,
+new event lunch with john on the 15th at 4 would you,calendar_add,
+new event study session tomorrow at 3 pm,calendar_add,
+no more ambient,mood_color,mood light
+no more ambient light okay assistant,mood_color,mood light
+no more moodlight,mood_color,mood light
+note down call mum tonight!,calendar_add,
+note down dentist appointment tonight!,calendar_add,
+note down dinner with dad this weekend,calendar_add,
+note down doctor visit on friday,calendar_add,
+note down doctor visit tomorrow at 3 pm,calendar_add,
+note down football practice in 30 minutes,calendar_add,
+note down football practice this weekend,calendar_add,
+note down haircut on december 20th please,calendar_add,
+note down haircut this weekend,calendar_add,
+note down lunch with john on the 15th at 4,calendar_add,
+note down lunch with john tomorrow morning please,calendar_add,
+note down pay the electricity bill on friday,calendar_add,
+note down physics exam,calendar_add,
+note down physics exam in 30 minutes,calendar_add,
+note down take my medicine tomorrow at 3 pm,calendar_add,
+now activate buzzer!,turn_on,room chime
+now add project deadline to my calendar in 30 minutes.,calendar_add,
+now add study session to my calendar tomorrow at 3 pm,calendar_add,
+now anyone home,presence_query,
+now cancel the appointment in 30 minutes,calendar_delete,
+now change lunch with john to today at 6,calendar_move,
+now check buzzer,device_status,room chime
+now check my calendar this weekend,calendar_query,
+now check tv?,device_status,room tv
+now clear my calendar,calendar_delete,
+now clear my calendar tonight,calendar_delete,
+now give me some light ambient,turn_on,mood light
+now hey turn off room light,turn_off,room light
+now hey turn on fan,turn_on,room fan
+now i want moodlight pink,mood_color,mood light
+now is bell off,device_status,room chime
+now light up buzzer,turn_on,room chime
+now make mood light blue,mood_color,mood light
+now moodlight on please,turn_on,mood light
+now note down study session this weekend,calendar_add,
+now note down study session?,calendar_add,
+now open bulb?,turn_on,room light
+now open buzzer,turn_on,room chime
+now open tv,turn_on,room tv
+now paint ambient blue,mood_color,mood light
+now paint mood light green.,mood_color,mood light
+now paint moodlight pink,mood_color,mood light
+now paint rgb orange,mood_color,mood light
+now paint rgb warm.,mood_color,mood light
+now please turn on doorbell?,turn_on,room chime
+now please turn on mood,turn_on,mood light
+now power down chime,turn_off,room chime
+now power down mood?,turn_off,mood light
+now power on chime,turn_on,room chime
+now put the screen off,turn_off,room tv
+now remove my team standup today at 6,calendar_delete,
+now reschedule lunch with john to tomorrow at 3 pm,calendar_move,
+now schedule team standup?,calendar_add,
+now set the ambient to red,mood_color,mood light
+now set the rgb to orange,mood_color,mood light
+now set up gym tonight,calendar_add,
+now shift the dentist appointment to next monday at 9 30,calendar_move,
+now shift the dinner with dad to on december 20th,calendar_move,
+now shift the project deadline to tomorrow at 3 pm,calendar_move,
+now switch off everything,turn_off,__ALL__
+now what about buzzer,device_status,room chime
+now what about doorbell,device_status,room chime
+now what about tv?,device_status,room tv
+okay assistant add dentist appointment on friday,calendar_add,
+okay assistant add lunch with john to my calendar in 30 minutes,calendar_add,
+okay assistant add lunch with john to my calendar on the 15th at 4!,calendar_add,
+okay assistant book pay the electricity bill next monday at 9 30,calendar_add,
+okay assistant can moodlight be green,mood_color,mood light
+okay assistant cancel lunch with john.,calendar_delete,
+okay assistant cancel my lunch with john tomorrow morning,calendar_delete,
+okay assistant change ambient light to blue,mood_color,mood light
+okay assistant create an event pay the electricity bill tomorrow morning,calendar_add,
+okay assistant deactivate chime,turn_off,room chime
+okay assistant delete everything this weekend!,calendar_delete,
+okay assistant erase team standup!,calendar_delete,
+okay assistant give me warm ambient light,mood_color,mood light
+okay assistant hey turn off bell,turn_off,room chime
+okay assistant i want ambient off,turn_off,mood light
+okay assistant is lamp still on,device_status,room light
+okay assistant kill lights?,turn_off,room light
+okay assistant move meeting with sarah to on december 20th,calendar_move,
+okay assistant move my team standup to today at 6!,calendar_move,
+okay assistant move the pay the electricity bill next monday at 9 30,calendar_move,
+okay assistant new event dinner with dad on friday,calendar_add,
+okay assistant paint rgb blue!,mood_color,mood light
+okay assistant put dinner with dad on my calendar on december 20th,calendar_add,
+okay assistant remove my physics exam on the 15th at 4,calendar_delete,
+okay assistant remove project deadline from the calendar,calendar_delete,
+okay assistant reschedule dinner with dad to this weekend,calendar_move,
+okay assistant schedule dentist appointment on the 15th at 4,calendar_add,
+okay assistant schedule physics exam tonight,calendar_add,
+okay assistant set an alarm for 7!,unknown,
+okay assistant set rgb to pink,mood_color,mood light
+okay assistant set the moodlight to orange,mood_color,mood light
+okay assistant set up study session today at 6,calendar_add,
+okay assistant shut off bulb,turn_off,room light
+okay assistant start tv,turn_on,room tv
+okay assistant stop the moodlight,mood_color,mood light
+okay assistant switch on buzzer,turn_on,room chime
+okay assistant turn off moodlight,turn_off,mood light
+okay assistant turn the room chime on!,turn_on,room chime
+okay assistant what is next,calendar_query,
+okay assistant what's on my calendar,calendar_query,
+okay assistant what's on the agenda tomorrow at 3 pm,calendar_query,
+oled off please hey assistant!,turn_off,room tv
+open chime,turn_on,room chime
+open cnn websiteo,unknown,
+open cooling fan,turn_on,room fan
+open fan hey assistant,turn_on,room fan
+open lamp,turn_on,room light
+open light.,turn_on,room light
+open mood can you,turn_on,mood light
+open oled,turn_on,room tv
+open rgb,turn_on,mood light
+open room chime!,turn_on,room chime
+open room fan,turn_on,room fan
+open up internet browser,unknown,
+options would you!,help_query,
+orange please on ambient could you,mood_color,mood light
+orange please on mood,mood_color,mood light
+orange please on rgb,mood_color,mood light
+order me a blue pin stripe suit from saville row,unknown,
+order me a book of stamps and envelopes,unknown,
+"order the new book titled ""ghost work""",unknown,
+organize my photos by date please,unknown,
+organize photos by year they were taken,unknown,
+paint ambient light blue,mood_color,mood light
+paint ambient light green,mood_color,mood light
+paint ambient light orange,mood_color,mood light
+paint ambient orange,mood_color,mood light
+paint ambient pink hey assistant,mood_color,mood light
+paint mood blue,mood_color,mood light
+paint mood light red?,mood_color,mood light
+paint mood light warm,mood_color,mood light
+paint mood light white would you,mood_color,mood light
+paint mood red!,mood_color,mood light
+paint moodlight warm now?,mood_color,mood light
+paint rgb green right now.,mood_color,mood light
+paint rgb white,mood_color,mood light
+park the car,unknown,
+pick out an excerise outfit for me,unknown,
+pink please on ambient light,mood_color,mood light
+pink please on rgb now,mood_color,mood light
+plan call mum on friday,calendar_add,
+plan dinner with dad on december 20th okay assistant,calendar_add,
+plan football practice on the 15th at 4,calendar_add,
+plan gym tonight,calendar_add,
+plan lunch with john,calendar_add,
+plan lunch with john in 30 minutes,calendar_add,
+plan lunch with john on friday right now,calendar_add,
+plan physics exam?,calendar_add,
+plan project deadline in 30 minutes,calendar_add,
+plan project deadline tomorrow at 3 pm,calendar_add,
+plan study session next monday at 9 30?,calendar_add,
+plant all your flowers just after easter in early april,unknown,
+play the current tennis match on the tv in the living room,unknown,
+please activate a wireless hotspot so i can use the internet,unknown,
+please add church service in 30 minutes to the calendar!,calendar_add,
+please add dinner with dad in 30 minutes to the calendar okay assistant?,calendar_add,
+please add doctor visit tomorrow morning to the calendar,calendar_add,
+please add doctor visit tonight.,calendar_add,
+please add football practice on the 15th at 4 to the calendar,calendar_add,
+please add pay the electricity bill in 30 minutes to the calendar hey assistant,calendar_add,
+please add physics exam next monday at 9 30 to the calendar would you,calendar_add,
+please add physics exam on the 15th at 4 to the calendar,calendar_add,
+please add study session on december 20th to the calendar,calendar_add,
+please add take my medicine to the calendar,calendar_add,
+please add take my medicine today at 6 to the calendar.,calendar_add,
+please alert me when my iphone battery falls below 30%,unknown,
+please answer the phone and put it on speaker on the tv,unknown,
+please bell off please,turn_off,room chime
+please book another boat for this weekends trip,unknown,
+please can you reschedule call mum to today at 6,calendar_move,
+please can you schedule doctor visit on december 20th,calendar_add,
+please cancel my physics exam tonight?,calendar_delete,
+please cancel my team standup tomorrow at 3 pm?,calendar_delete,
+please change team standup to this weekend,calendar_move,
+please check if god is really living in a small apartment in brussels,unknown,
+please check up on my son's homework,unknown,
+please clean the car windows,unknown,
+please close lamp,turn_off,room light
+please create an event project deadline this weekend,calendar_add,
+please delete project deadline from my calendar,calendar_delete,
+please did i leave tv on,device_status,room tv
+please drop the call mum,calendar_delete,
+please explain the catch rule to me,unknown,
+please find the capital of pakistan and its population,unknown,
+please find today's most read stories from the new york times todayi,unknown,
+please get me my wheelchair,unknown,
+please give me a listing of all the bottled water brands in the area,unknown,
+please go to wikipedia and search for articles related to nsa,unknown,
+please hey turn off mood,turn_off,mood light
+please hey turn off mood light,turn_off,mood light
+please hey turn on buzzer,turn_on,room chime
+please hey turn on ceiling fan,turn_on,room fan
+please hey turn on mood light!,turn_on,mood light
+please how is fan set,device_status,room fan
+please i can not see anything,turn_on,room light
+please i want ambient warm,mood_color,mood light
+please i want fan off,turn_off,room fan
+please i want mood red,mood_color,mood light
+please i want rgb on,turn_on,mood light
+please i want rgb white!,mood_color,mood light
+please inform me on bad habits and overcoming them,unknown,
+please is buzzer still on.,device_status,room chime
+please is light running,device_status,room light
+please is the doorbell on,device_status,room chime
+please kill room tv,turn_off,room tv
+please light up moodlight,turn_on,mood light
+please lights out,turn_off,room light
+please list my real estate for sale,unknown,
+please paint mood green,mood_color,mood light
+please ping the rfid in my wallet and tell me where it's at right now,unknown,
+please please add call mum this weekend to the calendar,calendar_add,
+please please add physics exam today at 6 to the calendar,calendar_add,
+please postpone dinner with dad to today at 6?,calendar_move,
+please postpone meeting with sarah to on december 20th,calendar_move,
+please power on oled,turn_on,room tv
+please power on rgb,turn_on,mood light
+please print out copies of my resume,unknown,
+please push dentist appointment to on december 20th,calendar_move,
+please push pay the electricity bill to on friday,calendar_move,
+please read me the last text message i received,unknown,
+please read the text message i just received,unknown,
+please replay the last five minutes,unknown,
+please schedule team standup next monday at 9 30,calendar_add,
+please set moodlight to warm,mood_color,mood light
+please spell check my resume,unknown,
+please state of doorbell,device_status,room chime
+please stop lights,turn_off,room light
+please take all my money out of my checking account and close the account,unknown,
+please tell me the status of the government shutdown,unknown,
+please time to relax,mood_color,mood light
+please turn off bulb,turn_off,room light
+please turn off ceiling fan,turn_off,room fan
+please turn off ceiling light could you,turn_off,room light
+please turn off everything,turn_off,__ALL__
+please turn off light,turn_off,room light
+please turn off moodlight,turn_off,mood light
+please turn off rgb please,turn_off,mood light
+please turn off room chime,turn_off,room chime
+please turn off room fan can you,turn_off,room fan
+please turn off tv right now,turn_off,room tv
+please turn on bell hey assistant,turn_on,room chime
+please turn on cooling fan,turn_on,room fan
+please turn on lamp,turn_on,room light
+please turn on light?,turn_on,room light
+please turn on oled,turn_on,room tv
+please turn on room tv,turn_on,room tv
+please turn on screen please,turn_on,room tv
+please uninstall this intrusive social media app,unknown,
+please what's my schedule on the 15th at 4,calendar_query,
+please what's my schedule this weekend,calendar_query,
+please what's on the agenda next monday at 9 30,calendar_query,
+please what's on the agenda on friday,calendar_query,
+please white please on ambient light?,mood_color,mood light
+postpone dinner with dad to on the 15th at 4 hey assistant,calendar_move,
+postpone doctor visit to today at 6?,calendar_move,
+postpone football practice to tonight,calendar_move,
+postpone pay the electricity bill to on friday right now!,calendar_move,
+postpone study session to tomorrow at 3 pm,calendar_move,
+postpone take my medicine to today at 6 would you,calendar_move,
+postpone team standup to on the 15th at 4 hi assistant,calendar_move,
+power down ambient,turn_off,mood light
+power down ambient light?,turn_off,mood light
+power down bulb hi assistant,turn_off,room light
+power down ceiling fan,turn_off,room fan
+power down display.,turn_off,room tv
+power down doorbell,turn_off,room chime
+power down fan,turn_off,room fan
+power down rgb?,turn_off,mood light
+power down room chime now!,turn_off,room chime
+power down room fan,turn_off,room fan
+power down room light?,turn_off,room light
+power down screen could you,turn_off,room tv
+power down tv?,turn_off,room tv
+power on ambient light,turn_on,mood light
+power on ambient would you.,turn_on,mood light
+power on bell would you!,turn_on,room chime
+power on buzzer,turn_on,room chime
+power on ceiling fan,turn_on,room fan
+power on display,turn_on,room tv
+power on fan,turn_on,room fan
+power on light please,turn_on,room light
+power on mood,turn_on,mood light
+power on moodlight,turn_on,mood light
+power on room chime,turn_on,room chime
+power on room light!,turn_on,room light
+power on room tv right now,turn_on,room tv
+power up my generator,unknown,
+print out the photos i took today,unknown,
+program my new robot to bring me snacks,unknown,
+pull up the classifieds and read the career section to me,unknown,
+push church service to on december 20th please,calendar_move,
+push dentist appointment to next monday at 9 30,calendar_move,
+push dinner with dad to on the 15th at 4.,calendar_move,
+push dinner with dad to this weekend hi assistant,calendar_move,
+push dinner with dad to today at 6 right now,calendar_move,
+push doctor visit to tonight,calendar_move,
+push meeting with sarah to this weekend,calendar_move,
+push physics exam to tomorrow at 3 pm,calendar_move,
+push project deadline to next monday at 9 30,calendar_move,
+push take my medicine to today at 6,calendar_move,
+put doctor visit on my calendar today at 6,calendar_add,
+put football practice on my calendar next monday at 9 30,calendar_add,
+put football practice on my calendar on the 15th at 4 please,calendar_add,
+put gym on my calendar in 30 minutes,calendar_add,
+put gym on my calendar next monday at 9 30,calendar_add,
+put into words what you want,unknown,
+put lunch with john on my calendar on friday now,calendar_add,
+put on an educational program about buddhism,unknown,
+put pay the electricity bill on my calendar on the 15th at 4,calendar_add,
+put physics exam on my calendar?,calendar_add,
+put pick up the kids on my calendar tonight,calendar_add,
+put take my medicine on my calendar on friday hi assistant,calendar_add,
+put team standup on my calendar hi assistant!,calendar_add,
+put the ambient light off,turn_off,mood light
+put the ambient light on would you,turn_on,mood light
+put the ambient on please,turn_on,mood light
+put the ceiling fan on,turn_on,room fan
+put the ceiling light off can you,turn_off,room light
+put the chime off!,turn_off,room chime
+put the cooling fan on,turn_on,room fan
+put the fan off.,turn_off,room fan
+put the fan on okay assistant,turn_on,room fan
+put the lamp off hi assistant,turn_off,room light
+put the lamp on,turn_on,room light
+put the light off,turn_off,room light
+put the lights on,turn_on,room light
+put the moodlight on,turn_on,mood light
+put the oled off,turn_off,room tv
+put the rgb on now,turn_on,mood light
+put the room fan off,turn_off,room fan
+put the room fan on,turn_on,room fan
+put words on the paper about what you want,unknown,
+read me my schedule now,calendar_query,
+read my calendar right now,calendar_query,
+read my calendar would you,calendar_query,
+read my friend's text message,unknown,
+read text,unknown,
+read the phone number for mom in my phone contacts,unknown,
+recommend a flood clean up service,unknown,
+red please on ambient,mood_color,mood light
+red please on mood,mood_color,mood light
+red please on moodlight,mood_color,mood light
+remind me about church service tomorrow at 3 pm,calendar_add,
+remind me about dentist appointment on the 15th at 4 for me!,calendar_add,
+remind me about dinner with dad tomorrow at 3 pm.,calendar_add,
+remind me about physics exam this weekend,calendar_add,
+remind me about physics exam tomorrow at 3 pm,calendar_add,
+remind me about project deadline on december 20th hey assistant,calendar_add,
+remind me about project deadline today at 6,calendar_add,
+remind me about study session next monday at 9 30,calendar_add,
+remind me about team standup tomorrow morning.,calendar_add,
+remind me to dentist appointment tomorrow morning,calendar_add,
+remind me to doctor visit this weekend hi assistant,calendar_add,
+remind me to doctor visit tomorrow morning right now,calendar_add,
+remind me to football practice on friday,calendar_add,
+remind me to lunch with john this weekend,calendar_add,
+remind me to pay the electricity bill in 30 minutes hey assistant,calendar_add,
+remind me to pick up the kids on friday,calendar_add,
+remind me to pick up the kids tomorrow at 3 pm,calendar_add,
+remind me to pick up the kids tonight,calendar_add,
+remind me to team standup tonight.,calendar_add,
+remove call mum from the calendar!,calendar_delete,
+remove haircut from the calendar,calendar_delete,
+remove meeting with sarah from the calendar right now,calendar_delete,
+remove my church service tomorrow at 3 pm.,calendar_delete,
+remove my dentist appointment next monday at 9 30,calendar_delete,
+remove my doctor visit on friday,calendar_delete,
+remove my pay the electricity bill in 30 minutes,calendar_delete,
+remove my team standup,calendar_delete,
+remove my team standup on friday,calendar_delete,
+remove my team standup tomorrow at 3 pm could you?,calendar_delete,
+renew gym membership,unknown,
+rent the tuxedo the day before,unknown,
+report,status_query,
+report outage to my electric provider,unknown,
+request a refund on the car wax i bought yesterday,unknown,
+reschedule football practice to tomorrow at 3 pm?,calendar_move,
+reschedule gym to on the 15th at 4 for me,calendar_move,
+reschedule haircut to today at 6,calendar_move,
+reschedule haircut to tomorrow morning hey assistant,calendar_move,
+reschedule physics exam to tomorrow at 3 pm please,calendar_move,
+reschedule pick up the kids to in 30 minutes hey assistant,calendar_move,
+reschedule pick up the kids to tonight,calendar_move,
+reschedule take my medicine to tomorrow morning,calendar_move,
+research how many deaths has resulted from skydiving,unknown,
+restart my newspaper delivery for monday,unknown,
+review chapter 6 with my son and verify his math homework answers,unknown,
+review my resume for spelling errors,unknown,
+rgb off please!,turn_off,mood light
+rgb on please,turn_on,mood light
+right now add a reminder doctor visit this weekend,calendar_add,
+right now add gym on december 20th,calendar_add,
+right now am i being watched,unknown,
+right now can moodlight be blue,mood_color,mood light
+right now change ambient to white,mood_color,mood light
+right now change moodlight to red,mood_color,mood light
+right now change study session to on friday,calendar_move,
+right now check bulb,device_status,room light
+right now clear my calendar on the 15th at 4?,calendar_delete,
+right now close ceiling fan.,turn_off,room fan
+right now close moodlight,turn_off,mood light
+right now create an event haircut,calendar_add,
+right now delete everything on the 15th at 4,calendar_delete,
+right now did i leave bulb on,device_status,room light
+right now drop the dinner with dad,calendar_delete,
+right now erase church service,calendar_delete,
+right now erase football practice?,calendar_delete,
+right now i want fan on,turn_on,room fan
+right now i want mood pink,mood_color,mood light
+right now i want rgb orange,mood_color,mood light
+right now i want room light on,turn_on,room light
+right now is ceiling fan running,device_status,room fan
+right now is doorbell on,device_status,room chime
+right now list your skills,help_query,
+right now make an appointment for team standup tomorrow morning?,calendar_add,
+right now make mood green.,mood_color,mood light
+right now make rgb green,mood_color,mood light
+right now move football practice to tomorrow morning.,calendar_move,
+right now move my gym to this weekend,calendar_move,
+right now my agenda for on the 15th at 4,calendar_query,
+right now new event project deadline tomorrow at 3 pm,calendar_add,
+right now open mood light,turn_on,mood light
+right now please add church service this weekend to the calendar,calendar_add,
+right now please turn on lights,turn_on,room light
+right now put dinner with dad on my calendar tomorrow at 3 pm,calendar_add,
+right now remind me about doctor visit tonight,calendar_add,
+right now remove football practice from the calendar,calendar_delete,
+right now reschedule football practice to in 30 minutes,calendar_move,
+right now schedule a doctor visit on december 20th,calendar_add,
+right now schedule a doctor visit today at 6,calendar_add,
+right now schedule doctor visit in 30 minutes?,calendar_add,
+right now set the rgb to green?,mood_color,mood light
+right now shut down room light,turn_off,room light
+right now shut off fan,turn_off,room fan
+right now start display,turn_on,room tv
+right now switch on room fan,turn_on,room fan
+right now turn off mood,mood_color,mood light
+right now turn on light,turn_on,room light
+right now turn the oled on,turn_on,room tv
+right now undo that event?,calendar_delete,
+right now what's on the agenda today at 6,calendar_query,
+room chime off please.,turn_off,room chime
+room chime on please can you,turn_on,room chime
+room fan on please,turn_on,room fan
+room weather please,weather_query,
+save my text on my laptop hard drive,unknown,
+scan my photos and tell me which hair style is most suiting for my face,unknown,
+schedule a call mum tomorrow morning?,calendar_add,
+schedule a dinner with dad in 30 minutes can you,calendar_add,
+schedule a football practice in 30 minutes please,calendar_add,
+schedule a gym this weekend hi assistant?,calendar_add,
+schedule a gym tomorrow at 3 pm,calendar_add,
+schedule a haircut in 30 minutes hey assistant,calendar_add,
+schedule a lunch with john tonight can you,calendar_add,
+schedule a meeting with sarah next monday at 9 30 please.,calendar_add,
+schedule a pay the electricity bill next monday at 9 30,calendar_add,
+schedule a pick up the kids on december 20th!,calendar_add,
+schedule a pick up the kids this weekend,calendar_add,
+schedule a take my medicine on the 15th at 4.,calendar_add,
+schedule a take my medicine this weekend,calendar_add,
+schedule church service on friday hey assistant,calendar_add,
+schedule dentist appointment tomorrow morning,calendar_add,
+schedule football practice on december 20th,calendar_add,
+schedule football practice on the 15th at 4,calendar_add,
+schedule gym this weekend for me,calendar_add,
+schedule lunch with john in 30 minutes would you,calendar_add,
+schedule lunch with john on the 15th at 4,calendar_add,
+schedule physics exam next monday at 9 30,calendar_add,
+schedule physics exam on december 20th can you,calendar_add,
+schedule study session,calendar_add,
+screen off please hey assistant,turn_off,room tv
+search all movies created by disney in the 1980's,unknown,
+search information on how to apply foundation,unknown,
+search my contacts for the auto repair place,unknown,
+search the web for monthly parking near my house,unknown,
+search up someone who plays in a movie,unknown,
+search up the cast in the walking dead,unknown,
+see if there are any employment agencies hiring managers right now,unknown,
+see if there is a recipe to make a casserole without any dairy,unknown,
+see if you can find a good vegetable wash for me,unknown,
+see if you can purchase a spacesuit online,unknown,
+sell three calls of of nvda,unknown,
+send information on flood clean up to my phone,unknown,
+send me a motivational quote everyday for the next week,unknown,
+send me a quote from a motivational speaker twice a day,unknown,
+send me live feed of the pre-game prediction show on my phone,unknown,
+send me videos of how to do a smoky eye,unknown,
+set a warning for when my bank account starts running low,unknown,
+set ambient light to white please,mood_color,mood light
+set ambient to red,mood_color,mood light
+set ambient to warm could you?,mood_color,mood light
+set ambient to white,mood_color,mood light
+set mood light to pink hey assistant?,mood_color,mood light
+set mood light to red,mood_color,mood light
+set mood light to warm can you.,mood_color,mood light
+set mood light to white okay assistant.,mood_color,mood light
+set mood to orange would you,mood_color,mood light
+set mood to white,mood_color,mood light
+set moodlight to blue,mood_color,mood light
+set moodlight to green!,mood_color,mood light
+set the ambient light to red hey assistant,mood_color,mood light
+set the ambient light to white can you,mood_color,mood light
+set the ambient to white,mood_color,mood light
+set the mood light to blue?,mood_color,mood light
+set the mood to blue can you.,mood_color,mood light
+set the mood to orange,mood_color,mood light
+set the mood to pink,mood_color,mood light
+set the mood to warm could you,mood_color,mood light
+set the mood to white.,mood_color,mood light
+set the moodlight to blue,mood_color,mood light
+set the moodlight to red could you,mood_color,mood light
+set the rgb to pink hey assistant,mood_color,mood light
+set the rgb to red,mood_color,mood light
+set the rgb to warm hey assistant?,mood_color,mood light
+set the rgb to white.,mood_color,mood light
+set up church service in 30 minutes now,calendar_add,
+set up dentist appointment this weekend hey assistant,calendar_add,
+set up dinner with dad on december 20th?,calendar_add,
+set up doctor visit in 30 minutes,calendar_add,
+set up doctor visit on the 15th at 4.,calendar_add,
+set up lunch with john right now,calendar_add,
+set up meeting with sarah on friday can you,calendar_add,
+set up pay the electricity bill on friday,calendar_add,
+set up pay the electricity bill tonight,calendar_add,
+set up pick up the kids next monday at 9 30,calendar_add,
+set up pick up the kids tonight,calendar_add,
+set up study session in 30 minutes,calendar_add,
+set up take my medicine on december 20th,calendar_add,
+set up team standup right now,calendar_add,
+shift the church service to tomorrow morning,calendar_move,
+shift the doctor visit to on the 15th at 4,calendar_move,
+shift the gym to tonight?,calendar_move,
+shift the meeting with sarah to tonight,calendar_move,
+shift the pay the electricity bill to on friday.,calendar_move,
+shift the physics exam to tomorrow morning hey assistant,calendar_move,
+shift the pick up the kids to tomorrow morning,calendar_move,
+shift the study session to this weekend please,calendar_move,
+shift the team standup to next monday at 9 30 hi assistant!,calendar_move,
+should i do a complete stop at red lights,unknown,
+should i hit or stay at 17 in blackjack,unknown,
+should i run every day,unknown,
+show me a cool nintendo switch game,unknown,
+show me a list of top rated airlines,unknown,
+show me a tabulation of reviews for lcd tv's on amazon,unknown,
+show me all biographies on teddy kennedy,unknown,
+show me all listings on amazon for leather belts for men,unknown,
+show me examples of cute eyeglass frames,unknown,
+show me how many community centers are located within 5 miles of my location,unknown,
+show me how to contact a paranormal spirit,unknown,
+"show me laptops for sale that are under $2,000",unknown,
+show me new cars with the highest safety rating,unknown,
+show me recent activity in my backyard,unknown,
+show me the best times to book flights for traveling to another country,unknown,
+show me the channel guide,unknown,
+show me the goals of my local police department in terms of reducing crime,unknown,
+show me the most popular nonfiction book currently on the market,unknown,
+show me the new york times most popular book list for this week,unknown,
+show me the top 10 quotes by mark twain,unknown,
+show me what one should do to get ahead in a tech corporation,unknown,
+show my events in 30 minutes right now,calendar_query,
+show my events next monday at 9 30,calendar_query,
+show my events on december 20th hey assistant,calendar_query,
+show my events on the 15th at 4,calendar_query,
+show my events tonight,calendar_query,
+show video of hair styling tips,unknown,
+shut down all the lights,turn_off,__ALL__
+shut down ambient,turn_off,mood light
+shut down ambient light for me,turn_off,mood light
+shut down bell for me,turn_off,room chime
+shut down bulb hey assistant,turn_off,room light
+shut down buzzer?,turn_off,room chime
+shut down ceiling fan hey assistant,turn_off,room fan
+shut down display?,turn_off,room tv
+shut down doorbell,turn_off,room chime
+shut down everything in the house!,turn_off,__ALL__
+shut down light hi assistant,turn_off,room light
+shut down lights now,turn_off,room light
+shut down mood,turn_off,mood light
+shut down moodlight,turn_off,mood light
+shut down room fan could you,turn_off,room fan
+shut off cooling fan for me.,turn_off,room fan
+shut off display now,turn_off,room tv
+shut off lamp,turn_off,room light
+shut off mood,turn_off,mood light
+shut off mood light,turn_off,mood light
+shut off rgb,turn_off,mood light
+shut off room fan,turn_off,room fan
+shut off room tv,turn_off,room tv
+shut off screen.,turn_off,room tv
+shut off tv,turn_off,room tv
+sign me up for the slack employment forum,unknown,
+sign me up for the writing class you told me about 2 days ago,unknown,
+"so, hang out around this house often",unknown,
+some air please can you,turn_on,room fan
+start a portfolio on venture capital funding for me to look over,unknown,
+start a speech on microbes for me,unknown,
+start bell right now,turn_on,room chime
+start buzzer!,turn_on,room chime
+start cooling fan okay assistant,turn_on,room fan
+start doorbell hi assistant,turn_on,room chime
+start fan,turn_on,room fan
+start light hi assistant!,turn_on,room light
+start listening to me dictate a letter,unknown,
+start moodlight,turn_on,mood light
+start oled,turn_on,room tv
+start rgb,turn_on,mood light
+start room fan hey assistant?,turn_on,room fan
+start room light?,turn_on,room light
+start room tv,turn_on,room tv
+state of ambient now,device_status,mood light
+state of bulb,device_status,room light
+state of buzzer!,device_status,room chime
+state of display for me,device_status,room tv
+state of lamp,device_status,room light
+state of light would you.,device_status,room light
+state of mood,device_status,mood light
+state of rgb,device_status,mood light
+state of room tv,device_status,room tv
+status report now,status_query,
+stop ambient light,turn_off,mood light
+stop bell,turn_off,room chime
+stop buzzer,turn_off,room chime
+stop ceiling light,turn_off,room light
+stop fan.,turn_off,room fan
+stop lamp.,turn_off,room light
+stop mood now,turn_off,mood light
+stop moodlight for me,turn_off,mood light
+stop rgb.,turn_off,mood light
+stop ringing,turn_off,room chime
+stop room tv hey assistant.,turn_off,room tv
+stop the ambient,mood_color,mood light
+stop the mood now,mood_color,mood light
+suo2,unknown,
+switch off ambient,turn_off,mood light
+switch off ambient light,turn_off,mood light
+switch off bulb can you,turn_off,room light
+switch off buzzer,turn_off,room chime
+switch off ceiling light could you,turn_off,room light
+switch off light?,turn_off,room light
+switch off mood light,turn_off,mood light
+switch off room chime,turn_off,room chime
+switch off room fan,turn_off,room fan
+switch off screen,turn_off,room tv
+switch off the whole house could you,turn_off,__ALL__
+switch off tv,turn_off,room tv
+switch on all devices.,turn_on,__ALL__
+switch on ambient light,turn_on,mood light
+switch on bulb!,turn_on,room light
+switch on ceiling fan for me,turn_on,room fan
+switch on chime?,turn_on,room chime
+switch on everything,turn_on,__ALL__
+switch on lamp,turn_on,room light
+switch on light can you,turn_on,room light
+switch on lights!,turn_on,room light
+switch on room light right now,turn_on,room light
+switch on room tv!,turn_on,room tv
+switch on screen,turn_on,room tv
+switch on tv,turn_on,room tv
+switch over to low power mode to preserve battery life,unknown,
+switch the ambient light on,turn_on,mood light
+switch the ceiling fan on,turn_on,room fan
+switch the display on,turn_on,room tv
+switch the doorbell on,turn_on,room chime
+switch the light on,turn_on,room light
+switch the lights on hi assistant,turn_on,room light
+switch the moodlight on hey assistant,turn_on,mood light
+switch the room chime on,turn_on,room chime
+switch the room light on would you,turn_on,room light
+take a ride on the ferris wheel,unknown,
+tell me a list of my local papers,unknown,
+tell me a scary story,unknown,
+tell me a summary of reviews that oakley frogskins get on amazon,unknown,
+tell me about personal finance,unknown,
+tell me about that kind of cameras,unknown,
+tell me about the amusement park,unknown,
+tell me about the candidates running for local office in my area,unknown,
+tell me about the earthquake in california that happened this morning,unknown,
+tell me about the oscars,unknown,
+tell me amazon's choice for a set of 4 dinner plates,unknown,
+tell me how i can file a pleading in circuit court,unknown,
+tell me how long until the nascar race begins,unknown,
+tell me how many blue ties i own,unknown,
+tell me how much energy i have consumed so far this year,unknown,
+tell me how to get rid of a spirit that's haunting me,unknown,
+tell me how to make a lesson plan,unknown,
+tell me how to perform cpr,unknown,
+tell me how to refinish a wooden desk,unknown,
+tell me in how many different colors i can get dinner plates from pier one imports,unknown,
+tell me more about bill gates,unknown,
+tell me something about linkin park,unknown,
+tell me the best way to freshen the smell in my car,unknown,
+tell me the price of bananas at whole foods this week,unknown,
+tell me the steps as to how to begin a career as a journalist,unknown,
+tell me the value on my current car,unknown,
+tell me what my current eyeglasses prescription is,unknown,
+tell me what my local park's policy is on letting dogs off of leashes,unknown,
+tell me what pokemon is,unknown,
+tell me what the best shampoo is for someone with dry scalp,unknown,
+tell me what the hot topics are that are trending on google,unknown,
+tell me what the longest tributary is in venezuela,unknown,
+tell me where i can get more information on getting a job at the post office,unknown,
+tell me where i can get the cheapest tennis balls on the internet,unknown,
+tell me where to go to get my son enrolled in public kindergarten,unknown,
+tell me where to send my resume in order to get a job at delta airlines,unknown,
+tell me which wifi network you are connected to right now,unknown,
+tell me who aphrodite is,unknown,
+tell me who gives the best motivational speeches on the web,unknown,
+tell me who has the cheapest watch bands on ebay,unknown,
+tell me who makes the best dvd's for movie storage,unknown,
+temperature and humidity,weather_query,
+temperature please right now?,weather_query,
+that screen is useless.,turn_off,room tv
+the birds fly with there wings,unknown,
+the bus moves with tyre,unknown,
+tiger,unknown,
+time my next run at the boston marathon,unknown,
+translate good morning to french hi assistant,unknown,
+turn off ambient light,turn_off,mood light
+turn off ambient okay assistant,mood_color,mood light
+turn off bell for me,turn_off,room chime
+turn off cooling fan could you,turn_off,room fan
+turn off fan!,turn_off,room fan
+turn off light now,turn_off,room light
+turn off lights now,turn_off,room light
+turn off mood,mood_color,mood light
+turn off mood light,mood_color,mood light
+turn off mood light,turn_off,mood light
+turn off rgb,turn_off,mood light
+turn off room chime for me!,turn_off,room chime
+turn off room light,turn_off,room light
+turn off screen,turn_off,room tv
+turn on all devices!,turn_on,__ALL__
+turn on ambient light hey assistant,turn_on,mood light
+turn on cooling fan,turn_on,room fan
+turn on display!,turn_on,room tv
+turn on doorbell can you,turn_on,room chime
+turn on mood,turn_on,mood light
+turn on room chime,turn_on,room chime
+turn on room light.,turn_on,room light
+turn on room tv please,turn_on,room tv
+turn on screen,turn_on,room tv
+turn on tv,turn_on,room tv
+turn the ambient light on,turn_on,mood light
+turn the ambient off,turn_off,mood light
+turn the ambient on?,turn_on,mood light
+turn the bulb off,turn_off,room light
+turn the bulb on,turn_on,room light
+turn the buzzer off,turn_off,room chime
+turn the ceiling light on,turn_on,room light
+turn the chime on.,turn_on,room chime
+turn the cooling fan off.,turn_off,room fan
+turn the doorbell off right now,turn_off,room chime
+turn the fan off,turn_off,room fan
+turn the fan on,turn_on,room fan
+turn the lamp off,turn_off,room light
+turn the light off!,turn_off,room light
+turn the light on,turn_on,room light
+turn the lights off,turn_off,room light
+turn the lights on?,turn_on,room light
+turn the mood light off,turn_off,mood light
+turn the mood on.,turn_on,mood light
+turn the moodlight off okay assistant,turn_off,mood light
+turn the moodlight on now,turn_on,mood light
+turn the room light off now?,turn_off,room light
+turn the room tv off,turn_off,room tv
+turn the tv on,turn_on,room tv
+tv on please,turn_on,room tv
+update my status on instagram,unknown,
+upload the pictures to the correct album,unknown,
+vacuum out the car,unknown,
+warm please on ambient.,mood_color,mood light
+warm please on moodlight hi assistant.,mood_color,mood light
+was einstein right to be scared of spooky action at a distance,unknown,
+was the god osiris a titan or an old god,unknown,
+wash windshield,unknown,
+watch the fbi,unknown,
+watch the stories on instagram,unknown,
+what about ambient hey assistant,device_status,mood light
+what about ambient light,device_status,mood light
+what about ceiling fan!,device_status,room fan
+what about ceiling light would you,device_status,room light
+what about chime,device_status,room chime
+what about cooling fan,device_status,room fan
+what about display would you,device_status,room tv
+what about fan,device_status,room fan
+what about light can you,device_status,room light
+what about oled,device_status,room tv
+what about rgb,device_status,mood light
+what about room chime,device_status,room chime
+what about room light,device_status,room light
+what act score is considered good,unknown,
+what activities can i to do outside today,unknown,
+what amendment guarantees the freedom of speech to americans,unknown,
+what animals have alpha males,unknown,
+what are apartment prices now,unknown,
+what are black holes,unknown,
+what are cars like mine selling for online,unknown,
+what are my hours this week at work,unknown,
+what are popular lifestyle magazines,unknown,
+what are popular sports magazines,unknown,
+what are sigmund freud's most famous books,unknown,
+what are some deals on amazon,unknown,
+what are some good games for my android phone,unknown,
+what are some good methods of relieving stress,unknown,
+what are some good resources to learn about mental illness,unknown,
+what are some natural remedies to help ease stress,unknown,
+what are some of picasso's most famous works,unknown,
+what are some of the most visited countries for people looking to travel abroad,unknown,
+what are some things i can do on the way to work,unknown,
+what are some ways to reduce spending,unknown,
+what are the benefits of completing college,unknown,
+what are the best jeans in my size,unknown,
+what are the best personal finance practices,unknown,
+what are the camping restrictions at bear island,unknown,
+what are the current prices for mushrooms,unknown,
+what are the different types of tvs,unknown,
+what are the highest-rated android phones,unknown,
+what are the hours for disney world,unknown,
+what are the last 4 digits of my credit card number,unknown,
+what are the limits in my phone plan,unknown,
+what are the lowest prices of bottled water at costco,unknown,
+what are the new player rankings for the nhl,unknown,
+what are the requirements of a lab technician,unknown,
+what are the rules for chess,unknown,
+what are the scores of other teams in this division,unknown,
+what are the symptoms of cancer,unknown,
+what are the top rated local lawyers,unknown,
+what are the top rated universities within my state,unknown,
+what are the words to the chorus for this song,unknown,
+what are van gogh's best pieces,unknown,
+what are yahoo's top stories right now,unknown,
+what articles are written at the cnn site about the women's march,unknown,
+what bands are touring in my city this week,unknown,
+what battery percentage is my phone at,unknown,
+what big news happened over the weekend,unknown,
+what bills is congress talking about passing or blocking today,unknown,
+what brand of earphones is the best reviewed of 2019,unknown,
+what brand was the last advertisement for,unknown,
+what brush can i use to wash my car that won't scratch it,unknown,
+what can you do,help_query,
+what casino game has the best odds,unknown,
+what causes dyslexia,unknown,
+what channel is cw on,unknown,
+what city is the super bowl,unknown,
+what color is water,unknown,
+what coupons do i have for restaurants,unknown,
+what cryptocurrency gained the most in 2018,unknown,
+what devices do you control,help_query,
+what did my best friend do in the kitchen while we were gone,unknown,
+what did the mesopotamians call the creator of the universe,unknown,
+what did trump do todayu,unknown,
+what do geese eat,unknown,
+what do i have in 30 minutes can you,calendar_query,
+what do i have next monday at 9 30,calendar_query,
+what do i have on december 20th,calendar_query,
+what do i have on friday,calendar_query,
+what do i have on the 15th at 4,calendar_query,
+what do i have today at 6 hey assistant,calendar_query,
+what do i have tonight,calendar_query,
+what do i have would you,calendar_query,
+what do i put on my feet,unknown,
+what do i wear on my feet when it rains,unknown,
+what do mummies eat,unknown,
+what do you call someone who was born in segovia,unknown,
+what do you do all day while i'm at work,unknown,
+what do you do if you can't stop vomiting,unknown,
+what do you do if your 4 year old just ate playdoh,unknown,
+what do you do if your cat eats an octopus,unknown,
+what do you know,help_query,
+what does a flashing yellow light mean,unknown,
+what does it mean if i dream of falling off a building,unknown,
+what does it mean to be an alpha male,unknown,
+what does it mean to have equality,unknown,
+what does it mean to join the occult,unknown,
+what does my personality mean,unknown,
+what does the average cost of an engagement ring,unknown,
+what does the plus sign mean on my dashboard,unknown,
+what does the thermostat say,weather_query,
+what does water taste like,unknown,
+what dog breed sold the most in 2018,unknown,
+what films are in the running for best song at this year's oscars,unknown,
+what game has the best odds at a casino,unknown,
+what happened with the summit between trump and jong,unknown,
+what happens if you're skydiving and your parachute doesn't open,unknown,
+what is a good chemistry experiment to learn from,unknown,
+what is a good home remedy for a rash,unknown,
+what is a good laptop for gaming,unknown,
+what is a good movie to go see in theaters for a family with young kids,unknown,
+what is a good sink filter for water,unknown,
+what is a normal resting heart rate,unknown,
+what is a well reviewed book for a teenage girl to read,unknown,
+what is albert einstein famous for,unknown,
+what is appropriate to spend on a bouquet of flowers for mother's day,unknown,
+what is bitcoin trading for currently,unknown,
+what is global warming,unknown,
+what is happening in politicsu,unknown,
+what is happening with brexit right nowu,unknown,
+what is harry's real name,unknown,
+what is money used for,unknown,
+what is my checking account number,unknown,
+what is my current signal strength,unknown,
+what is naval engineering,unknown,
+what is next hi assistant,calendar_query,
+what is next now,calendar_query,
+what is one standard deviation,unknown,
+what is phosphorus on the periodic table,unknown,
+what is popular in fashion right now,unknown,
+what is rhineland,unknown,
+what is saas marketing,unknown,
+what is that crunchy stuff on creme bruleo,unknown,
+what is the account number to the internet service i have,unknown,
+what is the amount of blood needed to stay alive,unknown,
+what is the animal for this chinese new year,unknown,
+what is the best product for removing soap scum,unknown,
+what is the best reviewed laptop available on the market,unknown,
+what is the best way for dealing with the airport,unknown,
+what is the best way to clean ceiling fans,unknown,
+what is the best way to kill microbes,unknown,
+what is the breath to compression ratio for cpr,unknown,
+what is the capital of france,unknown,
+what is the cashback rate for my credit card,unknown,
+what is the cheapest electric guitar,unknown,
+what is the cheapest new car for this year,unknown,
+what is the cost of four double a batteries,unknown,
+what is the current market trend,unknown,
+what is the current price of tsla,unknown,
+what is the deadline to register at university of georgia,unknown,
+what is the distance between the goal posts in football,unknown,
+what is the extra digits that are sometimes included on my zip code,unknown,
+what is the fee for a cash advance,unknown,
+what is the formula for the circumference of a circle,unknown,
+what is the friendliest breed,unknown,
+what is the golden ratio's number,unknown,
+what is the government department that regulates emissions,unknown,
+what is the highest belt in karate,unknown,
+what is the highest earning game on atari,unknown,
+what is the highest quality carpet available,unknown,
+what is the largest state in the us,unknown,
+what is the last time the living room was vacuumed,unknown,
+what is the life expectancy of a polar bear,unknown,
+what is the lifespan of a border collie,unknown,
+what is the main cause of becoming homeless,unknown,
+what is the median salary for someone with an engineering degree,unknown,
+what is the most famous quote on the internet,unknown,
+what is the most popular airline,unknown,
+what is the most popular movie currently in theaters,unknown,
+what is the most rented movie this week,unknown,
+what is the name of the 13th president,unknown,
+what is the nature of the big bang theory,unknown,
+what is the next football game,unknown,
+what is the official language of romania,unknown,
+what is the population of south africa,unknown,
+what is the price of other company's similar phone plans,unknown,
+what is the price to buy more data on my phone,unknown,
+what is the purpose or benefit of a cash advance,unknown,
+what is the safest model of airplane to fly in,unknown,
+what is the temperature would you,weather_query,
+what is the time signature for the castlevania song bloody tears,unknown,
+what is the top 10 best modems,unknown,
+what is the warranty on my microwave,unknown,
+what is the weather okay assistant!,weather_query,
+what is today's big article in the washington post,unknown,
+what kind of bonds do molecules have,unknown,
+what kind of camera should i buy,unknown,
+what kind of foods are border collies allergic to,unknown,
+what kind of glue is used for gluing pipes together,unknown,
+what kind of paint do makeup artists use,unknown,
+what kind of traits do vampires have,unknown,
+what kinds of cereal are gluten free,unknown,
+what kinds of cereal are low sugar,unknown,
+what makes pi so mathematically important,unknown,
+what marvel movie did mark ruffalo first appear in,unknown,
+what movie does it's just a flesh wound come from,unknown,
+what movie is it that says today is a good day to die,unknown,
+what movie is the line today is our independence day from,unknown,
+what movies are available,unknown,
+what movies are playing,unknown,
+what movies are playing at my local cinemax,unknown,
+what new reality shows are there for 2019,unknown,
+what oil is best for chicken,unknown,
+what other countries speak the english language,unknown,
+what other nations were involved in the chinese trade war,unknown,
+what other personality type is most compatible with infjs,unknown,
+what percentage of species display cold blooded traits,unknown,
+what person is the heaviest ever recorded,unknown,
+what should i do if i saw a cockroach in my house,unknown,
+what should i do if it hurts when i pee,unknown,
+what should i take for a cold,unknown,
+what should i take for nausea,unknown,
+what should i wear to hike,unknown,
+what should you do if you can't be bothered to get out of bed,unknown,
+what should you do if your laundry machine is making a high pitched whine,unknown,
+what shows are on tonight,unknown,
+what side in chess has the general advantage,unknown,
+what site publishes the most fake news,unknown,
+what size pipes are used for sinks,unknown,
+what size space suit should you get based on your girth,unknown,
+what size wipers does this car take,unknown,
+what stage of evolution am i,unknown,
+what store has the best deals going on right now,unknown,
+what stores are at my local mall,unknown,
+what stores are in the local mall,unknown,
+what supplies do i need to clean my car,unknown,
+what team does eli mannign play for,unknown,
+what teams are playing right now,unknown,
+what time did i get the last text message i received,unknown,
+what time did i put in my first load of laundry,unknown,
+what time did my daughter get home from her date,unknown,
+what time do i have to go to work today,unknown,
+what time do i need to arrive to make it on time,unknown,
+what time does my ex-boss leave the office,unknown,
+what time does the louvre open,unknown,
+what time is a star is born showing,unknown,
+what to use to design my business cards,unknown,
+what trees change color in autumn,unknown,
+what type of industries do innovation managers work in,unknown,
+what universities are nearby to me and highly rated,unknown,
+what university in the united states offers the best biomedical engineering program,unknown,
+what veggies can i pair with mushrooms,unknown,
+what was hercules the god of,unknown,
+what was the closing number of the nasdaq today,unknown,
+what was the final vote count in the brexit referendum,unknown,
+what was the latest tremor on the richter scale,unknown,
+what was the original name of jesus in egyptian myth,unknown,
+what was the point of the crusades,unknown,
+what were indians like 100 years ago,unknown,
+what were some of ben franklin's notable accomplishments,unknown,
+what were the top stories this week,unknown,
+what will it take to achieve world peace,unknown,
+what year did my grandparents get married,unknown,
+what year is it,unknown,
+what year was jane austen born,unknown,
+what year was saxaphone first played,unknown,
+what year was shawshank redemption released,unknown,
+what year was star trek released,unknown,
+what year was the first airplane built in,unknown,
+what years has korea been at war,unknown,
+what zelda games are available on the switch,unknown,
+what'll an education at boulder state college run,unknown,
+what's a good blouse to wear with pink shoes,unknown,
+what's a good gift to get for your grandparents,unknown,
+what's a good stretch to do to limber up,unknown,
+what's a good way of backing out of a parking spot,unknown,
+what's a good way to organize my tools in my garage,unknown,
+what's at movies,unknown,
+what's going on in the world today,unknown,
+"what's going on in the world today, anything major",unknown,
+what's in fashion this month,unknown,
+what's it like to have parents who actually love you,unknown,
+what's my boss' home address,unknown,
+what's my budget for today's shopping trip,unknown,
+what's my current electric bill,unknown,
+what's my schedule tomorrow at 3 pm now?,calendar_query,
+what's my schedule tomorrow morning,calendar_query,
+what's my schedule tonight now,calendar_query,
+what's next on my calendar right now?,calendar_query,
+what's on the agenda right now,calendar_query,
+what's on the agenda tomorrow morning right now,calendar_query,
+what's out at the theaters right now,unknown,
+what's planned,calendar_query,
+what's planned next monday at 9 30,calendar_query,
+what's planned today at 6,calendar_query,
+what's planned tomorrow morning,calendar_query,
+what's planned tonight?,calendar_query,
+what's that smell,unknown,
+what's the amusement park like,unknown,
+what's the average battery life of an android phone,unknown,
+what's the average gpa to get into yale,unknown,
+what's the average rent of apartments in my city,unknown,
+what's the average score on a round of golf,unknown,
+what's the best career search website,unknown,
+what's the best crypto to buy in 2019,unknown,
+what's the best dog food to feed my puppy,unknown,
+what's the best golf club to use on the lower nine,unknown,
+what's the best hand to have in texas hold em,unknown,
+what's the best make-up to cover a black eye,unknown,
+what's the best opening gambit for a game of chess,unknown,
+what's the best price on a gray xl ll bean men's parka,unknown,
+what's the best price on super smash bros ultimate right now,unknown,
+what's the best reviewed local roof repair place,unknown,
+what's the best style shoe to wear to the prom,unknown,
+what's the best type of plan to upgrade to,unknown,
+what's the best way to build a skyscraper,unknown,
+what's the best way to drown a witch,unknown,
+what's the biggest saas marketing company in the united states,unknown,
+what's the blue book value of my car,unknown,
+what's the chemical composition of a fart,unknown,
+what's the cost of a good pegboard,unknown,
+what's the cost of bottled water,unknown,
+what's the cost of buying a sump pump,unknown,
+what's the cost to have a business card printed,unknown,
+what's the current demand for wood from rain forests,unknown,
+what's the current prevailing interest rate for mortgages in my area,unknown,
+what's the definition of nuclear engineering,unknown,
+what's the extended zipcode for my address,unknown,
+what's the first romantic movie ever made,unknown,
+what's the first thing you should do to wash your car,unknown,
+what's the highest building in the world,unknown,
+what's the highest rated social services non-profit,unknown,
+what's the latest vc funded company,unknown,
+what's the main export by the peoples of greenland,unknown,
+what's the more secure bank vault,unknown,
+what's the most dominant scale in bluegrass,unknown,
+what's the most practiced form of mma in the world,unknown,
+what's the newspaper today,unknown,
+what's the power consumption of my fridge,unknown,
+what's the proper subject verb order in japanese,unknown,
+what's the roi doing arbitrage with ebay,unknown,
+what's the runtime of all the lord of the rings movies combined,unknown,
+what's the safest pet to be around toddlers,unknown,
+what's the status of robotic servants from japan,unknown,
+what's the way for delta to cancel a flight,unknown,
+what's trending now,unknown,
+whats the best rated lipstick,unknown,
+when are the winter olympic games,unknown,
+when can i get a business card printed locally,unknown,
+when did camus die,unknown,
+when did the mls start,unknown,
+when do classes start,unknown,
+when do i have to get the mmr,unknown,
+when do the kids get out of school today,unknown,
+when do the utah jazz play next,unknown,
+when does game of thrones return on hbo,unknown,
+when does napa close,unknown,
+when does the stock market update,unknown,
+when does tiger woods play next,unknown,
+when is it cheapest to travel to hawaii,unknown,
+when is my doctor visit,calendar_query,
+when is my gym,calendar_query,
+when is my haircut,calendar_query,
+when is my meeting with sarah,calendar_query,
+when is my pay the electricity bill hi assistant,calendar_query,
+when is my pick up the kids,calendar_query,
+when is my project deadline hey assistant,calendar_query,
+when is the best time of year for pruning,unknown,
+when is the next full moon,unknown,
+when is the next nintendo direct,unknown,
+when should i remove my snow tires,unknown,
+when should you mow your grass after it's rained,unknown,
+when should you use a dry cleaner,unknown,
+when was albert einstein born,unknown,
+when was electrical engineering created,unknown,
+when was kobe bryant born,unknown,
+when was my lawn last mowed,unknown,
+when was nintendo created,unknown,
+when was the gold rush,unknown,
+when was the last time the president visited floridau,unknown,
+"when was the term ""zombie"" first used",unknown,
+when was the theory of evolution first considered,unknown,
+when was toyota created,unknown,
+when will cameron release the sequel to avatar,unknown,
+when will george rr martin publish the next game of thrones book,unknown,
+when will microsoft drop support for windows 7,unknown,
+when will nightwish be touring through my city,unknown,
+when will the daffodils bloom this year,unknown,
+when will the government file another antitrust suit against microsoft,unknown,
+when will the next boston marathon be,unknown,
+when will world war 3 begin,unknown,
+when's the next mardi gras going to be,unknown,
+when's the next movie starring thor set to come out,unknown,
+where are classes taught near me for c++,unknown,
+where are most homeless people,unknown,
+where are most the servicemen right now,unknown,
+where can i buy new shingles,unknown,
+where can i find cheap rental skis nearby,unknown,
+where can i find the best divorce lawyer,unknown,
+where can i find the cruise control on my kia sportage 2010,unknown,
+where can i get 100% merino wool t-shirts on the internet,unknown,
+where can i get the flu shot,unknown,
+where can i have a black and white photo blown up to poster size,unknown,
+where can i list my vehicle for sell,unknown,
+where can i see art,unknown,
+where can i submit my architecture plans,unknown,
+where did abraham lincoln live,unknown,
+where did i last place my remote,unknown,
+where did mandarin originate from,unknown,
+where do black holes come from,unknown,
+where do eggs come from,unknown,
+where does cannabis originate from,unknown,
+where does jelly come from,unknown,
+where does jiu jitsu originate,unknown,
+where does the power steering fluid go,unknown,
+where is my phone,unknown,
+where is te lawrence,unknown,
+where is the best place to mine for gold,unknown,
+where is the closest architecture college,unknown,
+where is the closest driving range,unknown,
+where is the colosseum,unknown,
+where is the dipstick,unknown,
+where should i go if i hammered a nail through my foot,unknown,
+where was john denver born,unknown,
+where will the next olympics be hosted,unknown,
+where's my buddy steve right this second,unknown,
+where's the best place to hike in the rockies,unknown,
+where's the closest car wash my car smells,unknown,
+which actors have played more than 1 comic book character,unknown,
+which airports do southwest service around the greater new york city area,unknown,
+which came first; greek mythology or roman mythology,unknown,
+which character is the most famous from titanic,unknown,
+which company has gone up the most today,unknown,
+which element on the periodic table is k,unknown,
+which houses do not have automatic spot lights in front of their garage,unknown,
+which marvel character has appeared in the most movies,unknown,
+which medicine to relieve my cough,unknown,
+which movie is it that someone says perfectly balanced as all things should be,unknown,
+which nations are not democratic,unknown,
+which piano is best for classical,unknown,
+which stocks gained the most today,unknown,
+which stocks have lost the least today,unknown,
+who are some famous living architects,unknown,
+who are some notable alumni of ucsd,unknown,
+who are the nominees for best picture this year,unknown,
+who created the world in greek mythology,unknown,
+who formulated the theory of relativity,unknown,
+who has the best record in the nba,unknown,
+who has the best record in the nfl,unknown,
+who has the cheapest insurance for my model car in the area,unknown,
+who has the longest hair ever,unknown,
+who invented custardo,unknown,
+who invented the internet,unknown,
+who is jane goodall,unknown,
+who is radiohead,unknown,
+who is the best architecture,unknown,
+who is the best local real estate agent,unknown,
+who is the coach of the chicago bulls,unknown,
+who is the current captain of this ship,unknown,
+who is the hardest working man in hollywood,unknown,
+who is the scariest character in start trek,unknown,
+who is the start of the movie almost famous,unknown,
+who makes milky way bars,unknown,
+who played ronald weasly,unknown,
+who plays han solo,unknown,
+who teaches english near me,unknown,
+who was the first capcom character,unknown,
+who was the first person to discover cells,unknown,
+who were the superbowl 23 champions,unknown,
+who won in the gsw vs suns game last night,unknown,
+who won the patriots game last nightu,unknown,
+who wrote green book,unknown,
+who's toledo's starting point guard for the next game,unknown,
+why are exponents preformed before multiplication in the order of operations,unknown,
+why can you have the square root of a negative number,unknown,
+why did a bunch of christians go off murdering muslims in the middle ages,unknown,
+why did negan return to his jail cell,unknown,
+why did we elect this woman who made amazon leave and take its jobs with it,unknown,
+why do males want to be alpha,unknown,
+why do we dream,unknown,
+why doesn't english have consistent forms,unknown,
+why is my dog vomiting after eating,unknown,
+why is the sky blue,unknown,
+why is there fake news,unknown,
+why would the water be turned off,unknown,
+will amazon ship an order even if there was a pricing mistake,unknown,
+will the anti-vaxxers die off if no one gives them vaccines,unknown,
+would it be legal to have battles to the death in a homemade colosseum,unknown,
+would you am i busy today,calendar_query,
+would you any appointments on december 20th,calendar_query,
+would you bring forward dentist appointment to next monday at 9 30,calendar_move,
+would you bring forward pay the electricity bill to this weekend,calendar_move,
+would you can you turn off bell,turn_off,room chime
+would you can you turn on room light,turn_on,room light
+would you cancel football practice,calendar_delete,
+would you cancel my team standup tonight,calendar_delete,
+would you change ambient to blue,mood_color,mood light
+would you change dentist appointment to on friday,calendar_move,
+would you change moodlight to white,mood_color,mood light
+would you check display,device_status,room tv
+would you close ambient light,turn_off,mood light
+would you delete haircut from my calendar,calendar_delete,
+would you drop the meeting with sarah,calendar_delete,
+would you give me orange rgb,mood_color,mood light
+would you give me red rgb,mood_color,mood light
+would you give me white mood light!,mood_color,mood light
+would you how is ambient set!,device_status,mood light
+would you how is lamp set!,device_status,room light
+would you how is screen set?,device_status,room tv
+would you i want lights off?,turn_off,room light
+would you is mood off!,device_status,mood light
+would you is the room tv on,device_status,room tv
+would you let me know who won the gold metal in gymnastics at the olympics,unknown,
+would you light on please,turn_on,room light
+would you light up lamp,turn_on,room light
+would you light up lights,turn_on,room light
+would you make ambient light pink,mood_color,mood light
+would you move football practice to today at 6,calendar_move,
+would you my agenda for on december 20th,calendar_query,
+would you open ceiling light,turn_on,room light
+would you orange please on ambient light!,mood_color,mood light
+would you order me a pizza,unknown,
+would you paint ambient light white,mood_color,mood light
+would you please add haircut tonight to the calendar,calendar_add,
+would you please turn on display,turn_on,room tv
+would you power on bulb,turn_on,room light
+would you put the room tv off,turn_off,room tv
+would you remind me about take my medicine on december 20th,calendar_add,
+would you remind me to lunch with john next monday at 9 30,calendar_add,
+would you reschedule physics exam to this weekend,calendar_move,
+would you set the ambient light to orange?,mood_color,mood light
+would you set the mood light to pink?,mood_color,mood light
+would you set the mood light to warm,mood_color,mood light
+would you show my events today at 6,calendar_query,
+would you shut down room chime,turn_off,room chime
+would you start chime,turn_on,room chime
+would you start mood light.,turn_on,mood light
+would you stop ringing.,turn_off,room chime
+would you turn off bulb,turn_off,room light
+would you turn the cooling fan on,turn_on,room fan
+would you turn the lamp on,turn_on,room light
+would you turn the screen off,turn_off,room tv
+would you what's coming up,calendar_query,
+would you what's planned in 30 minutes,calendar_query,
+would you what's planned on friday,calendar_query,
+write the next chapter of my biography and let me know when you have finished it,unknown,
+you want to know about current time now,unknown,
+zip the back of the brides maid dress,unknown,
